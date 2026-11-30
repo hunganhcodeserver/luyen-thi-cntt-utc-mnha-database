@@ -20,15 +20,15 @@
               },
               {
                 "key": "B",
-                "text": "Chương trình là tệp mã lệnh thụ động; tiến trình là một lần thực thi cụ thể, có trạng thái và tài nguyên riêng"
+                "text": "Chương trình là tệp mã lệnh thụ động; tiến trình là một lần thực thi có trạng thái riêng"
               },
               {
                 "key": "C",
-                "text": "Chương trình có bộ đếm lệnh, còn tiến trình thì không"
+                "text": "Chương trình có bộ đếm lệnh và thanh ghi riêng, còn tiến trình thì không có"
               },
               {
                 "key": "D",
-                "text": "Hai khái niệm hoàn toàn giống nhau, chỉ khác tên gọi"
+                "text": "Hai khái niệm có cùng ý nghĩa, chỉ khác nhau ở cách gọi tên thông dụng"
               }
             ],
             "correct": [
@@ -76,19 +76,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Stack"
+                "text": "Stack (ngăn xếp)"
               },
               {
                 "key": "B",
-                "text": "Text"
+                "text": "Text (mã lệnh)"
               },
               {
                 "key": "C",
-                "text": "Data"
+                "text": "Data (dữ liệu toàn cục)"
               },
               {
                 "key": "D",
-                "text": "Heap"
+                "text": "Heap (vùng cấp phát động)"
               }
             ],
             "correct": [
@@ -166,19 +166,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai tiến trình dùng chung PID và bộ đếm lệnh"
+                "text": "Hai tiến trình dùng chung cùng một PID và cùng một bộ đếm lệnh"
               },
               {
                 "key": "B",
-                "text": "Hai tiến trình dùng chung stack và thanh ghi"
+                "text": "Hai tiến trình dùng chung stack và các thanh ghi của cùng một CPU"
               },
               {
                 "key": "C",
-                "text": "Hai tiến trình có thể dùng chung tệp thực thi hoặc vùng mã chỉ đọc, nhưng mỗi tiến trình có PID, PC, thanh ghi và stack riêng"
+                "text": "Có thể dùng chung mã chỉ đọc, nhưng PID, PC, thanh ghi, stack là riêng"
               },
               {
                 "key": "D",
-                "text": "Hai tiến trình bắt buộc phải sao chép toàn bộ mã lệnh vào hai vùng nhớ vật lý khác nhau"
+                "text": "Mỗi tiến trình bắt buộc phải có một bản sao mã lệnh trong bộ nhớ vật lý riêng"
               }
             ],
             "correct": [
@@ -196,19 +196,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đây có thể là hai tiến trình với hai chuỗi thực thi khác nhau"
+                "text": "Có thể đây là hai tiến trình với hai chuỗi thực thi riêng biệt"
               },
               {
                 "key": "B",
-                "text": "Chắc chắn chỉ là một tiến trình duy nhất"
+                "text": "Chỉ có thể là một tiến trình duy nhất đang được hệ thống thực thi"
               },
               {
                 "key": "C",
-                "text": "Đó là hai chương trình khác nhau"
+                "text": "Đó phải là hai chương trình khác nhau được cài trên cùng máy"
               },
               {
                 "key": "D",
-                "text": "Hai PCB dùng chung một PID"
+                "text": "Hai PCB khác nhau cùng sử dụng chung một PID của hệ thống"
               }
             ],
             "correct": [
@@ -256,19 +256,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đang sở hữu một lõi CPU và thực thi lệnh"
+                "text": "Đang chiếm một lõi CPU và thực thi các lệnh của mình"
               },
               {
                 "key": "B",
-                "text": "Đang chờ thiết bị I/O phản hồi"
+                "text": "Đang chờ thiết bị I/O phản hồi cho yêu cầu đã gửi"
               },
               {
                 "key": "C",
-                "text": "Vừa mới được tạo, chưa được hệ thống thừa nhận"
+                "text": "Vừa mới được tạo, chưa được hệ thống chấp nhận để chạy"
               },
               {
                 "key": "D",
-                "text": "Đã có đủ tài nguyên cần thiết, chỉ còn chờ bộ lập lịch cấp CPU"
+                "text": "Đã đủ tài nguyên cần thiết, chỉ còn chờ bộ lập lịch cấp CPU"
               }
             ],
             "correct": [
@@ -410,15 +410,15 @@
               },
               {
                 "key": "B",
-                "text": "Ready, vì còn phải chờ bộ lập lịch cấp CPU, không đi thẳng vào Running"
+                "text": "Ready, vì còn phải chờ bộ lập lịch cấp CPU rồi mới chạy"
               },
               {
                 "key": "C",
-                "text": "Terminated, vì công việc I/O đã hoàn thành"
+                "text": "Terminated, vì công việc I/O mà nó chờ đã hoàn thành"
               },
               {
                 "key": "D",
-                "text": "Giữ nguyên Waiting đến khi tiến trình khác kết thúc"
+                "text": "Giữ nguyên Waiting đến khi có tiến trình khác kết thúc"
               }
             ],
             "correct": [
@@ -526,19 +526,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cha và con có thể chạy đồng thời, hoặc cha có thể chờ con hoàn tất tùy logic chương trình"
+                "text": "Cha và con có thể chạy đồng thời, hoặc cha chờ con tùy chương trình"
               },
               {
                 "key": "B",
-                "text": "Con luôn phải chạy xong rồi cha mới được chạy tiếp"
+                "text": "Con phải chạy xong hoàn toàn thì cha mới được tiếp tục chạy"
               },
               {
                 "key": "C",
-                "text": "Cha luôn bị hủy ngay khi con được tạo"
+                "text": "Cha bị hệ điều hành hủy ngay sau khi tiến trình con được tạo"
               },
               {
                 "key": "D",
-                "text": "Cha và con luôn dùng chung một PID"
+                "text": "Cha và con dùng chung một PID để chia sẻ tài nguyên với nhau"
               }
             ],
             "correct": [
@@ -556,11 +556,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Sao chép toàn bộ bộ nhớ vật lý của cha ngay lập tức"
+                "text": "Sao chép toàn bộ bộ nhớ vật lý của cha ngay khi tạo con"
               },
               {
                 "key": "B",
-                "text": "Ngăn tiến trình con ghi vào bộ nhớ"
+                "text": "Ngăn không cho tiến trình con ghi vào vùng nhớ của mình"
               },
               {
                 "key": "C",
@@ -568,7 +568,7 @@
               },
               {
                 "key": "D",
-                "text": "Cho phép cha và con dùng chung PID"
+                "text": "Cho phép tiến trình cha và con dùng chung một PID"
               }
             ],
             "correct": [
@@ -586,7 +586,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Xác định chính tiến trình hiện tại"
+                "text": "Xác định chính tiến trình hiện tại trong bảng tiến trình"
               },
               {
                 "key": "B",
@@ -594,11 +594,11 @@
               },
               {
                 "key": "C",
-                "text": "Lưu độ ưu tiên lập lịch"
+                "text": "Lưu độ ưu tiên lập lịch của tiến trình trong hàng đợi"
               },
               {
                 "key": "D",
-                "text": "Lưu địa chỉ trả về của hàm"
+                "text": "Lưu địa chỉ trả về của hàm đang được gọi trong stack"
               }
             ],
             "correct": [
@@ -620,7 +620,7 @@
               },
               {
                 "key": "B",
-                "text": "exec()"
+                "text": "exec() hoặc execve()"
               },
               {
                 "key": "C",
@@ -628,7 +628,7 @@
               },
               {
                 "key": "D",
-                "text": "exit()"
+                "text": "exit() hoặc _exit()"
               }
             ],
             "correct": [
@@ -646,19 +646,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Thu hồi PCB và tài nguyên → Ghi trạng thái kết thúc → Gọi exit()"
+                "text": "Gọi exit() → Thu hồi PCB và tài nguyên → Ghi trạng thái kết thúc → Đánh thức tiến trình chờ"
               },
               {
                 "key": "B",
-                "text": "Ghi trạng thái kết thúc → Gọi exit() → Thu hồi PCB và tài nguyên"
+                "text": "Ghi trạng thái kết thúc → Gọi exit() → Đánh thức tiến trình chờ → Thu hồi PCB và tài nguyên"
               },
               {
                 "key": "C",
-                "text": "Đánh thức tiến trình chờ → Gọi exit() → Ghi trạng thái kết thúc"
+                "text": "Gọi exit() → Đánh thức tiến trình chờ → Ghi trạng thái kết thúc → Thu hồi PCB và tài nguyên"
               },
               {
                 "key": "D",
-                "text": "Gọi exit() hoặc trả về → Ghi trạng thái kết thúc → Đánh thức tiến trình chờ → Thu hồi PCB và tài nguyên"
+                "text": "Gọi exit() → Ghi trạng thái kết thúc → Đánh thức tiến trình chờ → Thu hồi PCB và tài nguyên"
               }
             ],
             "correct": [
@@ -680,15 +680,15 @@
               },
               {
                 "key": "B",
-                "text": "Orphan: bị bỏ rơi vì cha đã kết thúc"
+                "text": "Orphan: bị bỏ rơi vì tiến trình cha đã kết thúc"
               },
               {
                 "key": "C",
-                "text": "Waiting: chờ I/O"
+                "text": "Waiting: đang chờ một thao tác vào/ra hoàn tất"
               },
               {
                 "key": "D",
-                "text": "Ready: chờ được cấp CPU"
+                "text": "Ready: đang chờ được bộ lập lịch cấp CPU để chạy"
               }
             ],
             "correct": [
@@ -766,19 +766,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Gọi exec(ls) để thay ảnh của chính nó"
+                "text": "Gọi exec(ls) để thay ảnh bộ nhớ của chính nó bằng chương trình ls"
               },
               {
                 "key": "B",
-                "text": "Kết thúc ngay lập tức"
+                "text": "Kết thúc ngay lập tức sau khi đã tạo xong tiến trình con"
               },
               {
                 "key": "C",
-                "text": "Chuyển sang trạng thái Zombie"
+                "text": "Chuyển sang trạng thái Zombie rồi chờ tiến trình con chạy xong"
               },
               {
                 "key": "D",
-                "text": "Gọi wait(), nhận trạng thái kết thúc của con rồi hiện dấu nhắc mới"
+                "text": "Gọi wait(), nhận trạng thái kết thúc của con rồi hiện dấu nhắc"
               }
             ],
             "correct": [
@@ -796,19 +796,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Trong vùng Text của chương trình, tiến trình tự đọc"
+                "text": "Trong vùng Text của chương trình, và chính tiến trình tự đọc nó ra"
               },
               {
                 "key": "B",
-                "text": "Trong heap của tiến trình, ứng dụng tự quản lý"
+                "text": "Trong heap của tiến trình, do ứng dụng tự cấp phát và quản lý"
               },
               {
                 "key": "C",
-                "text": "Trong vùng nhớ của nhân, chỉ nhân truy cập trực tiếp để lập lịch, bảo vệ và thu hồi"
+                "text": "Trong vùng nhớ của nhân, chỉ nhân truy cập trực tiếp để quản lý tiến trình"
               },
               {
                 "key": "D",
-                "text": "Trên stack của tiến trình, tiến trình tự cập nhật"
+                "text": "Trên stack của tiến trình, do tiến trình tự cập nhật mỗi khi chạy"
               }
             ],
             "correct": [
@@ -886,15 +886,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ PID và PPID"
+                "text": "Mã định danh PID và PPID của tiến trình cùng tiến trình cha"
               },
               {
                 "key": "B",
-                "text": "Chỉ danh sách tệp đang mở"
+                "text": "Danh sách các tệp mà tiến trình đang mở tại thời điểm dừng"
               },
               {
                 "key": "C",
-                "text": "Chỉ độ ưu tiên lập lịch"
+                "text": "Độ ưu tiên lập lịch và thời gian CPU mà tiến trình đã dùng"
               },
               {
                 "key": "D",
@@ -920,15 +920,15 @@
               },
               {
                 "key": "B",
-                "text": "Xác định độ ưu tiên của tiến trình"
+                "text": "Xác định độ ưu tiên của tiến trình trong hàng đợi lập lịch"
               },
               {
                 "key": "C",
-                "text": "Lưu danh sách tệp đang mở"
+                "text": "Lưu danh sách các tệp mà tiến trình đang mở"
               },
               {
                 "key": "D",
-                "text": "Ghi thời gian CPU đã dùng"
+                "text": "Ghi lại tổng thời gian CPU mà tiến trình đã sử dụng"
               }
             ],
             "correct": [
@@ -946,19 +946,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Định danh"
+                "text": "Nhóm thông tin định danh"
               },
               {
                 "key": "B",
-                "text": "Ngữ cảnh CPU"
+                "text": "Nhóm ngữ cảnh CPU"
               },
               {
                 "key": "C",
-                "text": "Kế toán và bảo vệ"
+                "text": "Nhóm kế toán và bảo vệ"
               },
               {
                 "key": "D",
-                "text": "Bộ nhớ"
+                "text": "Nhóm thông tin bộ nhớ"
               }
             ],
             "correct": [
@@ -1036,19 +1036,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vào stack của tiến trình mới"
+                "text": "Vào stack của tiến trình mới sắp được chạy"
               },
               {
                 "key": "B",
-                "text": "Vào PCB tương ứng của tiến trình cũ"
+                "text": "Vào PCB tương ứng của tiến trình đang bị thay ra"
               },
               {
                 "key": "C",
-                "text": "Vào heap của tiến trình cũ"
+                "text": "Vào heap của tiến trình đang bị tạm dừng"
               },
               {
                 "key": "D",
-                "text": "Vào Ready queue"
+                "text": "Vào Ready queue cùng với các tiến trình khác"
               }
             ],
             "correct": [
@@ -1066,19 +1066,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Trạng thái như thể nó chỉ tạm dừng đúng điểm trước đó, các thanh ghi cần thiết được khôi phục chính xác"
+                "text": "Trạng thái như vừa tạm dừng đúng điểm cũ, các thanh ghi được khôi phục"
               },
               {
                 "key": "B",
-                "text": "Một bộ thanh ghi mới, bắt đầu lại từ lệnh đầu tiên"
+                "text": "Một bộ thanh ghi mới và bắt đầu lại từ lệnh đầu tiên của chương trình"
               },
               {
                 "key": "C",
-                "text": "Trạng thái của tiến trình P1 vừa chạy trước đó"
+                "text": "Trạng thái của tiến trình P1 vừa chạy trước đó, được giữ nguyên trên CPU"
               },
               {
                 "key": "D",
-                "text": "Stack của P1 thay cho stack của P0"
+                "text": "Stack của P1 được dùng thay thế cho stack của P0 để tiếp tục chạy"
               }
             ],
             "correct": [
@@ -1096,19 +1096,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì đó là lúc ứng dụng thực hiện công việc hữu ích"
+                "text": "Vì đây là lúc ứng dụng đang thực hiện công việc có ích cho người dùng"
               },
               {
                 "key": "B",
-                "text": "Vì đó là thời gian chờ I/O"
+                "text": "Vì đây là khoảng thời gian tiến trình phải chờ thao tác I/O hoàn tất"
               },
               {
                 "key": "C",
-                "text": "Vì hệ thống đang chuyển trạng thái nên chưa thực hiện công việc hữu ích của ứng dụng"
+                "text": "Vì hệ thống đang đổi trạng thái nên chưa thực hiện công việc hữu ích"
               },
               {
                 "key": "D",
-                "text": "Vì đó là thời gian tiến trình nằm trong Ready queue"
+                "text": "Vì đây là thời gian tiến trình phải nằm chờ trong Ready queue"
               }
             ],
             "correct": [
@@ -1126,19 +1126,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì luồng không cần lưu thanh ghi"
+                "text": "Vì luồng không cần lưu các thanh ghi khi chuyển đổi ngữ cảnh"
               },
               {
                 "key": "B",
-                "text": "Vì luồng không cần stack"
+                "text": "Vì luồng không cần có stack riêng để lưu lời gọi hàm của nó"
               },
               {
                 "key": "C",
-                "text": "Vì luồng luôn chạy trên nhiều lõi hơn"
+                "text": "Vì các luồng luôn được chạy trên nhiều lõi hơn các tiến trình"
               },
               {
                 "key": "D",
-                "text": "Vì các luồng chia sẻ không gian địa chỉ và nhiều tài nguyên nên ít trạng thái phải đổi"
+                "text": "Vì các luồng chia sẻ không gian địa chỉ nên ít trạng thái phải đổi"
               }
             ],
             "correct": [
@@ -1186,19 +1186,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Thời gian burst nhỏ nhất"
+                "text": "Thời gian burst nhỏ nhất trong số các tiến trình đang chờ"
               },
               {
                 "key": "B",
-                "text": "Thứ tự đến (AT tăng dần), không so sánh BT"
+                "text": "Thứ tự đến (AT tăng dần), không so sánh thời gian burst"
               },
               {
                 "key": "C",
-                "text": "Độ ưu tiên cao nhất"
+                "text": "Độ ưu tiên cao nhất trong số các tiến trình đang chờ"
               },
               {
                 "key": "D",
-                "text": "Thời gian còn lại ngắn nhất"
+                "text": "Thời gian còn lại ngắn nhất trong số các tiến trình"
               }
             ],
             "correct": [
@@ -1246,11 +1246,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "4"
+                "text": "4.25"
               },
               {
                 "key": "B",
-                "text": "3"
+                "text": "3.75"
               },
               {
                 "key": "C",
@@ -1258,7 +1258,7 @@
               },
               {
                 "key": "D",
-                "text": "7"
+                "text": "5.25"
               }
             ],
             "correct": [
@@ -1340,15 +1340,15 @@
               },
               {
                 "key": "B",
-                "text": "P1 tiếp tục chạy, P2 phải chờ P1 xong"
+                "text": "P1 tiếp tục chạy, P2 phải chờ cho đến khi P1 xong"
               },
               {
                 "key": "C",
-                "text": "P2 bị hủy"
+                "text": "P2 bị hủy vì đến muộn hơn P1 trong hàng đợi"
               },
               {
                 "key": "D",
-                "text": "Cả hai chạy cùng lúc trên một lõi"
+                "text": "Cả hai tiến trình chạy cùng lúc trên một lõi CPU"
               }
             ],
             "correct": [
@@ -1396,7 +1396,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "P1 kết thúc"
+                "text": "P1 kết thúc và giải phóng CPU cho tiến trình kế tiếp"
               },
               {
                 "key": "B",
@@ -1404,11 +1404,11 @@
               },
               {
                 "key": "C",
-                "text": "P1 tiếp tục chạy thêm 3 đơn vị"
+                "text": "P1 tiếp tục chạy thêm 3 đơn vị thời gian nữa"
               },
               {
                 "key": "D",
-                "text": "P1 chuyển sang Waiting"
+                "text": "P1 chuyển sang trạng thái Waiting để chờ sự kiện"
               }
             ],
             "correct": [
@@ -1542,7 +1542,7 @@
   "isPublished": true,
   "isDeleted": false,
   "createdAt": "2026-10-10T17:59:28.266Z",
-  "updatedAt": "2026-11-29T02:22:27.716Z",
+  "updatedAt": "2026-11-30T06:14:28.554Z",
   "description": "",
   "sampleSolution": "",
   "order": 0,
