@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T03:12:19.033Z",
-  "updatedAt": "2026-11-28T03:12:20.272Z",
+  "updatedAt": "2026-11-30T06:35:15.200Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -30,19 +30,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ thực hiện các phép tính số học"
+                "text": "Thực hiện các phép tính số học và hiển thị kết quả lên màn hình"
               },
               {
                 "key": "B",
-                "text": "Nhận thông tin vào, xử lý theo dãy lệnh nhớ sẵn, đưa thông tin ra và lưu giữ thông tin"
+                "text": "Nhận thông tin, xử lý theo dãy lệnh nhớ sẵn, xuất kết quả và lưu giữ"
               },
               {
                 "key": "C",
-                "text": "Chỉ lưu giữ thông tin"
+                "text": "Lưu giữ thông tin lâu dài và truy xuất khi người dùng yêu cầu"
               },
               {
                 "key": "D",
-                "text": "Chỉ nhận thông tin vào và đưa ra, không xử lý"
+                "text": "Nhận thông tin vào và đưa ra mà không thực hiện bước xử lý nào"
               }
             ],
             "correct": [
@@ -90,15 +90,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ CPU và đĩa cứng"
+                "text": "CPU, đĩa cứng, màn hình và bàn phím"
               },
               {
                 "key": "B",
-                "text": "Chỉ bàn phím và màn hình"
+                "text": "Bàn phím, chuột, màn hình và máy in"
               },
               {
                 "key": "C",
-                "text": "CPU, ROM và nguồn điện"
+                "text": "CPU, ROM, nguồn điện và bo mạch chủ"
               },
               {
                 "key": "D",
@@ -124,15 +124,15 @@
               },
               {
                 "key": "B",
-                "text": "Máy tính để bàn, máy chủ, máy nhúng"
+                "text": "Máy tính để bàn, máy chủ, máy nhúng, máy tính bảng"
               },
               {
                 "key": "C",
-                "text": "Máy tính xách tay và điện thoại"
+                "text": "Máy tính xách tay, điện thoại, máy tính bảng, đồng hồ"
               },
               {
                 "key": "D",
-                "text": "Máy tính cá nhân và máy in"
+                "text": "Máy tính cá nhân, máy in, máy quét, máy chiếu"
               }
             ],
             "correct": [
@@ -158,11 +158,11 @@
               },
               {
                 "key": "C",
-                "text": "Máy tính để bàn"
+                "text": "Máy tính để bàn (Desktop)"
               },
               {
                 "key": "D",
-                "text": "Siêu máy tính"
+                "text": "Siêu máy tính (Supercomputer)"
               }
             ],
             "correct": [
@@ -180,19 +180,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Giá thành chỉ vài chục USD"
+                "text": "Giá thành thấp, chỉ vài chục USD một máy"
               },
               {
                 "key": "B",
-                "text": "Luôn đặt ẩn trong thiết bị khác"
+                "text": "Luôn được đặt ẩn bên trong các thiết bị khác"
               },
               {
                 "key": "C",
-                "text": "Tốc độ tính toán, dung lượng bộ nhớ lớn và độ tin cậy cao; dùng trong mô hình Client/Server"
+                "text": "Tốc độ và dung lượng nhớ lớn, tin cậy cao; dùng trong mô hình Client/Server"
               },
               {
                 "key": "D",
-                "text": "Chỉ dùng cho một người dùng duy nhất"
+                "text": "Phục vụ riêng cho một người dùng tại một thời điểm"
               }
             ],
             "correct": [
@@ -210,19 +210,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Máy tính IAS, đặt theo ý tưởng 'chương trình được lưu trữ' (stored-program concept)"
+                "text": "Máy tính IAS, dựa trên ý tưởng chương trình được lưu trữ"
               },
               {
                 "key": "B",
-                "text": "Máy tính ENIAC"
+                "text": "Máy tính ENIAC, dựa trên ý tưởng lập trình bằng chuyển mạch"
               },
               {
                 "key": "C",
-                "text": "Máy tính UNIVAC I"
+                "text": "Máy tính UNIVAC I, dựa trên ý tưởng thương mại hoá máy tính"
               },
               {
                 "key": "D",
-                "text": "Máy tính IBM 701"
+                "text": "Máy tính IBM 701, dựa trên ý tưởng xử lý khoa học"
               }
             ],
             "correct": [
@@ -244,15 +244,15 @@
               },
               {
                 "key": "B",
-                "text": "Tổ chức máy tính"
+                "text": "Tổ chức máy tính (Computer Organization)"
               },
               {
                 "key": "C",
-                "text": "Công nghệ chế tạo phần cứng"
+                "text": "Công nghệ chế tạo phần cứng (Hardware Technology)"
               },
               {
                 "key": "D",
-                "text": "Hệ điều hành"
+                "text": "Hệ điều hành (Operating System)"
               }
             ],
             "correct": [
@@ -274,15 +274,15 @@
               },
               {
                 "key": "B",
-                "text": "Chỉ kiến trúc tập lệnh"
+                "text": "Kiến trúc tập lệnh, hệ điều hành và phần mềm ứng dụng"
               },
               {
                 "key": "C",
-                "text": "Chỉ tổ chức máy tính"
+                "text": "Tổ chức máy tính, phần mềm hệ thống và trình biên dịch"
               },
               {
                 "key": "D",
-                "text": "Chỉ phần cứng"
+                "text": "Phần cứng, hệ điều hành và ngôn ngữ lập trình"
               }
             ],
             "correct": [
@@ -300,19 +300,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tổ chức máy tính"
+                "text": "Tổ chức máy tính (Organization)"
               },
               {
                 "key": "B",
-                "text": "Phần cứng"
+                "text": "Phần cứng (Hardware)"
               },
               {
                 "key": "C",
-                "text": "Cả ba thay đổi nhanh như nhau"
+                "text": "Cả ba thay đổi như nhau"
               },
               {
                 "key": "D",
-                "text": "Kiến trúc tập lệnh"
+                "text": "Kiến trúc tập lệnh (ISA)"
               }
             ],
             "correct": [
@@ -330,11 +330,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kiến trúc tập lệnh"
+                "text": "Kiến trúc tập lệnh (ISA)"
               },
               {
                 "key": "B",
-                "text": "Tổ chức máy tính"
+                "text": "Tổ chức máy tính (Organization)"
               },
               {
                 "key": "C",
@@ -342,7 +342,7 @@
               },
               {
                 "key": "D",
-                "text": "Hệ điều hành"
+                "text": "Hệ điều hành (OS)"
               }
             ],
             "correct": [
@@ -360,15 +360,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kiến trúc tập lệnh"
+                "text": "Kiến trúc tập lệnh (Instruction Set Architecture)"
               },
               {
                 "key": "B",
-                "text": "Phần cứng"
+                "text": "Phần cứng (Hardware Technology)"
               },
               {
                 "key": "C",
-                "text": "Hệ điều hành"
+                "text": "Hệ điều hành (Operating System)"
               },
               {
                 "key": "D",
@@ -390,7 +390,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ tập lệnh"
+                "text": "Tập lệnh và hệ thống bus"
               },
               {
                 "key": "B",
@@ -398,11 +398,11 @@
               },
               {
                 "key": "C",
-                "text": "Bus và bộ nhớ"
+                "text": "Bus hệ thống và bộ nhớ chính"
               },
               {
                 "key": "D",
-                "text": "CPU và đĩa cứng"
+                "text": "CPU và đĩa cứng lưu trữ"
               }
             ],
             "correct": [
@@ -420,7 +420,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "CPU, RAM, ROM, đĩa cứng"
+                "text": "CPU, bộ nhớ RAM, bộ nhớ ROM, đĩa cứng"
               },
               {
                 "key": "B",
@@ -428,11 +428,11 @@
               },
               {
                 "key": "C",
-                "text": "Bàn phím, chuột, màn hình, máy in"
+                "text": "Bàn phím, chuột, màn hình, máy in, loa"
               },
               {
                 "key": "D",
-                "text": "CPU, ALU, thanh ghi, bus"
+                "text": "CPU, ALU, tập thanh ghi, bus địa chỉ, cache"
               }
             ],
             "correct": [
@@ -450,7 +450,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bộ nhớ chính"
+                "text": "Bộ nhớ chính (Main Memory)"
               },
               {
                 "key": "B",
@@ -458,11 +458,11 @@
               },
               {
                 "key": "C",
-                "text": "Hệ thống vào ra"
+                "text": "Hệ thống vào ra (I/O)"
               },
               {
                 "key": "D",
-                "text": "Liên kết hệ thống"
+                "text": "Liên kết hệ thống (Bus)"
               }
             ],
             "correct": [
@@ -484,15 +484,15 @@
               },
               {
                 "key": "B",
-                "text": "Hệ thống vào ra"
+                "text": "Hệ thống vào ra (I/O)"
               },
               {
                 "key": "C",
-                "text": "Liên kết hệ thống"
+                "text": "Liên kết hệ thống (Bus)"
               },
               {
                 "key": "D",
-                "text": "Thanh ghi cờ"
+                "text": "Thanh ghi cờ (Flag Register)"
               }
             ],
             "correct": [
@@ -510,19 +510,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Xử lý dữ liệu"
+                "text": "Xử lý và tính toán dữ liệu của chương trình"
               },
               {
                 "key": "B",
-                "text": "Kết nối và vận chuyển thông tin giữa các thành phần với nhau"
+                "text": "Kết nối, vận chuyển thông tin giữa các thành phần"
               },
               {
                 "key": "C",
-                "text": "Lưu trữ chương trình"
+                "text": "Lưu trữ chương trình và dữ liệu đang chạy"
               },
               {
                 "key": "D",
-                "text": "Điều khiển nguồn điện"
+                "text": "Điều khiển và cấp nguồn điện cho hệ thống"
               }
             ],
             "correct": [
@@ -540,11 +540,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cổng USB"
+                "text": "Cổng giao tiếp USB"
               },
               {
                 "key": "B",
-                "text": "Bộ nhớ đệm"
+                "text": "Bộ nhớ đệm cache"
               },
               {
                 "key": "C",
@@ -604,15 +604,15 @@
               },
               {
                 "key": "B",
-                "text": "Các chương trình và dữ liệu"
+                "text": "Tập hợp các chương trình và dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Hệ điều hành"
+                "text": "Hệ điều hành quản lý tài nguyên"
               },
               {
                 "key": "D",
-                "text": "Phần mềm ứng dụng"
+                "text": "Các phần mềm ứng dụng người dùng"
               }
             ],
             "correct": [
@@ -630,11 +630,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Transistor"
+                "text": "Transistor bán dẫn"
               },
               {
                 "key": "B",
-                "text": "Vi mạch SSI"
+                "text": "Vi mạch SSI, MSI"
               },
               {
                 "key": "C",
@@ -642,7 +642,7 @@
               },
               {
                 "key": "D",
-                "text": "Vi mạch VLSI"
+                "text": "Vi mạch VLSI, ULSI"
               }
             ],
             "correct": [
@@ -664,15 +664,15 @@
               },
               {
                 "key": "B",
-                "text": "Vi mạch VLSI"
+                "text": "Vi mạch VLSI, ULSI"
               },
               {
                 "key": "C",
-                "text": "Transistor"
+                "text": "Transistor bán dẫn"
               },
               {
                 "key": "D",
-                "text": "Vi mạch ULSI"
+                "text": "Vi mạch SSI, MSI"
               }
             ],
             "correct": [
@@ -694,11 +694,11 @@
               },
               {
                 "key": "B",
-                "text": "Transistor"
+                "text": "Transistor bán dẫn"
               },
               {
                 "key": "C",
-                "text": "Vi mạch VLSI"
+                "text": "Vi mạch VLSI, ULSI"
               },
               {
                 "key": "D",
@@ -720,19 +720,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đèn điện tử"
+                "text": "Đèn điện tử chân không"
               },
               {
                 "key": "B",
-                "text": "Transistor"
+                "text": "Transistor bán dẫn rời"
               },
               {
                 "key": "C",
-                "text": "Vi mạch VLSI"
+                "text": "Vi mạch VLSI mật độ cao"
               },
               {
                 "key": "D",
-                "text": "Vi mạch SSI"
+                "text": "Vi mạch SSI mật độ thấp"
               }
             ],
             "correct": [
@@ -784,11 +784,11 @@
               },
               {
                 "key": "B",
-                "text": "Easy Numerical Input And Control"
+                "text": "Electric Numerical Input And Control Computer"
               },
               {
                 "key": "C",
-                "text": "Electric Network Interface And Computer"
+                "text": "Electronic Network Interface And Computing"
               },
               {
                 "key": "D",
@@ -814,7 +814,7 @@
               },
               {
                 "key": "B",
-                "text": "1956, nặng khoảng 30 kg"
+                "text": "1956, nặng khoảng 300 kg"
               },
               {
                 "key": "C",
@@ -822,7 +822,7 @@
               },
               {
                 "key": "D",
-                "text": "1966, nặng khoảng 300 tấn"
+                "text": "1966, nặng khoảng 100 tấn"
               }
             ],
             "correct": [
@@ -840,19 +840,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hệ nhị phân; lập trình bằng ngôn ngữ C"
+                "text": "Hệ nhị phân; lập trình bằng ngôn ngữ bậc cao như C"
               },
               {
                 "key": "B",
-                "text": "Hệ thập phân; lập trình bằng cách thiết lập vị trí các chuyển mạch và cắm cáp nối"
+                "text": "Hệ thập phân; lập trình bằng chuyển mạch và cắm cáp nối"
               },
               {
                 "key": "C",
-                "text": "Hệ thập phân; lập trình bằng hợp ngữ"
+                "text": "Hệ thập phân; lập trình bằng ngôn ngữ hợp ngữ"
               },
               {
                 "key": "D",
-                "text": "Hệ nhị phân; lập trình bằng bàn phím"
+                "text": "Hệ nhị phân; lập trình bằng bàn phím và màn hình"
               }
             ],
             "correct": [
@@ -878,11 +878,11 @@
               },
               {
                 "key": "C",
-                "text": "Bắt đầu 1957, hoàn thành 1962"
+                "text": "Bắt đầu 1957, hoàn thành 1960"
               },
               {
                 "key": "D",
-                "text": "Bắt đầu 1927, hoàn thành 1932"
+                "text": "Bắt đầu 1927, hoàn thành 1935"
               }
             ],
             "correct": [
@@ -900,19 +900,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Princeton Institute for Advanced Studies"
+                "text": "Viện Nghiên cứu Cao cấp Princeton"
               },
               {
                 "key": "B",
-                "text": "Đại học Pennsylvania"
+                "text": "Đại học Pennsylvania ở Philadelphia"
               },
               {
                 "key": "C",
-                "text": "Viện IBM"
+                "text": "Phòng thí nghiệm của hãng IBM"
               },
               {
                 "key": "D",
-                "text": "Đại học Harvard"
+                "text": "Đại học Harvard ở Massachusetts"
               }
             ],
             "correct": [
@@ -930,19 +930,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bộ nhớ chỉ lưu dữ liệu, chương trình lập trình bằng cắm cáp"
+                "text": "Bộ nhớ chỉ lưu dữ liệu, còn chương trình được lập bằng cắm cáp nối"
               },
               {
                 "key": "B",
-                "text": "Bộ nhớ chính chứa cả chương trình và dữ liệu"
+                "text": "Bộ nhớ chính chứa cả chương trình lẫn dữ liệu cần xử lý"
               },
               {
                 "key": "C",
-                "text": "Bộ nhớ chính được đánh địa chỉ theo từng ngăn nhớ"
+                "text": "Bộ nhớ chính được đánh địa chỉ theo từng ngăn nhớ riêng"
               },
               {
                 "key": "D",
-                "text": "Đơn vị điều khiển nhận lệnh từ bộ nhớ, giải mã và thực hiện tuần tự"
+                "text": "Đơn vị điều khiển lấy lệnh từ bộ nhớ, giải mã rồi thực hiện"
               }
             ],
             "correct": [
@@ -972,7 +972,7 @@
               },
               {
                 "key": "D",
-                "text": "Số Hexa chỉ ở dạng ký tự"
+                "text": "Số Hexa dạng ký tự"
               }
             ],
             "correct": [
@@ -990,7 +990,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "IBM"
+                "text": "IBM Corporation (thành lập năm 1911)"
               },
               {
                 "key": "B",
@@ -998,11 +998,11 @@
               },
               {
                 "key": "C",
-                "text": "Intel"
+                "text": "Intel Corporation (thành lập năm 1968)"
               },
               {
                 "key": "D",
-                "text": "Apple"
+                "text": "Apple Computer Inc. (thành lập năm 1976)"
               }
             ],
             "correct": [
@@ -1020,19 +1020,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Là máy tính cá nhân đầu tiên"
+                "text": "Là máy tính cá nhân đầu tiên bán cho hộ gia đình"
               },
               {
                 "key": "B",
-                "text": "Là máy tính dùng vi xử lý đầu tiên"
+                "text": "Là máy tính đầu tiên dùng bộ vi xử lý một chip"
               },
               {
                 "key": "C",
-                "text": "Là máy tính lưu trữ chương trình đầu tiên của IBM, dùng cho tính toán khoa học"
+                "text": "Là máy lưu trữ chương trình đầu tiên của IBM, dùng tính toán khoa học"
               },
               {
                 "key": "D",
-                "text": "Là siêu máy tính đầu tiên"
+                "text": "Là siêu máy tính đầu tiên phục vụ tính toán thời tiết"
               }
             ],
             "correct": [
@@ -1050,11 +1050,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "IBM PC"
+                "text": "IBM PC của hãng IBM (ra đời năm 1981)"
               },
               {
                 "key": "B",
-                "text": "ENIAC"
+                "text": "ENIAC của Đại học Pennsylvania (năm 1946)"
               },
               {
                 "key": "C",
@@ -1062,7 +1062,7 @@
               },
               {
                 "key": "D",
-                "text": "UNIVAC I"
+                "text": "UNIVAC I của Eckert-Mauchly (ra đời năm 1951)"
               }
             ],
             "correct": [
@@ -1080,19 +1080,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ thực hiện vài chục phép tính một giây"
+                "text": "Thực hiện vài chục phép tính trong một giây; chưa có ngôn ngữ lập trình"
               },
               {
                 "key": "B",
-                "text": "Thực hiện hàng trăm nghìn phép cộng trong một giây; các ngôn ngữ lập trình bậc cao ra đời"
+                "text": "Thực hiện hàng trăm nghìn phép cộng một giây; xuất hiện ngôn ngữ bậc cao"
               },
               {
                 "key": "C",
-                "text": "Chưa có ngôn ngữ lập trình"
+                "text": "Thực hiện hàng tỷ phép tính một giây; xuất hiện bộ vi xử lý"
               },
               {
                 "key": "D",
-                "text": "Nặng 30 tấn và dùng đèn chân không"
+                "text": "Nặng khoảng 30 tấn, dùng đèn chân không và cắm cáp nối"
               }
             ],
             "correct": [
@@ -1110,19 +1110,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Màu sắc vỏ chip"
+                "text": "Màu sắc và kích thước vỏ chip"
               },
               {
                 "key": "B",
-                "text": "Hãng sản xuất"
+                "text": "Hãng sản xuất ra từng loại chip"
               },
               {
                 "key": "C",
-                "text": "Quy mô tích hợp (số transistor trên một chip)"
+                "text": "Quy mô tích hợp (số transistor trên chip)"
               },
               {
                 "key": "D",
-                "text": "Loại hệ điều hành"
+                "text": "Loại hệ điều hành chạy trên chip"
               }
             ],
             "correct": [
@@ -1148,11 +1148,11 @@
               },
               {
                 "key": "C",
-                "text": "Pentium"
+                "text": "Intel Pentium"
               },
               {
                 "key": "D",
-                "text": "Intel 4004 (1971)"
+                "text": "Intel 4004"
               }
             ],
             "correct": [
@@ -1170,19 +1170,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Số transistor trên chip sẽ gấp đôi sau khoảng 18 tháng"
+                "text": "Số transistor trên một chip tăng gấp đôi sau khoảng 18 tháng"
               },
               {
                 "key": "B",
-                "text": "Tốc độ CPU tăng gấp đôi mỗi tháng"
+                "text": "Tốc độ xung nhịp CPU tăng gấp đôi sau mỗi tháng"
               },
               {
                 "key": "C",
-                "text": "Giá chip tăng gấp đôi mỗi năm"
+                "text": "Giá thành chip tăng gấp đôi sau mỗi năm sản xuất"
               },
               {
                 "key": "D",
-                "text": "Dung lượng RAM giảm một nửa sau 18 tháng"
+                "text": "Dung lượng RAM giảm một nửa sau khoảng 18 tháng"
               }
             ],
             "correct": [
@@ -1200,7 +1200,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đường dẫn ngắn hơn, mật độ cao hơn"
+                "text": "Đường dẫn ngắn hơn nên tốc độ xử lý cao hơn"
               },
               {
                 "key": "B",
@@ -1208,11 +1208,11 @@
               },
               {
                 "key": "C",
-                "text": "Ít chip liên kết với nhau hơn nên tăng độ tin cậy"
+                "text": "Ít chip liên kết với nhau nên tăng độ tin cậy"
               },
               {
                 "key": "D",
-                "text": "Giá thành chip tăng mạnh"
+                "text": "Giá thành mỗi chip tăng lên rất mạnh"
               }
             ],
             "correct": [
@@ -1230,19 +1230,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đèn điện tử, rơ-le, cáp nối"
+                "text": "Đèn điện tử chân không, rơ-le, cáp nối, chuyển mạch"
               },
               {
                 "key": "B",
-                "text": "Ổ đĩa mềm, băng từ, thẻ đục lỗ"
+                "text": "Ổ đĩa mềm, băng từ, thẻ đục lỗ, màn hình CRT"
               },
               {
                 "key": "C",
-                "text": "Bộ vi xử lý, chipset, bộ nhớ bán dẫn, bộ vi điều khiển"
+                "text": "Bộ vi xử lý, chipset, bộ nhớ bán dẫn, vi điều khiển"
               },
               {
                 "key": "D",
-                "text": "Chỉ bộ vi xử lý"
+                "text": "Bộ vi xử lý, ổ đĩa cứng, bàn phím, màn hình"
               }
             ],
             "correct": [
@@ -1260,7 +1260,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bộ nhớ bán dẫn"
+                "text": "Bộ nhớ bán dẫn dung lượng lớn trên một chip"
               },
               {
                 "key": "B",
@@ -1268,11 +1268,11 @@
               },
               {
                 "key": "C",
-                "text": "Vi mạch điều khiển tổng hợp"
+                "text": "Vi mạch điều khiển tổng hợp tín hiệu cho bo mạch"
               },
               {
                 "key": "D",
-                "text": "Bộ vi xử lý 4 bit"
+                "text": "Bộ vi xử lý 4 bit dùng cho máy tính cá nhân"
               }
             ],
             "correct": [
@@ -1290,11 +1290,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bộ xử lý 4 bit"
+                "text": "Bộ xử lý 4 bit một lõi"
               },
               {
                 "key": "B",
-                "text": "Bộ xử lý 8 bit"
+                "text": "Bộ xử lý 8 bit một lõi"
               },
               {
                 "key": "C",
@@ -1302,7 +1302,7 @@
               },
               {
                 "key": "D",
-                "text": "Bộ xử lý dùng đèn chân không"
+                "text": "Bộ xử lý dùng transistor rời"
               }
             ],
             "correct": [
@@ -1350,15 +1350,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "IBM PC"
+                "text": "IBM PC 5150"
               },
               {
                 "key": "B",
-                "text": "Macintosh"
+                "text": "Macintosh 128K"
               },
               {
                 "key": "C",
-                "text": "Altair"
+                "text": "Altair 8800"
               },
               {
                 "key": "D",
@@ -1384,7 +1384,7 @@
               },
               {
                 "key": "B",
-                "text": "Kiến trúc trong và ngoài 32 bit"
+                "text": "Kiến trúc trong 32 bit và bus ngoài 32 bit"
               },
               {
                 "key": "C",
@@ -1444,15 +1444,15 @@
               },
               {
                 "key": "B",
-                "text": "Apple"
+                "text": "Apple Computer Inc."
               },
               {
                 "key": "C",
-                "text": "Motorola"
+                "text": "Motorola Semiconductor"
               },
               {
                 "key": "D",
-                "text": "Digital Research"
+                "text": "Digital Research Inc."
               }
             ],
             "correct": [
@@ -1504,15 +1504,15 @@
               },
               {
                 "key": "B",
-                "text": "1,3 GHz với 42 triệu bóng bán dẫn"
+                "text": "1,3 GHz và 1,5 GHz với 42 triệu bóng bán dẫn"
               },
               {
                 "key": "C",
-                "text": "4,77 MHz với 29 000 bóng bán dẫn"
+                "text": "4,77 MHz và 8 MHz với 29 000 bóng bán dẫn"
               },
               {
                 "key": "D",
-                "text": "3,2 GHz với 2 triệu bóng bán dẫn"
+                "text": "3,2 GHz và 3,4 GHz với 2 triệu bóng bán dẫn"
               }
             ],
             "correct": [
@@ -1560,19 +1560,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chipset"
+                "text": "Chipset (cầu bắc, cầu nam)"
               },
               {
                 "key": "B",
-                "text": "BIOS"
+                "text": "BIOS (Basic Input/Output System)"
               },
               {
                 "key": "C",
-                "text": "Socket"
+                "text": "Socket gắn CPU"
               },
               {
                 "key": "D",
-                "text": "Chip tạo xung (nhịp)"
+                "text": "Chip tạo xung nhịp (clock chip)"
               }
             ],
             "correct": [
@@ -1590,7 +1590,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lưu dữ liệu người dùng lâu dài"
+                "text": "Lưu trữ dữ liệu người dùng lâu dài"
               },
               {
                 "key": "B",
@@ -1598,11 +1598,11 @@
               },
               {
                 "key": "C",
-                "text": "Điều khiển tốc độ quạt"
+                "text": "Điều khiển tốc độ quạt làm mát"
               },
               {
                 "key": "D",
-                "text": "Kết nối mạng LAN"
+                "text": "Kết nối máy tính với mạng LAN"
               }
             ],
             "correct": [
@@ -1620,19 +1620,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cấp nguồn cho CPU"
+                "text": "Cấp nguồn điện ổn định cho CPU"
               },
               {
                 "key": "B",
-                "text": "Lưu trữ BIOS"
+                "text": "Lưu trữ chương trình BIOS và cấu hình"
               },
               {
                 "key": "C",
-                "text": "Kết nối với các thành phần khác của máy tính"
+                "text": "Kết nối CPU với các thành phần khác"
               },
               {
                 "key": "D",
-                "text": "Tạo xung nhịp"
+                "text": "Tạo xung nhịp cho toàn bộ hệ thống"
               }
             ],
             "correct": [
@@ -1650,19 +1650,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kết nối card màn hình, âm thanh, video hay mạng"
+                "text": "Kết nối card màn hình, âm thanh hay mạng"
               },
               {
                 "key": "B",
-                "text": "Gắn CPU"
+                "text": "Gắn bộ vi xử lý CPU lên bo mạch"
               },
               {
                 "key": "C",
-                "text": "Gắn ổ đĩa cứng IDE"
+                "text": "Gắn ổ đĩa cứng IDE vào bo mạch"
               },
               {
                 "key": "D",
-                "text": "Cấp nguồn"
+                "text": "Cấp nguồn điện cho bo mạch chủ"
               }
             ],
             "correct": [
@@ -1718,7 +1718,7 @@
               },
               {
                 "key": "C",
-                "text": "25 lần"
+                "text": "2,5 lần"
               },
               {
                 "key": "D",
@@ -1808,11 +1808,11 @@
               },
               {
                 "key": "C",
-                "text": "t<sub>CPU</sub> = n / T<sub>0</sub>"
+                "text": "t<sub>CPU</sub> = n / T<sub>0</sub> = f<sub>0</sub> / n"
               },
               {
                 "key": "D",
-                "text": "t<sub>CPU</sub> = n + T<sub>0</sub>"
+                "text": "t<sub>CPU</sub> = n + T<sub>0</sub> = n + f<sub>0</sub>"
               }
             ],
             "correct": [
@@ -1830,19 +1830,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tăng n và giảm f<sub>0</sub>"
+                "text": "Tăng số chu kỳ n đồng thời giảm tần số f<sub>0</sub>"
               },
               {
                 "key": "B",
-                "text": "Tăng chu kỳ xung nhịp"
+                "text": "Tăng chu kỳ xung nhịp T<sub>0</sub> của bộ xử lý"
               },
               {
                 "key": "C",
-                "text": "Giảm số chu kỳ xung nhịp n hoặc tăng tần số xung nhịp f<sub>0</sub>"
+                "text": "Giảm số chu kỳ n hoặc tăng tần số f<sub>0</sub>"
               },
               {
                 "key": "D",
-                "text": "Giảm số lệnh nhưng tăng CPI gấp đôi"
+                "text": "Giảm số lệnh IC nhưng tăng CPI lên gấp đôi"
               }
             ],
             "correct": [
@@ -1988,11 +1988,11 @@
               },
               {
                 "key": "C",
-                "text": "Máy A nhanh hơn máy B 2 lần"
+                "text": "Máy A nhanh hơn máy B 1,5 lần"
               },
               {
                 "key": "D",
-                "text": "Hai máy nhanh như nhau"
+                "text": "Hai máy có hiệu năng bằng nhau"
               }
             ],
             "correct": [
@@ -2100,19 +2100,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ màu sắc vỏ máy"
+                "text": "Màu sắc và kiểu dáng của vỏ máy"
               },
               {
                 "key": "B",
-                "text": "Chỉ dung lượng đĩa cứng"
+                "text": "Dung lượng đĩa cứng và độ phân giải màn hình"
               },
               {
                 "key": "C",
-                "text": "Chỉ hệ điều hành"
+                "text": "Hệ điều hành và giao diện đồ hoạ người dùng"
               },
               {
                 "key": "D",
-                "text": "Thuật toán, ngôn ngữ lập trình, chương trình dịch và kiến trúc tập lệnh"
+                "text": "Thuật toán, ngôn ngữ lập trình, chương trình dịch và ISA"
               }
             ],
             "correct": [
@@ -2134,7 +2134,7 @@
               },
               {
                 "key": "B",
-                "text": "Mega Input Per Second"
+                "text": "Million Input Processes Per Second"
               },
               {
                 "key": "C",
@@ -2168,11 +2168,11 @@
               },
               {
                 "key": "C",
-                "text": "MIPS = CPI / f<sub>0</sub>"
+                "text": "MIPS = CPI / (f<sub>0</sub> × 10<sup>6</sup>)"
               },
               {
                 "key": "D",
-                "text": "MIPS = f<sub>0</sub> × 10<sup>6</sup>"
+                "text": "MIPS = f<sub>0</sub> × CPI / 10<sup>6</sup>"
               }
             ],
             "correct": [
@@ -2250,19 +2250,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Số triệu phép toán số dấu phẩy động thực hiện trên một giây"
+                "text": "Số triệu phép toán dấu phẩy động trên một giây"
               },
               {
                 "key": "B",
-                "text": "Số triệu lệnh trên một giây"
+                "text": "Số triệu lệnh bất kỳ thực hiện trên một giây"
               },
               {
                 "key": "C",
-                "text": "Số triệu byte trên một giây"
+                "text": "Số triệu byte truyền qua bus trên một giây"
               },
               {
                 "key": "D",
-                "text": "Số triệu bit nhớ"
+                "text": "Số triệu bit nhớ có trong bộ nhớ chính"
               }
             ],
             "correct": [
