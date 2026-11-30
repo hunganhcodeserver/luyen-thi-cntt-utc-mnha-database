@@ -11,7 +11,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-10-14T13:58:39.194Z",
-  "updatedAt": "2026-10-14T19:56:44.935Z",
+  "updatedAt": "2026-11-30T06:17:33.672Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -45,7 +45,7 @@
             "correct": [
               "B"
             ],
-            "explanationHtml": "Ví dụ: &lt;code&gt;count&lt;/code&gt;, &lt;code&gt;loop&lt;/code&gt; là các địa chỉ ký hiệu trong mã nguồn.",
+            "explanationHtml": "Ví dụ: <code>count</code>, <code>loop</code> là các địa chỉ ký hiệu trong mã nguồn.",
             "multi": false,
             "id": "mcq-1",
             "clusterId": null
@@ -87,19 +87,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nếu chuyển chương trình sang vị trí khác trong RAM thì phải biên dịch lại"
+                "text": "Chuyển chương trình sang vị trí khác trong RAM thì phải biên dịch lại"
               },
               {
                 "key": "B",
-                "text": "Không thể dùng được thanh ghi base"
+                "text": "Chương trình sẽ không thể sử dụng được thanh ghi base trong khi chạy"
               },
               {
                 "key": "C",
-                "text": "Chương trình không thể chứa biến toàn cục"
+                "text": "Chương trình không thể chứa các biến toàn cục trong phần dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Luôn cần MMU để dịch địa chỉ"
+                "text": "Hệ thống bắt buộc phải có MMU để dịch địa chỉ cho chương trình"
               }
             ],
             "correct": [
@@ -117,19 +117,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ cần ổ đĩa tốc độ cao"
+                "text": "Ổ đĩa có tốc độ truy xuất cao và có dung lượng thật lớn"
               },
               {
                 "key": "B",
-                "text": "MMU, thanh ghi base/limit, bảng trang hoặc bảng đoạn"
+                "text": "MMU cùng thanh ghi base/limit, bảng trang hoặc bảng đoạn"
               },
               {
                 "key": "C",
-                "text": "Chỉ cần bộ nhớ đệm L1"
+                "text": "Bộ nhớ đệm L1 có dung lượng lớn và tốc độ truy cập cao"
               },
               {
                 "key": "D",
-                "text": "Không cần phần cứng đặc biệt"
+                "text": "Không cần phần cứng đặc biệt nào ngoài CPU thông thường"
               }
             ],
             "correct": [
@@ -207,19 +207,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "MMU trả về địa chỉ vật lý 104000"
+                "text": "MMU trả về địa chỉ vật lý là 104000"
               },
               {
                 "key": "B",
-                "text": "MMU trả về địa chỉ vật lý 14000"
+                "text": "MMU trả về địa chỉ vật lý là 14000"
               },
               {
                 "key": "C",
-                "text": "Địa chỉ vượt giới hạn, hệ điều hành báo lỗi"
+                "text": "Địa chỉ vượt giới hạn nên hệ điều hành báo lỗi"
               },
               {
                 "key": "D",
-                "text": "MMU tự động tăng limit lên 90000"
+                "text": "MMU tự động tăng giá trị limit lên thành 90000"
               }
             ],
             "correct": [
@@ -241,15 +241,15 @@
               },
               {
                 "key": "B",
-                "text": "Tăng tốc độ CPU"
+                "text": "Tăng tốc độ xử lý của CPU khi chạy nhiều tiến trình"
               },
               {
                 "key": "C",
-                "text": "Giảm số lần truy cập đĩa"
+                "text": "Giảm số lần truy cập đĩa trong quá trình thực thi"
               },
               {
                 "key": "D",
-                "text": "Loại bỏ hoàn toàn phân mảnh"
+                "text": "Loại bỏ hoàn toàn hiện tượng phân mảnh bộ nhớ"
               }
             ],
             "correct": [
@@ -301,15 +301,15 @@
               },
               {
                 "key": "B",
-                "text": "Đưa tiến trình từ ổ đĩa vào bộ nhớ chính"
+                "text": "Đưa tiến trình từ ổ đĩa vào lại bộ nhớ chính để chạy"
               },
               {
                 "key": "C",
-                "text": "Chuyển quyền điều khiển CPU giữa hai tiến trình"
+                "text": "Chuyển quyền điều khiển CPU giữa hai tiến trình khác nhau"
               },
               {
                 "key": "D",
-                "text": "Sao chép nhân hệ điều hành vào user space"
+                "text": "Sao chép nhân hệ điều hành vào vùng nhớ của người dùng"
               }
             ],
             "correct": [
@@ -357,19 +357,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì I/O luôn nhanh hơn swapping"
+                "text": "Vì thao tác I/O luôn nhanh hơn thao tác swapping nhiều lần"
               },
               {
                 "key": "B",
-                "text": "Vì tiến trình I/O không có bảng trang"
+                "text": "Vì tiến trình đang thực hiện I/O không có bảng trang để ánh xạ"
               },
               {
                 "key": "C",
-                "text": "Vì thiết bị có thể đang đọc/ghi trực tiếp vào vùng nhớ đó, di chuyển sẽ làm dữ liệu đi sai chỗ"
+                "text": "Vì thiết bị có thể đang đọc/ghi trực tiếp vào vùng đó, di chuyển sẽ sai chỗ"
               },
               {
                 "key": "D",
-                "text": "Vì vùng swap không chứa được dữ liệu I/O"
+                "text": "Vì vùng swap trên đĩa không chứa được dữ liệu của thao tác I/O"
               }
             ],
             "correct": [
@@ -387,19 +387,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tiến trình ưu tiên thấp bị đưa ra vùng swap để nhường RAM cho tiến trình ưu tiên cao"
+                "text": "Tiến trình ưu tiên thấp bị đưa ra vùng swap nhường RAM cho tiến trình ưu tiên cao"
               },
               {
                 "key": "B",
-                "text": "Tiến trình ưu tiên cao bị đưa ra để chạy tiến trình ưu tiên thấp"
+                "text": "Tiến trình ưu tiên cao bị đưa ra vùng swap để chạy tiến trình ưu tiên thấp"
               },
               {
                 "key": "C",
-                "text": "Hai tiến trình đổi chỗ cho nhau trong RAM"
+                "text": "Hai tiến trình đổi chỗ trực tiếp cho nhau ngay trong RAM mà không dùng đĩa"
               },
               {
                 "key": "D",
-                "text": "Gom các vùng trống thành một khối lớn"
+                "text": "Gom các vùng trống rải rác trong RAM lại thành một khối lớn liền nhau"
               }
             ],
             "correct": [
@@ -417,19 +417,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tăng số tiến trình chạy song song"
+                "text": "Tăng số lượng tiến trình có thể chạy song song với nhau"
               },
               {
                 "key": "B",
-                "text": "Cho phép chương trình lớn hơn phần RAM dành cho nó vẫn có thể chạy"
+                "text": "Cho phép chương trình lớn hơn phần RAM được cấp vẫn có thể chạy"
               },
               {
                 "key": "C",
-                "text": "Loại bỏ phân mảnh ngoài"
+                "text": "Loại bỏ hiện tượng phân mảnh ngoài trong bộ nhớ chính"
               },
               {
                 "key": "D",
-                "text": "Giảm thời gian tra bảng trang"
+                "text": "Giảm thời gian tra cứu bảng trang khi dịch địa chỉ"
               }
             ],
             "correct": [
@@ -507,19 +507,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cả hai đều do hệ điều hành quản lý hoàn toàn"
+                "text": "Cả hai đều do hệ điều hành quản lý hoàn toàn, chương trình không can thiệp"
               },
               {
                 "key": "B",
-                "text": "Swapping đổi các mô-đun trong cùng chương trình, Overlay đổi toàn bộ tiến trình"
+                "text": "Swapping đổi các mô-đun của cùng một chương trình, Overlay đổi cả tiến trình"
               },
               {
                 "key": "C",
-                "text": "Overlay giải phóng RAM cho tiến trình khác, Swapping chạy chương trình lớn trong RAM nhỏ"
+                "text": "Overlay giải phóng RAM cho tiến trình khác, Swapping chạy chương trình lớn"
               },
               {
                 "key": "D",
-                "text": "Swapping đổi tiến trình do hệ điều hành quản lý, Overlay đổi các phần của chương trình do chương trình/bộ nạp/trình liên kết quản lý"
+                "text": "Swapping đổi cả tiến trình do HĐH quản lý; Overlay đổi từng phần do chương trình quản lý"
               }
             ],
             "correct": [
@@ -567,19 +567,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tổng RAM trống đủ nhưng bị chia thành nhiều vùng nhỏ"
+                "text": "Tổng RAM trống đủ nhưng bị chia thành nhiều vùng nhỏ rời nhau"
               },
               {
                 "key": "B",
-                "text": "Hệ thống cấp vùng nhớ lớn hơn nhu cầu thật, phần thừa nằm ngay bên trong vùng đã cấp"
+                "text": "Hệ thống cấp vùng nhớ lớn hơn nhu cầu, phần thừa nằm ngay trong vùng đã cấp"
               },
               {
                 "key": "C",
-                "text": "Tiến trình bị swap ra đĩa"
+                "text": "Tiến trình bị đưa ra đĩa swap nhưng vẫn còn chiếm bảng trang"
               },
               {
                 "key": "D",
-                "text": "Bảng trang quá lớn"
+                "text": "Bảng trang có kích thước quá lớn nên chiếm nhiều bộ nhớ"
               }
             ],
             "correct": [
@@ -597,19 +597,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cấp khối cố định lớn hơn nhu cầu"
+                "text": "Hệ thống cấp khối cố định lớn hơn nhu cầu thực tế của tiến trình"
               },
               {
                 "key": "B",
-                "text": "Trang cuối của tiến trình không dùng hết"
+                "text": "Trang cuối cùng của tiến trình không được sử dụng hết dung lượng"
               },
               {
                 "key": "C",
-                "text": "Tổng RAM trống đủ lớn nhưng bị chia thành nhiều vùng nhỏ nên không có vùng liền nhau đủ chứa tiến trình"
+                "text": "Tổng RAM trống đủ lớn nhưng bị chia nhỏ nên không có vùng liền nhau đủ chứa"
               },
               {
                 "key": "D",
-                "text": "Tiến trình dùng chung mã thư viện"
+                "text": "Nhiều tiến trình dùng chung mã thư viện nên chiếm ít bộ nhớ hơn"
               }
             ],
             "correct": [
@@ -897,19 +897,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Địa chỉ được gán khi biên dịch"
+                "text": "Địa chỉ được gán ngay tại thời điểm biên dịch chương trình"
               },
               {
                 "key": "B",
-                "text": "Địa chỉ được gán khi nạp chương trình và không di chuyển sau đó"
+                "text": "Địa chỉ được gán khi nạp chương trình và không thay đổi sau đó"
               },
               {
                 "key": "C",
-                "text": "Mọi tiến trình đều đang thực hiện I/O"
+                "text": "Mọi tiến trình trong hệ thống đều đang thực hiện thao tác I/O"
               },
               {
                 "key": "D",
-                "text": "Địa chỉ được gán lúc chạy để MMU cập nhật vị trí mới mà không phải sửa chương trình"
+                "text": "Địa chỉ được gán lúc chạy nên MMU cập nhật vị trí mới mà không sửa mã"
               }
             ],
             "correct": [
@@ -987,19 +987,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chia chương trình thành các trang và RAM thành các khung cùng kích thước, các trang không cần nằm cạnh nhau"
+                "text": "Chia chương trình thành trang, RAM thành khung cùng kích thước, không cần liền kề"
               },
               {
                 "key": "B",
-                "text": "Chia chương trình theo các phần có ý nghĩa như mã, dữ liệu, heap, stack"
+                "text": "Chia chương trình theo phần có ý nghĩa như mã, dữ liệu, heap và stack"
               },
               {
                 "key": "C",
-                "text": "Chia RAM thành các vùng cố định có kích thước khác nhau"
+                "text": "Chia RAM thành các vùng cố định có kích thước khác nhau cho từng tiến trình"
               },
               {
                 "key": "D",
-                "text": "Đưa toàn bộ tiến trình ra vùng swap"
+                "text": "Đưa toàn bộ tiến trình ra vùng swap trên đĩa rồi nạp lại khi cần thiết"
               }
             ],
             "correct": [
@@ -1017,19 +1017,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Có phân mảnh ngoài nhưng không có phân mảnh trong"
+                "text": "Có phân mảnh ngoài nhưng không có phân mảnh trong (thường ở khối cuối)"
               },
               {
                 "key": "B",
-                "text": "Không có phân mảnh ngoài nhưng vẫn có phân mảnh trong (thường ở trang cuối)"
+                "text": "Không có phân mảnh ngoài nhưng vẫn có phân mảnh trong (ở trang cuối)"
               },
               {
                 "key": "C",
-                "text": "Không có cả hai loại phân mảnh"
+                "text": "Không có phân mảnh ngoài lẫn phân mảnh trong ở bất kỳ trang nào"
               },
               {
                 "key": "D",
-                "text": "Có cả hai loại phân mảnh nghiêm trọng"
+                "text": "Có cả hai loại phân mảnh ở mức nghiêm trọng như phân đoạn"
               }
             ],
             "correct": [
@@ -1065,7 +1065,7 @@
             "correct": [
               "B"
             ],
-            "explanationHtml": "d = 10 bit (1 KB = 2&lt;sup&gt;10&lt;/sup&gt;), p = 3 bit (8 = 2&lt;sup&gt;3&lt;/sup&gt;), tổng 13 bit.",
+            "explanationHtml": "d = 10 bit (1 KB = 2<sup>10</sup>), p = 3 bit (8 = 2<sup>3</sup>), tổng 13 bit.",
             "multi": false,
             "id": "mcq-35",
             "clusterId": null
@@ -1095,7 +1095,7 @@
             "correct": [
               "D"
             ],
-            "explanationHtml": "frame = 5 bit (32 = 2&lt;sup&gt;5&lt;/sup&gt;) cộng d = 10 bit, tổng 15 bit.",
+            "explanationHtml": "frame = 5 bit (32 = 2<sup>5</sup>) cộng d = 10 bit, tổng 15 bit.",
             "multi": false,
             "id": "mcq-36",
             "clusterId": null
@@ -1227,19 +1227,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Báo lỗi và dừng tiến trình"
+                "text": "Báo lỗi truy cập và dừng ngay tiến trình đang chạy"
               },
               {
                 "key": "B",
-                "text": "Truy cập thẳng bộ nhớ vật lý bằng địa chỉ logic"
+                "text": "Truy cập thẳng bộ nhớ vật lý bằng chính địa chỉ logic"
               },
               {
                 "key": "C",
-                "text": "Đọc bảng trang trong RAM để tìm khung rồi mới truy cập dữ liệu"
+                "text": "Đọc bảng trang trong RAM để tìm khung rồi truy cập dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Xóa toàn bộ bảng trang"
+                "text": "Xóa toàn bộ bảng trang trong RAM rồi tạo lại từ đầu"
               }
             ],
             "correct": [
@@ -1257,19 +1257,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Trang chỉ được đọc"
+                "text": "Trang chỉ được phép đọc, không được phép ghi hay thực thi"
               },
               {
                 "key": "B",
-                "text": "Trang đã bị thay đổi (dirty)"
+                "text": "Trang đã bị thay đổi nội dung (dirty) kể từ lần nạp gần nhất"
               },
               {
                 "key": "C",
-                "text": "Trang đang được dùng chung"
+                "text": "Trang đang được nhiều tiến trình khác nhau cùng dùng chung"
               },
               {
                 "key": "D",
-                "text": "Trang không thuộc vùng nhớ hợp lệ hoặc không hiện diện, truy cập sẽ báo lỗi"
+                "text": "Trang không hợp lệ hoặc không hiện diện, truy cập sẽ báo lỗi"
               }
             ],
             "correct": [
@@ -1287,7 +1287,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chọn bảng trang con"
+                "text": "Chọn bảng trang con trong bảng trang ngoài"
               },
               {
                 "key": "B",
@@ -1295,17 +1295,17 @@
               },
               {
                 "key": "C",
-                "text": "Xác định độ lệch trong khung"
+                "text": "Xác định độ lệch trong khung trang vật lý"
               },
               {
                 "key": "D",
-                "text": "Xác định số hiệu tiến trình"
+                "text": "Xác định số hiệu tiến trình đang truy cập"
               }
             ],
             "correct": [
               "B"
             ],
-            "explanationHtml": "p&lt;sub&gt;1&lt;/sub&gt; chọn bảng trang con; p&lt;sub&gt;2&lt;/sub&gt; chọn mục trong bảng con để tìm khung; độ lệch d vẫn giữ nguyên.",
+            "explanationHtml": "p<sub>1</sub> chọn bảng trang con; p<sub>2</sub> chọn mục trong bảng con để tìm khung; độ lệch d vẫn giữ nguyên.",
             "multi": false,
             "id": "mcq-43",
             "clusterId": null
@@ -1377,19 +1377,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đoạn dữ liệu của P1"
+                "text": "Đoạn dữ liệu riêng của tiến trình P1 đang chạy"
               },
               {
                 "key": "B",
-                "text": "Đoạn dữ liệu của P2"
+                "text": "Đoạn dữ liệu riêng của tiến trình P2 đang chạy"
               },
               {
                 "key": "C",
-                "text": "Đoạn code dùng chung (Read/Execute)"
+                "text": "Đoạn code dùng chung (quyền Read/Execute)"
               },
               {
                 "key": "D",
-                "text": "Cả đoạn code và đoạn dữ liệu"
+                "text": "Cả đoạn code và đoạn dữ liệu của hai tiến trình"
               }
             ],
             "correct": [
@@ -1526,7 +1526,7 @@
             "id": "mcq-c1",
             "from": 24,
             "to": 26,
-            "text": "Các khoảng trống theo thứ tự là &lt;b&gt;100KB, 500KB, 200KB, 300KB, 600KB&lt;/b&gt;. Các tiến trình đến lần lượt cần &lt;b&gt;212KB, 417KB, 112KB, 426KB&lt;/b&gt;. Dùng dữ kiện này trả lời ba câu sau.",
+            "text": "Các khoảng trống theo thứ tự là <b>100KB, 500KB, 200KB, 300KB, 600KB</b>. Các tiến trình đến lần lượt cần <b>212KB, 417KB, 112KB, 426KB</b>. Dùng dữ kiện này trả lời ba câu sau.",
             "image": null,
             "questionIds": [
               "mcq-24",
@@ -1538,7 +1538,7 @@
             "id": "mcq-c2",
             "from": 27,
             "to": 29,
-            "text": "Các khoảng trống theo thứ tự là &lt;b&gt;200KB, 400KB, 600KB, 300KB, 500KB&lt;/b&gt;. Bốn tiến trình đến lần lượt: &lt;b&gt;P1 = 220KB, P2 = 250KB, P3 = 550KB, P4 = 320KB&lt;/b&gt;. Dùng dữ kiện này trả lời ba câu sau.",
+            "text": "Các khoảng trống theo thứ tự là <b>200KB, 400KB, 600KB, 300KB, 500KB</b>. Bốn tiến trình đến lần lượt: <b>P1 = 220KB, P2 = 250KB, P3 = 550KB, P4 = 320KB</b>. Dùng dữ kiện này trả lời ba câu sau.",
             "image": null,
             "questionIds": [
               "mcq-27",
@@ -1550,7 +1550,7 @@
             "id": "mcq-c3",
             "from": 48,
             "to": 50,
-            "text": "Cho chuỗi truy xuất bộ nhớ: &lt;b&gt;1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 4, 1, 2, 3, 5&lt;/b&gt;. Bộ nhớ vật lý có &lt;b&gt;4 khung trang&lt;/b&gt;, ban đầu trống. Dùng dữ kiện này trả lời ba câu sau.",
+            "text": "Cho chuỗi truy xuất bộ nhớ: <b>1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 4, 1, 2, 3, 5</b>. Bộ nhớ vật lý có <b>4 khung trang</b>, ban đầu trống. Dùng dữ kiện này trả lời ba câu sau.",
             "image": null,
             "questionIds": [
               "mcq-48",
@@ -1569,5 +1569,8 @@
   "aiKeyId": null,
   "updatedBy": null,
   "deletedAt": null,
-  "deletedBy": null
+  "deletedBy": null,
+  "visibility": "public",
+  "allowedUserIds": [],
+  "allowedGroupIds": []
 }
