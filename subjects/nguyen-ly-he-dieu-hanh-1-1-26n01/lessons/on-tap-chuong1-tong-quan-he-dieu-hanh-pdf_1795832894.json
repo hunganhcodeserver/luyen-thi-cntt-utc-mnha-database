@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T02:28:14.917Z",
-  "updatedAt": "2026-11-28T02:40:34.767Z",
+  "updatedAt": "2026-11-30T06:20:38.803Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -30,19 +30,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lớp phần mềm trung gian giữa người dùng, chương trình ứng dụng và phần cứng máy tính"
+                "text": "Lớp phần mềm trung gian giữa người dùng, ứng dụng và phần cứng máy tính"
               },
               {
                 "key": "B",
-                "text": "Một chương trình ứng dụng văn phòng được cài sẵn trên máy tính"
+                "text": "Phần mềm ứng dụng văn phòng được cài đặt sẵn trên máy tính cá nhân"
               },
               {
                 "key": "C",
-                "text": "Bộ phận phần cứng điều khiển CPU và bộ nhớ"
+                "text": "Bộ phận phần cứng chuyên điều khiển hoạt động của CPU và bộ nhớ"
               },
               {
                 "key": "D",
-                "text": "Tập hợp các tiện ích dùng để sao lưu dữ liệu"
+                "text": "Tập hợp các tiện ích dùng để sao lưu và khôi phục dữ liệu người dùng"
               }
             ],
             "correct": [
@@ -90,19 +90,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chuẩn hóa giao diện cho nhiều cấu hình phần cứng khác nhau"
+                "text": "Chuẩn hóa giao diện làm việc trên nhiều cấu hình phần cứng khác nhau"
               },
               {
                 "key": "B",
-                "text": "Sử dụng CPU và bộ nhớ ở mức tối đa bất kể an toàn"
+                "text": "Khai thác CPU và bộ nhớ ở mức cao nhất để đạt hiệu năng tối đa"
               },
               {
                 "key": "C",
-                "text": "Làm cho giao diện đồ họa đẹp và dễ nhìn hơn"
+                "text": "Làm cho giao diện đồ họa đẹp mắt, dễ nhìn và dễ thao tác hơn"
               },
               {
                 "key": "D",
-                "text": "Kiểm soát lỗi, bảo vệ tài nguyên và duy trì tính nhất quán của dữ liệu"
+                "text": "Kiểm soát lỗi, bảo vệ tài nguyên và giữ tính nhất quán của dữ liệu"
               }
             ],
             "correct": [
@@ -120,11 +120,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Trình biên dịch"
+                "text": "Trình biên dịch và các công cụ lập trình"
               },
               {
                 "key": "B",
-                "text": "Chương trình ứng dụng"
+                "text": "Chương trình ứng dụng của người dùng cuối"
               },
               {
                 "key": "C",
@@ -132,7 +132,7 @@
               },
               {
                 "key": "D",
-                "text": "Giao diện máy ảo"
+                "text": "Lớp giao diện máy ảo (Virtual machine)"
               }
             ],
             "correct": [
@@ -210,19 +210,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tập các tiện ích như trình soạn thảo và trình duyệt"
+                "text": "Tập các tiện ích như trình soạn thảo văn bản và trình duyệt web"
               },
               {
                 "key": "B",
-                "text": "Bộ nhớ đệm giữa CPU và RAM"
+                "text": "Bộ nhớ đệm nằm giữa CPU và RAM để tăng tốc truy xuất"
               },
               {
                 "key": "C",
-                "text": "Chương trình chỉ được nạp khi người dùng mở giao diện đồ họa"
+                "text": "Chương trình chỉ được nạp vào bộ nhớ khi mở giao diện đồ họa"
               },
               {
                 "key": "D",
-                "text": "Phần lõi của hệ điều hành, luôn thường trú trong bộ nhớ khi hệ thống hoạt động"
+                "text": "Phần lõi của hệ điều hành, thường trú trong bộ nhớ khi hệ thống chạy"
               }
             ],
             "correct": [
@@ -240,11 +240,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Card mạng"
+                "text": "Bộ điều hợp mạng (card mạng) của máy tính"
               },
               {
                 "key": "B",
-                "text": "Bộ nhớ RAM"
+                "text": "Bộ nhớ RAM dùng để lưu dữ liệu tạm thời"
               },
               {
                 "key": "C",
@@ -252,7 +252,7 @@
               },
               {
                 "key": "D",
-                "text": "Quản lý bảo vệ (Protection & Security)"
+                "text": "Mô-đun quản lý bảo vệ (Protection & Security)"
               }
             ],
             "correct": [
@@ -274,15 +274,15 @@
               },
               {
                 "key": "B",
-                "text": "Để kernel kiểm soát quyền truy cập, bảo vệ và điều phối việc dùng tài nguyên phần cứng"
+                "text": "Để kernel kiểm soát quyền truy cập, bảo vệ và điều phối tài nguyên phần cứng"
               },
               {
                 "key": "C",
-                "text": "Để phần cứng chạy chậm lại, tiết kiệm điện"
+                "text": "Để phần cứng hoạt động chậm lại nhằm tiết kiệm điện năng tiêu thụ"
               },
               {
                 "key": "D",
-                "text": "Vì phần cứng không có khả năng nhận lệnh từ chương trình"
+                "text": "Vì phần cứng không có khả năng tiếp nhận lệnh từ chương trình"
               }
             ],
             "correct": [
@@ -390,15 +390,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ riêng mã chương trình"
+                "text": "Chỉ phần mã của chương trình cần thực thi"
               },
               {
                 "key": "B",
-                "text": "Chương trình và thiết bị ngoại vi"
+                "text": "Chương trình và danh sách thiết bị ngoại vi cần dùng"
               },
               {
                 "key": "C",
-                "text": "Chỉ dữ liệu đầu vào của người dùng"
+                "text": "Chỉ phần dữ liệu đầu vào do người dùng cung cấp"
               },
               {
                 "key": "D",
@@ -420,11 +420,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không thể gộp nhiều job thành một lô"
+                "text": "Không thể gộp nhiều job lại thành một lô để xử lý"
               },
               {
                 "key": "B",
-                "text": "Người lập trình phải nhập lệnh trực tiếp từng giây"
+                "text": "Người lập trình phải nhập lệnh trực tiếp từng giây một"
               },
               {
                 "key": "C",
@@ -432,7 +432,7 @@
               },
               {
                 "key": "D",
-                "text": "Không thể in kết quả"
+                "text": "Kết quả xử lý của job không thể được in ra"
               }
             ],
             "correct": [
@@ -450,19 +450,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Sao chép mỗi job sang nhiều máy tính khác nhau"
+                "text": "Sao chép mỗi job sang nhiều máy tính khác nhau để xử lý song song"
               },
               {
                 "key": "B",
-                "text": "Lưu đồng thời nhiều job trong bộ nhớ; khi một job chờ vào/ra thì chọn job khác dùng CPU"
+                "text": "Lưu nhiều job trong bộ nhớ; khi một job chờ vào/ra thì chọn job khác dùng CPU"
               },
               {
                 "key": "C",
-                "text": "Chạy từng job một đến khi hoàn thành rồi mới nạp job kế tiếp"
+                "text": "Chạy từng job một đến khi xong rồi mới nạp job kế tiếp vào bộ nhớ"
               },
               {
                 "key": "D",
-                "text": "Mỗi người dùng được cấp riêng một CPU"
+                "text": "Cấp cho mỗi người dùng một CPU riêng để chạy các job của họ"
               }
             ],
             "correct": [
@@ -480,7 +480,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ cần quản lý đường truyền mạng"
+                "text": "Chỉ cần quản lý đường truyền mạng giữa các máy tính"
               },
               {
                 "key": "B",
@@ -488,7 +488,7 @@
               },
               {
                 "key": "C",
-                "text": "Chỉ cần quản lý màn hình và bàn phím"
+                "text": "Chỉ cần quản lý màn hình và bàn phím của hệ thống"
               },
               {
                 "key": "D",
@@ -510,7 +510,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hệ thống cụm"
+                "text": "Hệ thống cụm (Cluster)"
               },
               {
                 "key": "B",
@@ -518,7 +518,7 @@
               },
               {
                 "key": "C",
-                "text": "Hệ phân tán"
+                "text": "Hệ phân tán (Distributed System)"
               },
               {
                 "key": "D",
@@ -570,19 +570,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không cần bảo vệ bộ nhớ"
+                "text": "Không cần bảo vệ bộ nhớ vì mỗi người dùng chạy riêng một máy"
               },
               {
                 "key": "B",
-                "text": "Mọi chương trình phải có cùng độ ưu tiên"
+                "text": "Mọi chương trình phải được gán cùng một độ ưu tiên chạy"
               },
               {
                 "key": "C",
-                "text": "Thời gian đáp ứng ngắn và cơ chế bảo vệ mạnh"
+                "text": "Thời gian đáp ứng ngắn và cơ chế bảo vệ mạnh giữa người dùng"
               },
               {
                 "key": "D",
-                "text": "Chỉ một người dùng tại một thời điểm"
+                "text": "Chỉ có một người dùng được truy cập hệ thống tại một thời điểm"
               }
             ],
             "correct": [
@@ -630,15 +630,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Ưu tiên tối đa hóa việc sử dụng máy đắt tiền"
+                "text": "Ưu tiên khai thác tối đa hiệu suất sử dụng của máy tính đắt tiền"
               },
               {
                 "key": "B",
-                "text": "Chỉ hỗ trợ xử lý theo lô"
+                "text": "Chỉ hỗ trợ chế độ xử lý theo lô cho các công việc dài"
               },
               {
                 "key": "C",
-                "text": "Bắt buộc có nhiều CPU"
+                "text": "Yêu cầu máy phải trang bị từ hai CPU trở lên"
               },
               {
                 "key": "D",
@@ -720,19 +720,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Có nhiều bộ xử lý giao tiếp gần, thường chia sẻ bus, bộ nhớ, đồng hồ và thiết bị ngoại vi"
+                "text": "Có nhiều bộ xử lý ở gần nhau, thường dùng chung bus, bộ nhớ và ngoại vi"
               },
               {
                 "key": "B",
-                "text": "Gồm nhiều máy tính độc lập nối qua mạng diện rộng"
+                "text": "Gồm nhiều máy tính độc lập được kết nối với nhau bằng mạng diện rộng"
               },
               {
                 "key": "C",
-                "text": "Gồm các máy chủ được phân phối dịch vụ cho nhiều khách hàng"
+                "text": "Gồm các máy chủ cùng phân phối dịch vụ cho nhiều máy khách khác nhau"
               },
               {
                 "key": "D",
-                "text": "Chỉ có một CPU nhưng chạy nhiều chương trình"
+                "text": "Chỉ có một CPU duy nhất nhưng chạy xen kẽ được nhiều chương trình"
               }
             ],
             "correct": [
@@ -810,19 +810,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không nhất thiết phải dừng toàn bộ hệ thống"
+                "text": "Không nhất thiết phải dừng toàn bộ hệ thống mà vẫn tiếp tục hoạt động"
               },
               {
                 "key": "B",
-                "text": "Tự động mất hết dữ liệu"
+                "text": "Tự động xóa toàn bộ dữ liệu đang được lưu trong bộ nhớ chính"
               },
               {
                 "key": "C",
-                "text": "Luôn phải khởi động lại toàn bộ"
+                "text": "Bắt buộc phải khởi động lại toàn bộ hệ thống trước khi chạy tiếp"
               },
               {
                 "key": "D",
-                "text": "Chuyển sang chế độ xử lý theo lô"
+                "text": "Chuyển sang chế độ xử lý theo lô để giảm tải cho các CPU còn lại"
               }
             ],
             "correct": [
@@ -840,19 +840,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không thể chạy nhiều ứng dụng cùng lúc"
+                "text": "Không thể chạy nhiều ứng dụng cùng lúc trên các CPU khác nhau của hệ thống"
               },
               {
                 "key": "B",
-                "text": "Thông lượng luôn thấp hơn hệ một CPU"
+                "text": "Thông lượng của hệ thống luôn thấp hơn so với hệ thống một CPU"
               },
               {
                 "key": "C",
-                "text": "Hệ điều hành phức tạp hơn do phải xử lý đồng bộ, tranh chấp và cân bằng tải"
+                "text": "HĐH phức tạp hơn do phải xử lý đồng bộ, tranh chấp, cân bằng tải"
               },
               {
                 "key": "D",
-                "text": "Không thể chia sẻ thiết bị ngoại vi"
+                "text": "Không thể chia sẻ thiết bị ngoại vi giữa các bộ xử lý trong hệ thống"
               }
             ],
             "correct": [
@@ -874,15 +874,15 @@
               },
               {
                 "key": "B",
-                "text": "SMP chạy trên mạng còn AMP chạy cục bộ"
+                "text": "SMP chạy trên môi trường mạng còn AMP chạy cục bộ trên một máy"
               },
               {
                 "key": "C",
-                "text": "SMP chỉ có hai CPU còn AMP có nhiều CPU"
+                "text": "SMP chỉ có đúng hai CPU còn AMP có từ ba CPU trở lên"
               },
               {
                 "key": "D",
-                "text": "SMP dùng nhiều ổ đĩa còn AMP dùng một ổ đĩa"
+                "text": "SMP dùng nhiều ổ đĩa còn AMP chỉ dùng một ổ đĩa duy nhất"
               }
             ],
             "correct": [
@@ -900,19 +900,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mỗi CPU chạy một hệ điều hành hoàn toàn độc lập"
+                "text": "Mỗi CPU chạy một hệ điều hành hoàn toàn độc lập với nhau"
               },
               {
                 "key": "B",
-                "text": "Chỉ có một CPU hoạt động, các CPU khác để dự phòng"
+                "text": "Chỉ một CPU hoạt động, các CPU còn lại được giữ để dự phòng"
               },
               {
                 "key": "C",
-                "text": "Mỗi CPU được gán một nhiệm vụ riêng và có CPU chủ điều phối CPU phụ"
+                "text": "Mỗi CPU được giao một nhiệm vụ riêng, CPU chủ điều phối CPU phụ"
               },
               {
                 "key": "D",
-                "text": "Mọi CPU bình đẳng và giao tiếp ngang hàng"
+                "text": "Mọi CPU có vai trò bình đẳng và giao tiếp ngang hàng với nhau"
               }
             ],
             "correct": [
@@ -964,11 +964,11 @@
               },
               {
                 "key": "B",
-                "text": "Các máy tính độc lập kết nối qua mạng, chia sẻ tài nguyên và phối hợp thực hiện tác vụ"
+                "text": "Các máy tính độc lập nối mạng, chia sẻ tài nguyên và phối hợp tác vụ"
               },
               {
                 "key": "C",
-                "text": "Một chương trình chạy theo lô trên một máy duy nhất"
+                "text": "Một chương trình chạy theo lô trên một máy tính duy nhất"
               },
               {
                 "key": "D",
@@ -990,19 +990,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Các nút vừa là client vừa là server, khả năng mở rộng tốt nhưng khó kiểm soát đồng nhất và bảo mật"
+                "text": "Các nút vừa là client vừa là server; mở rộng tốt nhưng khó kiểm soát, bảo mật"
               },
               {
                 "key": "B",
-                "text": "Chỉ có một nút duy nhất được phép gửi yêu cầu"
+                "text": "Chỉ có một nút duy nhất được quyền gửi yêu cầu tới các nút khác"
               },
               {
                 "key": "C",
-                "text": "Các nút bắt buộc phải dùng chung bộ nhớ vật lý"
+                "text": "Các nút phải dùng chung bộ nhớ vật lý để trao đổi dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Một server trung tâm cung cấp dịch vụ cho mọi client"
+                "text": "Một server trung tâm cung cấp dịch vụ cho tất cả các client"
               }
             ],
             "correct": [
@@ -1050,19 +1050,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cluster chỉ gồm một máy, còn hệ phân tán gồm nhiều máy"
+                "text": "Cluster chỉ gồm một máy vật lý, còn hệ phân tán gồm nhiều máy"
               },
               {
                 "key": "B",
-                "text": "Cluster không dùng mạng, còn hệ phân tán thì có"
+                "text": "Cluster không dùng mạng để kết nối, còn hệ phân tán thì có dùng"
               },
               {
                 "key": "C",
-                "text": "Cluster không thể cân bằng tải"
+                "text": "Cluster không có khả năng cân bằng tải, còn hệ phân tán thì có"
               },
               {
                 "key": "D",
-                "text": "Cluster liên kết chặt hơn, thường chia sẻ lưu trữ và hướng tới một dịch vụ thống nhất, sẵn sàng cao"
+                "text": "Cluster liên kết chặt hơn, thường chia sẻ lưu trữ và sẵn sàng cao"
               }
             ],
             "correct": [
@@ -1080,19 +1080,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hệ phân chia thời gian"
+                "text": "Hệ phân chia thời gian với nhiều người dùng đồng thời"
               },
               {
                 "key": "B",
-                "text": "Hệ thống cụm (Cluster) với hai nút dùng chung lưu trữ"
+                "text": "Hệ thống cụm với hai nút dùng chung lưu trữ"
               },
               {
                 "key": "C",
-                "text": "Hệ thời gian thực"
+                "text": "Hệ thời gian thực với các tác vụ có thời hạn chót"
               },
               {
                 "key": "D",
-                "text": "Hệ đa xử lý SMP"
+                "text": "Hệ đa xử lý SMP với nhiều CPU dùng chung bộ nhớ"
               }
             ],
             "correct": [
@@ -1110,15 +1110,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tất cả các nút đều dự phòng, không nút nào chạy dịch vụ"
+                "text": "Tất cả các nút đều ở chế độ dự phòng, không nút nào chạy dịch vụ"
               },
               {
                 "key": "B",
-                "text": "Nhiều nút cùng chạy dịch vụ và chia tải"
+                "text": "Nhiều nút cùng chạy dịch vụ và chia sẻ tải với nhau"
               },
               {
                 "key": "C",
-                "text": "Mỗi nút chạy một dịch vụ khác nhau, không thay thế nhau"
+                "text": "Mỗi nút chạy một dịch vụ khác nhau, không thay thế cho nhau"
               },
               {
                 "key": "D",
@@ -1140,15 +1140,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nút dự phòng luôn ở trạng thái tắt hoàn toàn"
+                "text": "Nút dự phòng được giữ ở trạng thái tắt hoàn toàn cho đến khi cần"
               },
               {
                 "key": "B",
-                "text": "Một nút duy nhất chạy dịch vụ"
+                "text": "Chỉ có một nút duy nhất chạy dịch vụ tại mỗi thời điểm"
               },
               {
                 "key": "C",
-                "text": "Các nút không giao tiếp với nhau"
+                "text": "Các nút hoạt động độc lập và không trao đổi thông tin với nhau"
               },
               {
                 "key": "D",
@@ -1174,15 +1174,15 @@
               },
               {
                 "key": "B",
-                "text": "Đa chương trình"
+                "text": "Đa chương trình (multiprogramming)"
               },
               {
                 "key": "C",
-                "text": "Phân chia thời gian"
+                "text": "Phân chia thời gian (time sharing)"
               },
               {
                 "key": "D",
-                "text": "Cân bằng tải"
+                "text": "Cân bằng tải (load balancing)"
               }
             ],
             "correct": [
@@ -1230,19 +1230,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Từ lúc xảy ra sự kiện đến deadline"
+                "text": "Từ lúc xảy ra sự kiện đến thời điểm deadline"
               },
               {
                 "key": "B",
-                "text": "Trước khi sự kiện xảy ra"
+                "text": "Trước thời điểm sự kiện được phát sinh"
               },
               {
                 "key": "C",
-                "text": "Sau thời điểm deadline"
+                "text": "Sau thời điểm deadline của sự kiện"
               },
               {
                 "key": "D",
-                "text": "Không giới hạn thời gian"
+                "text": "Trong khoảng thời gian không bị giới hạn nào cả"
               }
             ],
             "correct": [
@@ -1260,19 +1260,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Duyệt web"
+                "text": "Duyệt web và đọc tin tức trực tuyến"
               },
               {
                 "key": "B",
-                "text": "Trò chơi trực tuyến"
+                "text": "Chơi trò chơi trực tuyến nhiều người"
               },
               {
                 "key": "C",
-                "text": "Phát video trực tuyến"
+                "text": "Phát video theo yêu cầu qua mạng"
               },
               {
                 "key": "D",
-                "text": "Điều khiển túi khí ô tô"
+                "text": "Điều khiển túi khí trên ô tô"
               }
             ],
             "correct": [
@@ -1290,19 +1290,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hệ thống phải khởi động lại"
+                "text": "Hệ thống phải khởi động lại để khôi phục hoạt động bình thường"
               },
               {
                 "key": "B",
-                "text": "Kết quả bị tự động xóa"
+                "text": "Kết quả xử lý bị hệ thống tự động xóa bỏ"
               },
               {
                 "key": "C",
-                "text": "Giảm chất lượng dịch vụ nhưng có thể chấp nhận một tỷ lệ trễ nhỏ"
+                "text": "Chất lượng dịch vụ giảm nhưng chấp nhận được một tỷ lệ trễ nhỏ"
               },
               {
                 "key": "D",
-                "text": "Hậu quả nghiêm trọng, nguy hiểm đến tính mạng"
+                "text": "Hậu quả nghiêm trọng, nguy hiểm trực tiếp đến tính mạng"
               }
             ],
             "correct": [
@@ -1320,11 +1320,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tối đa số lượng người dùng đồng thời"
+                "text": "Tối đa hóa số lượng người dùng truy cập đồng thời"
               },
               {
                 "key": "B",
-                "text": "Giao diện đồ họa đẹp"
+                "text": "Giao diện đồ họa đẹp và thân thiện với người dùng"
               },
               {
                 "key": "C",
@@ -1332,7 +1332,7 @@
               },
               {
                 "key": "D",
-                "text": "Dung lượng đĩa lớn"
+                "text": "Dung lượng đĩa lớn để lưu trữ nhiều dữ liệu"
               }
             ],
             "correct": [
@@ -1410,19 +1410,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ chạy một tiến trình tại một thời điểm"
+                "text": "Chỉ cho chạy một tiến trình tại mỗi thời điểm để tránh tranh chấp CPU"
               },
               {
                 "key": "B",
-                "text": "Đa chương trình: khi một tiến trình chờ I/O thì cho tiến trình khác dùng CPU"
+                "text": "Đa chương trình: tiến trình chờ I/O thì cho tiến trình khác dùng CPU"
               },
               {
                 "key": "C",
-                "text": "Tăng độ ưu tiên cho tiến trình đang chờ I/O"
+                "text": "Tăng độ ưu tiên cho tiến trình đang chờ thao tác I/O hoàn tất"
               },
               {
                 "key": "D",
-                "text": "Tắt bộ đệm vào/ra"
+                "text": "Tắt bộ đệm vào/ra để giảm bớt thời gian chờ đĩa chậm"
               }
             ],
             "correct": [
@@ -1440,19 +1440,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Ngăn một chương trình truy cập hoặc ghi đè lên vùng nhớ của chương trình khác hoặc của hệ điều hành"
+                "text": "Ngăn một chương trình ghi đè lên vùng nhớ của chương trình khác hoặc của HĐH"
               },
               {
                 "key": "B",
-                "text": "Tăng dung lượng RAM vật lý"
+                "text": "Tăng dung lượng RAM vật lý để chứa thêm nhiều chương trình khác"
               },
               {
                 "key": "C",
-                "text": "Làm cho chương trình chạy nhanh hơn"
+                "text": "Giúp các chương trình chạy nhanh hơn nhờ giảm thời gian truy cập"
               },
               {
                 "key": "D",
-                "text": "Cho phép chương trình truy cập trực tiếp phần cứng"
+                "text": "Cho phép chương trình truy cập trực tiếp vào phần cứng của máy"
               }
             ],
             "correct": [
