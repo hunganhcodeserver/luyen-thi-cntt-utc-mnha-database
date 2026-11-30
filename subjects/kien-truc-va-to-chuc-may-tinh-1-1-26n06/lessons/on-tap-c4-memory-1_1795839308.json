@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T04:15:09.103Z",
-  "updatedAt": "2026-11-28T04:15:48.359Z",
+  "updatedAt": "2026-11-30T06:50:49.234Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -30,11 +30,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tập thanh ghi bên trong CPU"
+                "text": "Tập thanh ghi nằm bên trong CPU"
               },
               {
                 "key": "B",
-                "text": "Bộ nhớ chính và cache"
+                "text": "Bộ nhớ chính và bộ nhớ cache"
               },
               {
                 "key": "C",
@@ -42,7 +42,7 @@
               },
               {
                 "key": "D",
-                "text": "Chỉ gồm ROM BIOS trên bo mạch chủ"
+                "text": "ROM BIOS đặt trên bo mạch chủ"
               }
             ],
             "correct": [
@@ -120,7 +120,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không thể ghi lại thông tin"
+                "text": "Không thể ghi lại thông tin sau khi lưu"
               },
               {
                 "key": "B",
@@ -128,11 +128,11 @@
               },
               {
                 "key": "C",
-                "text": "Chỉ ghi được một lần"
+                "text": "Cho phép ghi thông tin đúng một lần"
               },
               {
                 "key": "D",
-                "text": "Có thể xoá bằng tia cực tím"
+                "text": "Có thể xoá thông tin bằng tia cực tím"
               }
             ],
             "correct": [
@@ -150,7 +150,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dung lượng tăng dần, tốc độ giảm dần, giá thành trên 1 bit giảm dần"
+                "text": "Dung lượng tăng dần, tốc độ giảm dần, giá thành/bit giảm dần"
               },
               {
                 "key": "B",
@@ -162,7 +162,7 @@
               },
               {
                 "key": "D",
-                "text": "Dung lượng, tốc độ và giá thành/bit đều tăng dần"
+                "text": "Dung lượng giảm dần, tốc độ giảm dần, giá thành/bit giảm dần"
               }
             ],
             "correct": [
@@ -210,11 +210,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Ghi được nhiều lần bằng chương trình"
+                "text": "Cho phép ghi lại nhiều lần bằng chương trình"
               },
               {
                 "key": "B",
-                "text": "Xoá bằng tia cực tím"
+                "text": "Cho phép xoá toàn bộ bằng tia cực tím"
               },
               {
                 "key": "C",
@@ -222,7 +222,7 @@
               },
               {
                 "key": "D",
-                "text": "Thông tin được ghi ngay khi sản xuất và rất đắt nếu sản xuất số lượng ít"
+                "text": "Ghi ngay khi sản xuất, rất đắt nếu làm số lượng ít"
               }
             ],
             "correct": [
@@ -274,15 +274,15 @@
               },
               {
                 "key": "B",
-                "text": "Dữ liệu tạm thời của chương trình đang chạy"
+                "text": "Dữ liệu tạm thời của chương trình chạy"
               },
               {
                 "key": "C",
-                "text": "Thư viện các chương trình con"
+                "text": "Thư viện các chương trình con thông dụng"
               },
               {
                 "key": "D",
-                "text": "Các bảng chức năng"
+                "text": "Các bảng chức năng (bảng tra cứu)"
               }
             ],
             "correct": [
@@ -300,19 +300,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Ghi được nhiều lần, xoá bằng tia cực tím"
+                "text": "Ghi lại được nhiều lần, xoá bằng tia cực tím"
               },
               {
                 "key": "B",
-                "text": "Thông tin ghi cố định khi sản xuất"
+                "text": "Thông tin được ghi cố định khi sản xuất"
               },
               {
                 "key": "C",
-                "text": "Xoá được bằng điện từng byte"
+                "text": "Xoá được bằng điện theo từng byte"
               },
               {
                 "key": "D",
-                "text": "Cần thiết bị chuyên dụng để ghi bằng chương trình và chỉ ghi được một lần"
+                "text": "Ghi được một lần bằng thiết bị chuyên dụng"
               }
             ],
             "correct": [
@@ -330,7 +330,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "EPROM chỉ ghi được một lần"
+                "text": "EPROM cho phép ghi đúng một lần duy nhất"
               },
               {
                 "key": "B",
@@ -338,11 +338,11 @@
               },
               {
                 "key": "C",
-                "text": "EPROM là bộ nhớ khả biến"
+                "text": "EPROM là bộ nhớ khả biến, mất dữ liệu khi tắt nguồn"
               },
               {
                 "key": "D",
-                "text": "EPROM có thể xoá bằng tia cực tím rồi ghi lại nhiều lần"
+                "text": "EPROM xoá được bằng tia cực tím rồi ghi lại"
               }
             ],
             "correct": [
@@ -360,19 +360,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Ghi theo khối và xoá bằng điện"
+                "text": "Ghi và xoá theo khối bằng điện"
               },
               {
                 "key": "B",
-                "text": "Ghi theo từng bit và xoá bằng tia cực tím"
+                "text": "Ghi theo từng bit, xoá bằng tia cực tím"
               },
               {
                 "key": "C",
-                "text": "Ghi một lần, không xoá được"
+                "text": "Ghi được một lần, không thể xoá lại"
               },
               {
                 "key": "D",
-                "text": "Mất dữ liệu khi tắt nguồn"
+                "text": "Mất dữ liệu khi bị tắt nguồn điện"
               }
             ],
             "correct": [
@@ -390,19 +390,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Các bit lưu trên tụ điện nên cần mạch làm tươi"
+                "text": "Các bit lưu trên tụ điện nên cần mạch làm tươi định kỳ"
               },
               {
                 "key": "B",
-                "text": "Có cấu trúc đơn giản, dung lượng lớn, rẻ tiền"
+                "text": "Cấu trúc đơn giản, dung lượng lớn, giá thành rẻ"
               },
               {
                 "key": "C",
-                "text": "Tốc độ chậm hơn DRAM"
+                "text": "Tốc độ chậm hơn so với DRAM"
               },
               {
                 "key": "D",
-                "text": "Các bit được lưu trữ bằng các Flip-Flop nên thông tin ổn định, không cần làm tươi"
+                "text": "Bit lưu bằng Flip-Flop nên ổn định, không cần làm tươi"
               }
             ],
             "correct": [
@@ -420,19 +420,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bit lưu bằng Flip-Flop, không cần làm tươi, đắt tiền"
+                "text": "Bit lưu bằng Flip-Flop, không cần làm tươi, tốc độ nhanh, giá đắt"
               },
               {
                 "key": "B",
-                "text": "Chỉ đọc được, không ghi được"
+                "text": "Có thể đọc nhưng không ghi được, dung lượng nhỏ"
               },
               {
                 "key": "C",
-                "text": "Bit lưu trên tụ điện, cần mạch làm tươi, cấu trúc đơn giản, dung lượng lớn, rẻ, chậm hơn SRAM"
+                "text": "Bit lưu trên tụ điện, cần mạch làm tươi, giá rẻ, dung lượng lớn"
               },
               {
                 "key": "D",
-                "text": "Thường dùng làm bộ nhớ cache"
+                "text": "Thường dùng làm bộ nhớ cache, tốc độ nhanh, giá đắt"
               }
             ],
             "correct": [
@@ -480,19 +480,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Làm việc đồng bộ bởi xung đồng hồ"
+                "text": "Làm việc đồng bộ nhờ xung đồng hồ hệ thống"
               },
               {
                 "key": "B",
-                "text": "Làm việc không cần xung đồng hồ"
+                "text": "Làm việc không cần xung đồng hồ điều khiển"
               },
               {
                 "key": "C",
-                "text": "Chỉ dùng làm ROM"
+                "text": "Được dùng làm bộ nhớ chỉ đọc ROM"
               },
               {
                 "key": "D",
-                "text": "Lưu bit bằng Flip-Flop"
+                "text": "Lưu mỗi bit bằng một Flip-Flop"
               }
             ],
             "correct": [
@@ -600,11 +600,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "20 × 8 bit = 160 bit"
+                "text": "20 × 8 = 160 bit"
               },
               {
                 "key": "B",
-                "text": "2^8 × 20 bit"
+                "text": "2^8 × 20 = 5120 bit"
               },
               {
                 "key": "C",
@@ -642,7 +642,7 @@
               },
               {
                 "key": "D",
-                "text": "2^30 × 8 bit"
+                "text": "6 × 5 × 8 = 240 bit"
               }
             ],
             "correct": [
@@ -660,19 +660,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Giải mã cột trước chọn 1 trong 2^n1 cột, rồi giải mã hàng"
+                "text": "Giải mã cột trước để chọn 1 cột, sau đó giải mã hàng chọn từ nhớ"
               },
               {
                 "key": "B",
-                "text": "Giải mã đồng thời toàn bộ 2^(n1+n2) từ nhớ bằng một bộ giải mã duy nhất"
+                "text": "Giải mã đồng thời 2^(n1+n2) từ nhớ bằng một bộ giải mã duy nhất"
               },
               {
                 "key": "C",
-                "text": "Bộ giải mã hàng chọn 1 trong 2^n1 hàng, rồi bộ giải mã cột chọn 1 trong 2^n2 từ nhớ của hàng đó"
+                "text": "Giải mã hàng chọn 1 trong 2^n1 hàng, rồi giải mã cột chọn 1 từ nhớ của hàng"
               },
               {
                 "key": "D",
-                "text": "Bộ giải mã hàng chọn chip, bộ giải mã cột chọn byte"
+                "text": "Giải mã hàng để chọn chip, giải mã cột để chọn byte trong chip"
               }
             ],
             "correct": [
@@ -690,7 +690,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "RAS chọn địa chỉ hàng, CAS chọn địa chỉ cột (dồn kênh đường địa chỉ)"
+                "text": "RAS chọn địa chỉ hàng, CAS chọn địa chỉ cột"
               },
               {
                 "key": "B",
@@ -698,7 +698,7 @@
               },
               {
                 "key": "C",
-                "text": "RAS chọn chip, CAS xoá chip"
+                "text": "RAS chọn chip nhớ, CAS xoá nội dung chip"
               },
               {
                 "key": "D",
@@ -750,7 +750,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "8 MB (16M × 4 bit)"
+                "text": "8 MB"
               },
               {
                 "key": "B",
@@ -780,7 +780,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tăng tốc độ ghi gấp đôi"
+                "text": "Tăng tốc độ ghi dữ liệu lên gấp đôi"
               },
               {
                 "key": "B",
@@ -788,11 +788,11 @@
               },
               {
                 "key": "C",
-                "text": "Giảm số chân dữ liệu"
+                "text": "Giảm bớt số chân dữ liệu của chip"
               },
               {
                 "key": "D",
-                "text": "Không cần mạch làm tươi"
+                "text": "Loại bỏ nhu cầu làm tươi các tụ điện"
               }
             ],
             "correct": [
@@ -810,19 +810,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "2 chip, các chân địa chỉ, CS, WE, OE nối chung; 4 chân dữ liệu của mỗi chip ghép thành 8 chân dữ liệu"
+                "text": "2 chip; địa chỉ, CS, WE, OE nối chung; ghép 2 nhóm 4 chân dữ liệu thành 8 chân"
               },
               {
                 "key": "B",
-                "text": "2 chip, mỗi chip có CS riêng nối với một bộ giải mã"
+                "text": "2 chip; mỗi chip có tín hiệu CS riêng nối với một bộ giải mã địa chỉ"
               },
               {
                 "key": "C",
-                "text": "4 chip, nối nối tiếp các chân địa chỉ"
+                "text": "4 chip; các chân địa chỉ của các chip được nối tiếp với nhau"
               },
               {
                 "key": "D",
-                "text": "1 chip và 1 bộ giải mã 1→2"
+                "text": "1 chip duy nhất và một bộ giải mã 1→2 để chọn chip"
               }
             ],
             "correct": [
@@ -930,19 +930,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dùng 2 chip; A13 chọn chip"
+                "text": "Dùng 2 chip, A13 làm tín hiệu chọn chip"
               },
               {
                 "key": "B",
-                "text": "Dùng 4 chip; A13, A12 nối chung vào cả 4 chip"
+                "text": "Dùng 4 chip, A13 và A12 nối chung vào cả 4 chip"
               },
               {
                 "key": "C",
-                "text": "Dùng 4 chip; A11÷A0 nối chung các chip; A13, A12 qua bộ giải mã 2→4 tạo tín hiệu CS cho từng chip"
+                "text": "Dùng 4 chip, A11÷A0 nối chung, A13 và A12 qua bộ giải mã 2→4 tạo CS"
               },
               {
                 "key": "D",
-                "text": "Dùng 8 chip; ghép song song các đường dữ liệu"
+                "text": "Dùng 8 chip, ghép song song các đường dữ liệu của chúng"
               }
             ],
             "correct": [
@@ -1050,19 +1050,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cần 8 chip, mô-đun có 15 chân địa chỉ, dùng bộ giải mã 3→8 cho 3 bit địa chỉ cao"
+                "text": "Cần 8 chip, 15 chân địa chỉ, bộ giải mã 3→8 cho 3 bit địa chỉ cao"
               },
               {
                 "key": "B",
-                "text": "Cần 4 chip, mô-đun có 14 chân địa chỉ, dùng bộ giải mã 2→4"
+                "text": "Cần 4 chip, 14 chân địa chỉ, bộ giải mã 2→4 cho 2 bit địa chỉ cao"
               },
               {
                 "key": "C",
-                "text": "Cần 8 chip, mô-đun có 12 chân địa chỉ"
+                "text": "Cần 8 chip, 12 chân địa chỉ, không cần dùng bộ giải mã nào"
               },
               {
                 "key": "D",
-                "text": "Cần 16 chip, dùng bộ giải mã 4→16"
+                "text": "Cần 16 chip, 16 chân địa chỉ, bộ giải mã 4→16 cho 4 bit cao"
               }
             ],
             "correct": [
@@ -1080,19 +1080,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chứa các chương trình đang thực hiện và dữ liệu đang được sử dụng; các ngăn nhớ được CPU đánh địa chỉ trực tiếp"
+                "text": "Chứa chương trình và dữ liệu đang dùng; ngăn nhớ được CPU đánh địa chỉ trực tiếp"
               },
               {
                 "key": "B",
-                "text": "Chỉ chứa dữ liệu, không chứa chương trình"
+                "text": "Chứa dữ liệu đang xử lý, không chứa chương trình đang chạy"
               },
               {
                 "key": "C",
-                "text": "Chỉ gồm ROM, không có RAM"
+                "text": "Gồm các chip ROM, không có RAM trong bộ nhớ chính"
               },
               {
                 "key": "D",
-                "text": "Các ngăn nhớ phải được truy nhập qua cache mới đánh địa chỉ được"
+                "text": "Ngăn nhớ phải truy nhập qua cache mới đánh được địa chỉ"
               }
             ],
             "correct": [
@@ -1110,19 +1110,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Luôn bằng không gian địa chỉ của CPU"
+                "text": "Bằng đúng không gian địa chỉ mà CPU quản lý"
               },
               {
                 "key": "B",
-                "text": "Luôn lớn hơn không gian địa chỉ của CPU"
+                "text": "Lớn hơn không gian địa chỉ mà CPU quản lý"
               },
               {
                 "key": "C",
-                "text": "Không có quan hệ gì"
+                "text": "Hoàn toàn độc lập với không gian địa chỉ của CPU"
               },
               {
                 "key": "D",
-                "text": "Thường nhỏ hơn không gian địa chỉ mà CPU quản lý"
+                "text": "Nhỏ hơn không gian địa chỉ mà CPU quản lý"
               }
             ],
             "correct": [
@@ -1140,19 +1140,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai băng nhớ (băng 0 chứa các byte địa chỉ chẵn, băng 1 chứa các byte địa chỉ lẻ)"
+                "text": "Hai băng nhớ: băng 0 địa chỉ chẵn, băng 1 địa chỉ lẻ"
               },
               {
                 "key": "B",
-                "text": "Một băng nhớ tuyến tính"
+                "text": "Một băng nhớ: các byte có địa chỉ liên tiếp nhau"
               },
               {
                 "key": "C",
-                "text": "Bốn băng nhớ"
+                "text": "Bốn băng nhớ: mỗi băng chứa 4 bit dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Tám băng nhớ"
+                "text": "Tám băng nhớ: mỗi băng chứa 2 bit dữ liệu"
               }
             ],
             "correct": [
@@ -1290,7 +1290,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cache có dung lượng lớn hơn bộ nhớ chính"
+                "text": "Cache có dung lượng lớn hơn bộ nhớ chính nên chứa nhiều chương trình hơn"
               },
               {
                 "key": "B",
@@ -1298,11 +1298,11 @@
               },
               {
                 "key": "C",
-                "text": "Cache có tốc độ chậm hơn nhưng rẻ hơn bộ nhớ chính"
+                "text": "Cache có tốc độ chậm hơn nhưng giá rẻ hơn bộ nhớ chính"
               },
               {
                 "key": "D",
-                "text": "Cache có tốc độ nhanh hơn bộ nhớ chính, đặt giữa CPU và bộ nhớ chính nhằm tăng tốc độ CPU truy cập bộ nhớ"
+                "text": "Cache nhanh hơn bộ nhớ chính, nằm giữa CPU và bộ nhớ chính"
               }
             ],
             "correct": [
@@ -1328,7 +1328,7 @@
               },
               {
                 "key": "C",
-                "text": "Cache bị đầy"
+                "text": "Cache đã đầy và cần thay thế block"
               },
               {
                 "key": "D",
@@ -1350,19 +1350,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ đọc đúng từ nhớ cần thiết từ bộ nhớ chính, không nạp vào cache"
+                "text": "Đọc đúng từ nhớ cần thiết từ bộ nhớ chính mà không nạp vào cache"
               },
               {
                 "key": "B",
-                "text": "Báo lỗi cho CPU"
+                "text": "Báo lỗi truy nhập cho CPU và dừng chương trình đang chạy"
               },
               {
                 "key": "C",
-                "text": "Đọc block chứa từ nhớ từ bộ nhớ chính nạp vào cache, sau đó chuyển dữ liệu cho CPU"
+                "text": "Đọc block chứa từ nhớ từ bộ nhớ chính nạp vào cache, rồi chuyển cho CPU"
               },
               {
                 "key": "D",
-                "text": "Xoá toàn bộ cache"
+                "text": "Xoá toàn bộ nội dung của cache rồi đọc lại từ đầu"
               }
             ],
             "correct": [
@@ -1410,19 +1410,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Số byte của line"
+                "text": "Số byte dữ liệu chứa trong line đó"
               },
               {
                 "key": "B",
-                "text": "Địa chỉ của CPU đang truy nhập"
+                "text": "Địa chỉ ô nhớ mà CPU đang truy nhập"
               },
               {
                 "key": "C",
-                "text": "Block nào của bộ nhớ chính hiện đang được chứa ở line đó"
+                "text": "Block của bộ nhớ chính hiện được chứa ở line đó"
               },
               {
                 "key": "D",
-                "text": "Line đó đã bị sửa hay chưa"
+                "text": "Trạng thái line đã bị sửa đổi hay chưa"
               }
             ],
             "correct": [
@@ -1560,19 +1560,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mỗi block chỉ nạp vào một line duy nhất"
+                "text": "Mỗi block được nạp vào đúng một line cố định"
               },
               {
                 "key": "B",
-                "text": "Mỗi block có thể nạp vào bất kỳ line nào; để kiểm tra phải so sánh đồng thời tất cả tag, cần mạch phức tạp"
+                "text": "Block nạp vào line bất kỳ; phải so sánh đồng thời mọi tag, mạch phức tạp"
               },
               {
                 "key": "C",
-                "text": "Địa chỉ gồm ba trường Tag, Line, Byte"
+                "text": "Địa chỉ được chia thành ba trường Tag, Line, Byte"
               },
               {
                 "key": "D",
-                "text": "Không cần trường Tag"
+                "text": "Địa chỉ không chứa trường Tag để so sánh"
               }
             ],
             "correct": [
@@ -1740,11 +1740,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Có số lần truy nhập ít nhất"
+                "text": "Có số lần truy nhập ít nhất trong cache"
               },
               {
                 "key": "B",
-                "text": "Có khoảng thời gian dài nhất không được truy nhập"
+                "text": "Lâu nhất chưa được truy nhập đến"
               },
               {
                 "key": "C",
@@ -1752,7 +1752,7 @@
               },
               {
                 "key": "D",
-                "text": "Được chọn ngẫu nhiên"
+                "text": "Được chọn một cách ngẫu nhiên"
               }
             ],
             "correct": [
@@ -1774,7 +1774,7 @@
               },
               {
                 "key": "B",
-                "text": "Có số lần truy nhập ít nhất"
+                "text": "Có số lần được truy nhập ít nhất"
               },
               {
                 "key": "C",
@@ -1800,19 +1800,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì cache luôn còn chỗ trống"
+                "text": "Vì cache luôn còn đủ chỗ trống để nạp"
               },
               {
                 "key": "B",
-                "text": "Vì dữ liệu luôn được ghi xuyên qua"
+                "text": "Vì dữ liệu luôn được ghi xuyên qua bộ nhớ"
               },
               {
                 "key": "C",
-                "text": "Vì dùng thuật toán LRU phần cứng"
+                "text": "Vì đã dùng thuật toán LRU bằng phần cứng"
               },
               {
                 "key": "D",
-                "text": "Mỗi block chỉ có đúng một line để nạp nên không có sự lựa chọn"
+                "text": "Vì mỗi block chỉ có một line để nạp vào"
               }
             ],
             "correct": [
@@ -1834,15 +1834,15 @@
               },
               {
                 "key": "B",
-                "text": "Chỉ ghi vào bộ nhớ chính"
+                "text": "Ghi trực tiếp vào bộ nhớ chính, bỏ qua cache"
               },
               {
                 "key": "C",
-                "text": "Chỉ ghi ra cache (tốc độ nhanh); khi block bị thay thế phải ghi trả cả block về bộ nhớ chính"
+                "text": "Ghi ra cache, tốc độ nhanh; khi thay block thì ghi trả block về bộ nhớ chính"
               },
               {
                 "key": "D",
-                "text": "Không bao giờ ghi trả về bộ nhớ chính"
+                "text": "Dữ liệu không được ghi trả về bộ nhớ chính"
               }
             ],
             "correct": [
@@ -1860,19 +1860,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "1 cache 8 KB dùng chung, line 128 byte"
+                "text": "1 cache 8 KB dùng chung cho lệnh và dữ liệu, line 128 byte"
               },
               {
                 "key": "B",
-                "text": "2 cache (lệnh và dữ liệu), mỗi cache 8 KB, kích thước line 64 byte"
+                "text": "2 cache lệnh và dữ liệu, mỗi cache 8 KB, line 64 byte"
               },
               {
                 "key": "C",
-                "text": "2 cache mỗi cache 256 KB, line 64 byte"
+                "text": "2 cache lệnh và dữ liệu, mỗi cache 256 KB, line 64 byte"
               },
               {
                 "key": "D",
-                "text": "Không có cache L1"
+                "text": "Không có cache L1 trên chip xử lý"
               }
             ],
             "correct": [
@@ -1920,15 +1920,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Sector và cylinder"
+                "text": "Sector (cung) và cylinder (trụ)"
               },
               {
                 "key": "B",
-                "text": "Cylinder và track"
+                "text": "Cylinder (trụ) và track (rãnh)"
               },
               {
                 "key": "C",
-                "text": "Platter và sector"
+                "text": "Platter (đĩa) và sector (cung)"
               },
               {
                 "key": "D",
@@ -1958,7 +1958,7 @@
               },
               {
                 "key": "C",
-                "text": "Chỉ đĩa từ và băng từ"
+                "text": "Đĩa từ, băng từ, cache và ROM"
               },
               {
                 "key": "D",
@@ -2010,19 +2010,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dung lượng nhỏ tối đa 1.44 MB, tốc độ 360 rpm"
+                "text": "Dung lượng tối đa 1.44 MB, tốc độ quay 360 rpm"
               },
               {
                 "key": "B",
-                "text": "Không có phần cơ khí chuyển động"
+                "text": "Không có phần cơ khí chuyển động, đọc bằng chip"
               },
               {
                 "key": "C",
-                "text": "Có một hoặc nhiều đĩa, dung lượng lớn, tốc độ quay 5400, 7200 rpm, giá rẻ"
+                "text": "Nhiều đĩa, dung lượng lớn, tốc độ quay 5400-7200 rpm"
               },
               {
                 "key": "D",
-                "text": "Chỉ ghi được một lần"
+                "text": "Dữ liệu ghi được một lần, không xoá được"
               }
             ],
             "correct": [
@@ -2040,19 +2040,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Coi nhiều ổ đĩa vật lý như một ổ logic duy nhất, lưu dữ liệu phân tán và có thông tin kiểm tra chẵn lẻ để khôi phục khi đĩa hỏng"
+                "text": "Coi nhiều ổ vật lý như một ổ logic, lưu phân tán có kiểm tra chẵn lẻ để khôi phục"
               },
               {
                 "key": "B",
-                "text": "Chỉ tăng tốc độ quay của đĩa"
+                "text": "Tăng tốc độ quay của đĩa lên nhiều lần"
               },
               {
                 "key": "C",
-                "text": "Chỉ dùng cho đĩa quang"
+                "text": "Dùng cho đĩa quang để ghi nhiều lớp dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Thay thế hoàn toàn bộ nhớ cache"
+                "text": "Thay thế hoàn toàn bộ nhớ cache trong hệ thống"
               }
             ],
             "correct": [
@@ -2130,19 +2130,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lưu dữ liệu trên phiến đĩa từ quay"
+                "text": "Lưu dữ liệu trên các phiến đĩa từ quay"
               },
               {
                 "key": "B",
-                "text": "Dùng bộ nhớ bán dẫn flash, không phải dạng đĩa quay nên bền và êm"
+                "text": "Dùng bộ nhớ bán dẫn flash, không có đĩa quay"
               },
               {
                 "key": "C",
-                "text": "Phải dùng tia laser để đọc"
+                "text": "Dùng tia laser để đọc dữ liệu trên bề mặt"
               },
               {
                 "key": "D",
-                "text": "Mất dữ liệu khi rút nguồn"
+                "text": "Mất dữ liệu ngay khi bị rút nguồn điện"
               }
             ],
             "correct": [
@@ -2190,19 +2190,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cấu hình hệ thống và đồng hồ hệ thống"
+                "text": "Thông tin cấu hình và đồng hồ hệ thống của máy"
               },
               {
                 "key": "B",
-                "text": "Chương trình POST, CMOS Setup, Bootstrap loader và các trình điều khiển vào-ra cơ bản"
+                "text": "Chương trình POST, CMOS Setup, Bootstrap loader, trình điều khiển vào-ra"
               },
               {
                 "key": "C",
-                "text": "Thông tin quản lý màn hình"
+                "text": "Thông tin quản lý hiển thị trên màn hình"
               },
               {
                 "key": "D",
-                "text": "Hệ điều hành đầy đủ"
+                "text": "Toàn bộ hệ điều hành và các phần mềm ứng dụng"
               }
             ],
             "correct": [
@@ -2228,11 +2228,11 @@
               },
               {
                 "key": "C",
-                "text": "Lưu cấu hình hệ thống, đồng hồ hệ thống và có pin nuôi riêng"
+                "text": "Lưu cấu hình hệ thống, đồng hồ hệ thống, có pin nuôi riêng"
               },
               {
                 "key": "D",
-                "text": "Là bộ nhớ chỉ đọc, không ghi được"
+                "text": "Là bộ nhớ chỉ đọc, nội dung không ghi lại được"
               }
             ],
             "correct": [
@@ -2250,19 +2250,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tập hợp tất cả sector của một track"
+                "text": "Tập hợp các sector nằm trên cùng một track"
               },
               {
                 "key": "B",
-                "text": "Một mặt đĩa duy nhất"
+                "text": "Tập hợp các track nằm trên một mặt đĩa"
               },
               {
                 "key": "C",
-                "text": "Tập hợp các track cùng bán kính trên tất cả các mặt đĩa"
+                "text": "Tập hợp các track cùng bán kính trên mọi mặt đĩa"
               },
               {
                 "key": "D",
-                "text": "Cụm đầu từ đọc/ghi"
+                "text": "Cụm đầu từ đọc/ghi đi cùng cánh tay đòn"
               }
             ],
             "correct": [
