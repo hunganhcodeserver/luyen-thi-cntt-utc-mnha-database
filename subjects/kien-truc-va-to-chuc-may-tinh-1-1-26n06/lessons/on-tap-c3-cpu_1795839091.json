@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T04:11:31.401Z",
-  "updatedAt": "2026-11-28T04:11:32.701Z",
+  "updatedAt": "2026-11-30T06:46:25.756Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -30,11 +30,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ bus dữ liệu"
+                "text": "Bus dữ liệu, bus nguồn và bus điều khiển"
               },
               {
                 "key": "B",
-                "text": "Chỉ bus địa chỉ và bus điều khiển"
+                "text": "Bus địa chỉ, bus nguồn và bus điều khiển"
               },
               {
                 "key": "C",
@@ -42,7 +42,7 @@
               },
               {
                 "key": "D",
-                "text": "Cổng nối tiếp và cổng song song"
+                "text": "Bus địa chỉ, bus dữ liệu và cổng nối tiếp"
               }
             ],
             "correct": [
@@ -60,19 +60,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Havard lưu lệnh và dữ liệu trong hai hệ thống bộ nhớ riêng biệt"
+                "text": "Lệnh và dữ liệu được lưu ở hai hệ thống bộ nhớ riêng biệt"
               },
               {
                 "key": "B",
-                "text": "Havard lưu lệnh và dữ liệu chung một bộ nhớ"
+                "text": "Lệnh và dữ liệu được lưu chung trong một hệ thống bộ nhớ"
               },
               {
                 "key": "C",
-                "text": "Havard không có bộ nhớ"
+                "text": "Chương trình lưu trong CPU, còn dữ liệu lưu trong bộ nhớ"
               },
               {
                 "key": "D",
-                "text": "Havard không có bus dữ liệu"
+                "text": "Lệnh lưu trên đĩa cứng, còn dữ liệu lưu trong thanh ghi"
               }
             ],
             "correct": [
@@ -90,19 +90,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Havard"
+                "text": "Mô hình Havard"
               },
               {
                 "key": "B",
-                "text": "Von Neumann"
+                "text": "Mô hình Von Neumann"
               },
               {
                 "key": "C",
-                "text": "Turing"
+                "text": "Mô hình Turing"
               },
               {
                 "key": "D",
-                "text": "Mô hình không có CPU"
+                "text": "Mô hình Babbage"
               }
             ],
             "correct": [
@@ -120,19 +120,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ CU và ALU"
+                "text": "CU, ALU, bộ nhớ đệm (Cache) và đơn vị nối ghép bus (BIU)"
               },
               {
                 "key": "B",
-                "text": "RAM, ROM, ALU và CU"
+                "text": "CU, ALU, RAM, ROM và đơn vị nối ghép bus (BIU)"
               },
               {
                 "key": "C",
-                "text": "CU, ALU, ổ đĩa và BIU"
+                "text": "CU, ALU, ổ đĩa và đơn vị nối ghép bus (BIU)"
               },
               {
                 "key": "D",
-                "text": "Đơn vị điều khiển (CU), đơn vị số học và logic (ALU), tập các thanh ghi (RF) và đơn vị nối ghép bus (BIU)"
+                "text": "CU, ALU, tập thanh ghi (RF) và đơn vị nối ghép bus (BIU)"
               }
             ],
             "correct": [
@@ -180,15 +180,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nhận lệnh từ bộ nhớ"
+                "text": "Nhận lệnh từ bộ nhớ đưa vào CPU"
               },
               {
                 "key": "B",
-                "text": "Lưu trữ lâu dài dữ liệu trên đĩa từ khi tắt máy"
+                "text": "Lưu trữ dữ liệu lâu dài trên đĩa từ"
               },
               {
                 "key": "C",
-                "text": "Giải mã lệnh"
+                "text": "Giải mã lệnh để xác định thao tác"
               },
               {
                 "key": "D",
@@ -218,11 +218,11 @@
               },
               {
                 "key": "C",
-                "text": "Đọc lệnh từ bộ nhớ"
+                "text": "Đọc lệnh từ bộ nhớ vào CPU"
               },
               {
                 "key": "D",
-                "text": "Thực hiện phép toán số học"
+                "text": "Thực hiện phép toán số học trên toán hạng"
               }
             ],
             "correct": [
@@ -240,19 +240,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đọc lệnh từ bộ nhớ"
+                "text": "Đọc lệnh từ bộ nhớ vào thanh ghi lệnh"
               },
               {
                 "key": "B",
-                "text": "Xác định thao tác mà lệnh yêu cầu"
+                "text": "Xác định thao tác mà lệnh yêu cầu thực hiện"
               },
               {
                 "key": "C",
-                "text": "Nhận dữ liệu từ cổng vào-ra"
+                "text": "Nhận dữ liệu từ các cổng vào-ra"
               },
               {
                 "key": "D",
-                "text": "Ghi dữ liệu ra bộ nhớ"
+                "text": "Ghi dữ liệu ra bộ nhớ chính"
               }
             ],
             "correct": [
@@ -270,19 +270,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Giải mã lệnh"
+                "text": "Giải mã lệnh để xác định thao tác"
               },
               {
                 "key": "B",
-                "text": "Tăng giá trị bộ đếm chương trình"
+                "text": "Tăng giá trị bộ đếm chương trình lên"
               },
               {
                 "key": "C",
-                "text": "Nhận dữ liệu từ bộ nhớ hoặc các cổng vào-ra"
+                "text": "Nhận dữ liệu từ bộ nhớ hoặc cổng vào-ra"
               },
               {
                 "key": "D",
-                "text": "Thực hiện phép dịch bit"
+                "text": "Thực hiện phép dịch bit trong ALU"
               }
             ],
             "correct": [
@@ -330,19 +330,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Điều khiển bộ nhớ"
+                "text": "Điều khiển hoạt động của bộ nhớ"
               },
               {
                 "key": "B",
-                "text": "Giải mã lệnh"
+                "text": "Giải mã lệnh nhận từ bộ nhớ"
               },
               {
                 "key": "C",
-                "text": "Lưu trữ chương trình"
+                "text": "Lưu trữ chương trình đang chạy"
               },
               {
                 "key": "D",
-                "text": "Thực hiện các phép toán số học và phép toán logic"
+                "text": "Thực hiện các phép toán số học và logic"
               }
             ],
             "correct": [
@@ -360,19 +360,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cộng, trừ, nhân, chia"
+                "text": "Cộng, trừ, nhân, chia số nguyên"
               },
               {
                 "key": "B",
-                "text": "Tăng, giảm, đảo dấu"
+                "text": "Tăng, giảm, đảo dấu số nguyên"
               },
               {
                 "key": "C",
-                "text": "AND, OR, XOR, NOT, phép dịch bit"
+                "text": "AND, OR, XOR, NOT, dịch bit"
               },
               {
                 "key": "D",
-                "text": "Nhận lệnh, giải mã lệnh"
+                "text": "Nhận lệnh, giải mã lệnh, ghi kết quả"
               }
             ],
             "correct": [
@@ -390,19 +390,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "XOR"
+                "text": "Phép XOR giữa hai toán hạng"
               },
               {
                 "key": "B",
-                "text": "NOT"
+                "text": "Phép NOT đảo từng bit"
               },
               {
                 "key": "C",
-                "text": "Tăng, giảm, đảo dấu"
+                "text": "Tăng, giảm, đảo dấu toán hạng"
               },
               {
                 "key": "D",
-                "text": "Dịch bit"
+                "text": "Dịch bit sang trái hoặc phải"
               }
             ],
             "correct": [
@@ -420,19 +420,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dữ liệu vào từ các thanh ghi và các tín hiệu từ đơn vị điều khiển"
+                "text": "Dữ liệu từ các thanh ghi và tín hiệu từ đơn vị điều khiển"
               },
               {
                 "key": "B",
-                "text": "Chỉ dữ liệu từ bộ nhớ ngoài"
+                "text": "Dữ liệu từ bộ nhớ ngoài và tín hiệu từ bus địa chỉ"
               },
               {
                 "key": "C",
-                "text": "Chỉ tín hiệu clock"
+                "text": "Tín hiệu clock và tín hiệu từ ổ đĩa cứng"
               },
               {
                 "key": "D",
-                "text": "Chỉ các tín hiệu ngắt"
+                "text": "Các tín hiệu ngắt và tín hiệu từ cổng vào-ra"
               }
             ],
             "correct": [
@@ -450,11 +450,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Ghi trực tiếp vào đĩa cứng"
+                "text": "Ghi trực tiếp vào đĩa cứng của máy"
               },
               {
                 "key": "B",
-                "text": "Được đưa vào ROM"
+                "text": "Được nạp vào bộ nhớ chỉ đọc ROM"
               },
               {
                 "key": "C",
@@ -462,7 +462,7 @@
               },
               {
                 "key": "D",
-                "text": "Làm tăng tần số xung nhịp"
+                "text": "Điều chỉnh tần số xung nhịp của CPU"
               }
             ],
             "correct": [
@@ -484,15 +484,15 @@
               },
               {
                 "key": "B",
-                "text": "Điều khiển nhận lệnh từ bộ nhớ đưa vào thanh ghi lệnh"
+                "text": "Điều khiển nhận lệnh vào thanh ghi lệnh"
               },
               {
                 "key": "C",
-                "text": "Tăng nội dung PC để trỏ sang lệnh kế tiếp"
+                "text": "Tăng nội dung PC để trỏ lệnh kế tiếp"
               },
               {
                 "key": "D",
-                "text": "Giải mã lệnh đã được nhận"
+                "text": "Giải mã lệnh đã được nhận vào"
               }
             ],
             "correct": [
@@ -510,19 +510,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ clock"
+                "text": "Clock, mã lệnh và dữ liệu đọc từ ổ đĩa cứng"
               },
               {
                 "key": "B",
-                "text": "Chỉ mã lệnh"
+                "text": "Clock, các cờ và dữ liệu nhận từ bàn phím"
               },
               {
                 "key": "C",
-                "text": "Dữ liệu từ ổ đĩa và bàn phím"
+                "text": "Mã lệnh, dữ liệu từ ổ đĩa và tín hiệu của bàn phím"
               },
               {
                 "key": "D",
-                "text": "Clock, mã lệnh từ thanh ghi lệnh, các cờ từ thanh ghi cờ, tín hiệu yêu cầu từ bus điều khiển"
+                "text": "Clock, mã lệnh, các cờ và tín hiệu yêu cầu từ bus điều khiển"
               }
             ],
             "correct": [
@@ -544,15 +544,15 @@
               },
               {
                 "key": "B",
-                "text": "Điều khiển các thanh ghi"
+                "text": "Điều khiển các thanh ghi và các cờ trong CPU"
               },
               {
                 "key": "C",
-                "text": "Điều khiển ALU"
+                "text": "Điều khiển hoạt động của ALU trong CPU"
               },
               {
                 "key": "D",
-                "text": "Điều khiển tần số clock"
+                "text": "Điều khiển tần số clock của bo mạch"
               }
             ],
             "correct": [
@@ -570,19 +570,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Được coi là mức đầu tiên của hệ thống nhớ, chứa thông tin tạm thời phục vụ hoạt động hiện tại của CPU"
+                "text": "Là mức nhớ đầu tiên, chứa thông tin tạm thời của CPU"
               },
               {
                 "key": "B",
-                "text": "Là bộ nhớ ngoài dung lượng lớn"
+                "text": "Là bộ nhớ ngoài có dung lượng lớn của hệ thống"
               },
               {
                 "key": "C",
-                "text": "Là bộ nhớ chỉ đọc không thay đổi được"
+                "text": "Là bộ nhớ chỉ đọc, nội dung không thay đổi được"
               },
               {
                 "key": "D",
-                "text": "Là mức nhớ chậm nhất của hệ thống"
+                "text": "Là mức nhớ chậm nhất trong hệ thống nhớ"
               }
             ],
             "correct": [
@@ -600,15 +600,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Thanh ghi lập trình được và thanh ghi không lập trình được"
+                "text": "Thanh ghi lập trình được và không lập trình được"
               },
               {
                 "key": "B",
-                "text": "Thanh ghi nhanh và thanh ghi chậm"
+                "text": "Thanh ghi tốc độ cao và tốc độ thấp"
               },
               {
                 "key": "C",
-                "text": "Thanh ghi đọc và thanh ghi ghi"
+                "text": "Thanh ghi chỉ đọc và thanh ghi chỉ ghi"
               },
               {
                 "key": "D",
@@ -668,7 +668,7 @@
               },
               {
                 "key": "C",
-                "text": "Nhận từ MBR và chuyển cho CU để giải mã"
+                "text": "Nhận từ MBR và chuyển cho CU"
               },
               {
                 "key": "D",
@@ -690,19 +690,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Con trỏ ngăn xếp"
+                "text": "Con trỏ ngăn xếp (Stack Pointer)"
               },
               {
                 "key": "B",
-                "text": "Con trỏ dữ liệu"
+                "text": "Con trỏ dữ liệu (Data Pointer)"
               },
               {
                 "key": "C",
-                "text": "Con trỏ lệnh IP (Instruction Pointer)"
+                "text": "Con trỏ lệnh (Instruction Pointer)"
               },
               {
                 "key": "D",
-                "text": "Thanh ghi cờ"
+                "text": "Thanh ghi cờ (Flag Register)"
               }
             ],
             "correct": [
@@ -724,11 +724,11 @@
               },
               {
                 "key": "B",
-                "text": "Địa chỉ của lệnh tiếp theo sẽ được nhận vào"
+                "text": "Địa chỉ của lệnh tiếp theo sẽ được nhận"
               },
               {
                 "key": "C",
-                "text": "Lệnh đang thực hiện"
+                "text": "Lệnh đang được thực hiện"
               },
               {
                 "key": "D",
@@ -750,19 +750,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tự động tăng để trỏ sang lệnh kế tiếp"
+                "text": "Tự động tăng, trỏ sang lệnh kế tiếp"
               },
               {
                 "key": "B",
-                "text": "Tự động giảm"
+                "text": "Tự động giảm, trỏ về lệnh trước đó"
               },
               {
                 "key": "C",
-                "text": "Được xoá về 0"
+                "text": "Được xoá về 0 để bắt đầu chu trình mới"
               },
               {
                 "key": "D",
-                "text": "Giữ nguyên cho đến hết chương trình"
+                "text": "Giữ nguyên giá trị cho đến hết chương trình"
               }
             ],
             "correct": [
@@ -780,19 +780,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Địa chỉ của lệnh kế tiếp"
+                "text": "Địa chỉ của lệnh sẽ được nhận kế tiếp"
               },
               {
                 "key": "B",
-                "text": "Địa chỉ của ngăn nhớ dữ liệu mà CPU muốn truy cập"
+                "text": "Địa chỉ ngăn nhớ dữ liệu CPU muốn truy cập"
               },
               {
                 "key": "C",
-                "text": "Địa chỉ đỉnh ngăn xếp"
+                "text": "Địa chỉ của ngăn nhớ ở đỉnh ngăn xếp"
               },
               {
                 "key": "D",
-                "text": "Mã lệnh hiện thời"
+                "text": "Mã lệnh đang được thực hiện hiện thời"
               }
             ],
             "correct": [
@@ -840,7 +840,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "FIFO (First In – First Out) thuần tuý"
+                "text": "FIFO (First In – First Out)"
               },
               {
                 "key": "B",
@@ -848,11 +848,11 @@
               },
               {
                 "key": "C",
-                "text": "Truy cập ngẫu nhiên không thứ tự"
+                "text": "Truy cập ngẫu nhiên (Random Access)"
               },
               {
                 "key": "D",
-                "text": "Chỉ đọc (ROM)"
+                "text": "Chỉ đọc (Read Only)"
               }
             ],
             "correct": [
@@ -870,7 +870,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Phục vụ cho chương trình con (lưu địa chỉ trở về...)"
+                "text": "Phục vụ chương trình con, lưu địa chỉ trở về"
               },
               {
                 "key": "B",
@@ -878,11 +878,11 @@
               },
               {
                 "key": "C",
-                "text": "Thực hiện phép nhân"
+                "text": "Thực hiện các phép nhân và phép chia"
               },
               {
                 "key": "D",
-                "text": "Đếm xung nhịp"
+                "text": "Đếm xung nhịp cho toàn bộ hệ thống"
               }
             ],
             "correct": [
@@ -930,11 +930,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Địa chỉ của đáy ngăn xếp"
+                "text": "Địa chỉ của ngăn nhớ đáy ngăn xếp"
               },
               {
                 "key": "B",
-                "text": "Địa chỉ lệnh kế tiếp"
+                "text": "Địa chỉ của lệnh kế tiếp"
               },
               {
                 "key": "C",
@@ -942,7 +942,7 @@
               },
               {
                 "key": "D",
-                "text": "Địa chỉ cổng vào-ra"
+                "text": "Địa chỉ của cổng vào-ra"
               }
             ],
             "correct": [
@@ -960,19 +960,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nội dung SP tự động giảm, rồi thông tin được cất vào ngăn nhớ do SP trỏ tới"
+                "text": "SP giảm, rồi thông tin được cất vào ngăn nhớ SP trỏ tới"
               },
               {
                 "key": "B",
-                "text": "SP tự động tăng, rồi thông tin được cất vào"
+                "text": "SP tăng, rồi thông tin được cất vào ngăn nhớ SP trỏ tới"
               },
               {
                 "key": "C",
-                "text": "Thông tin được cất vào đáy, SP không đổi"
+                "text": "Thông tin được cất vào đáy ngăn xếp, SP giữ nguyên"
               },
               {
                 "key": "D",
-                "text": "SP bị xoá về 0"
+                "text": "SP bị xoá về 0 rồi thông tin được cất vào"
               }
             ],
             "correct": [
@@ -990,19 +990,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "SP giảm trước rồi mới đọc"
+                "text": "SP giảm trước rồi mới đọc thông tin"
               },
               {
                 "key": "B",
-                "text": "Thông tin được đọc từ ngăn nhớ do SP trỏ tới, rồi nội dung SP tự động tăng"
+                "text": "Thông tin được đọc từ ngăn nhớ SP trỏ tới, rồi SP tăng"
               },
               {
                 "key": "C",
-                "text": "Thông tin bị xoá khỏi đáy"
+                "text": "Thông tin bị xoá khỏi đáy ngăn xếp"
               },
               {
                 "key": "D",
-                "text": "SP không đổi"
+                "text": "SP giữ nguyên, thông tin đọc từ đáy ngăn xếp"
               }
             ],
             "correct": [
@@ -1084,15 +1084,15 @@
               },
               {
                 "key": "B",
-                "text": "Địa chỉ lệnh kế tiếp"
+                "text": "Địa chỉ của lệnh kế tiếp"
               },
               {
                 "key": "C",
-                "text": "Số lần lặp"
+                "text": "Số lần lặp của vòng lặp"
               },
               {
                 "key": "D",
-                "text": "Độ lệch địa chỉ giữa ngăn nhớ cần truy nhập so với ngăn nhớ cơ sở"
+                "text": "Độ lệch địa chỉ so với ngăn nhớ cơ sở"
               }
             ],
             "correct": [
@@ -1140,19 +1140,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đếm, chứa số lần lặp"
+                "text": "Đếm, thường chứa số lần lặp"
               },
               {
                 "key": "B",
-                "text": "Dữ liệu dùng cho phép nhân chia"
+                "text": "Dữ liệu, dùng cho phép nhân chia"
               },
               {
                 "key": "C",
-                "text": "Cơ sở, thường chứa địa chỉ cơ sở của một vùng nhớ"
+                "text": "Cơ sở, thường chứa địa chỉ cơ sở"
               },
               {
                 "key": "D",
-                "text": "Con trỏ ngăn xếp"
+                "text": "Con trỏ, thường chứa địa chỉ ngăn xếp"
               }
             ],
             "correct": [
@@ -1200,19 +1200,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chứa số lần lặp"
+                "text": "Chứa số lần lặp của vòng lặp"
               },
               {
                 "key": "B",
-                "text": "Chứa địa chỉ ngăn xếp"
+                "text": "Chứa địa chỉ đỉnh ngăn xếp"
               },
               {
                 "key": "C",
-                "text": "Lưu mã lệnh"
+                "text": "Lưu mã lệnh đang thực hiện"
               },
               {
                 "key": "D",
-                "text": "Thực hiện các phép nhân hoặc chia 16 bit, và chứa địa chỉ cổng trong lệnh vào ra"
+                "text": "Nhân/chia 16 bit và chứa địa chỉ cổng vào ra"
               }
             ],
             "correct": [
@@ -1230,11 +1230,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nửa cao H và nửa thấp L (mỗi nửa 8 bit)"
+                "text": "Nửa cao H và nửa thấp L"
               },
               {
                 "key": "B",
-                "text": "Nửa chẵn và nửa lẻ"
+                "text": "Nửa chẵn E và nửa lẻ O"
               },
               {
                 "key": "C",
@@ -1324,15 +1324,15 @@
               },
               {
                 "key": "B",
-                "text": "Thanh ghi lệnh"
+                "text": "Thanh ghi lệnh (Instruction Register)"
               },
               {
                 "key": "C",
-                "text": "Thanh ghi đệm"
+                "text": "Thanh ghi đệm (Buffer Register)"
               },
               {
                 "key": "D",
-                "text": "Thanh ghi địa chỉ"
+                "text": "Thanh ghi địa chỉ (Address Register)"
               }
             ],
             "correct": [
@@ -1414,7 +1414,7 @@
               },
               {
                 "key": "B",
-                "text": "Kết quả bằng 0"
+                "text": "Kết quả phép toán bằng 0"
               },
               {
                 "key": "C",
@@ -1422,7 +1422,7 @@
               },
               {
                 "key": "D",
-                "text": "CPU ở trạng thái cho phép ngắt"
+                "text": "CPU đang cho phép ngắt"
               }
             ],
             "correct": [
@@ -1440,19 +1440,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kết quả bằng 0"
+                "text": "Kết quả phép toán bằng 0"
               },
               {
                 "key": "B",
-                "text": "Kết quả âm"
+                "text": "Kết quả phép toán mang dấu âm"
               },
               {
                 "key": "C",
-                "text": "Phép toán có nhớ ra ngoài bit cao nhất (báo tràn với số không dấu)"
+                "text": "Có nhớ ra ngoài bit cao nhất (số không dấu)"
               },
               {
                 "key": "D",
-                "text": "Có yêu cầu ngắt"
+                "text": "Có yêu cầu ngắt từ thiết bị ngoài"
               }
             ],
             "correct": [
@@ -1470,19 +1470,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cộng hai số nguyên cùng dấu mà kết quả có dấu ngược lại (báo tràn với số có dấu)"
+                "text": "Cộng hai số cùng dấu, kết quả có dấu ngược lại"
               },
               {
                 "key": "B",
-                "text": "Kết quả phép toán bằng 0"
+                "text": "Kết quả phép toán bằng 0 sau khi cộng"
               },
               {
                 "key": "C",
-                "text": "Có nhớ ra ngoài bit cao nhất của số không dấu"
+                "text": "Có nhớ ra ngoài bit cao nhất khi cộng"
               },
               {
                 "key": "D",
-                "text": "Cộng hai số khác dấu"
+                "text": "Cộng hai số khác dấu nhau, kết quả âm"
               }
             ],
             "correct": [
@@ -1500,7 +1500,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "CPU cấm mọi ngắt"
+                "text": "CPU đang cấm mọi yêu cầu ngắt"
               },
               {
                 "key": "B",
@@ -1512,7 +1512,7 @@
               },
               {
                 "key": "D",
-                "text": "CPU ở trạng thái cho phép ngắt với tín hiệu yêu cầu ngắt từ bên ngoài"
+                "text": "CPU cho phép nhận yêu cầu ngắt ngoài"
               }
             ],
             "correct": [
@@ -1538,11 +1538,11 @@
               },
               {
                 "key": "C",
-                "text": "Cả Z và C nhưng không có O"
+                "text": "Cả cờ Zero và cờ Carry"
               },
               {
                 "key": "D",
-                "text": "Cờ tràn Overflow (O)"
+                "text": "Cờ Overflow (O)"
               }
             ],
             "correct": [
@@ -1560,15 +1560,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ cờ Overflow (O)"
+                "text": "Cờ Overflow (O) và cờ Sign (S)"
               },
               {
                 "key": "B",
-                "text": "Chỉ cờ Sign (S)"
+                "text": "Cờ Sign (S) và cờ Zero (Z)"
               },
               {
                 "key": "C",
-                "text": "Không có cờ nào"
+                "text": "Cờ Carry (C) và cờ Overflow (O)"
               },
               {
                 "key": "D",
@@ -1680,7 +1680,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vận chuyển địa chỉ để xác định ngăn nhớ hay cổng vào-ra"
+                "text": "Vận chuyển địa chỉ ngăn nhớ hay cổng vào-ra"
               },
               {
                 "key": "B",
@@ -1688,11 +1688,11 @@
               },
               {
                 "key": "C",
-                "text": "Vận chuyển các tín hiệu điều khiển"
+                "text": "Vận chuyển các tín hiệu điều khiển hệ thống"
               },
               {
                 "key": "D",
-                "text": "Cấp nguồn cho CPU"
+                "text": "Cấp nguồn điện cho CPU và bộ nhớ"
               }
             ],
             "correct": [
@@ -1800,19 +1800,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ vận chuyển địa chỉ"
+                "text": "Vận chuyển địa chỉ của các ngăn nhớ"
               },
               {
                 "key": "B",
-                "text": "Chỉ vận chuyển tín hiệu ngắt"
+                "text": "Vận chuyển tín hiệu ngắt của thiết bị"
               },
               {
                 "key": "C",
-                "text": "Chỉ vận chuyển xung clock"
+                "text": "Vận chuyển xung clock cho hệ thống"
               },
               {
                 "key": "D",
-                "text": "Vận chuyển lệnh từ bộ nhớ đến CPU và dữ liệu giữa CPU, bộ nhớ và các mô-đun vào-ra"
+                "text": "Vận chuyển lệnh và dữ liệu giữa CPU, bộ nhớ, vào-ra"
               }
             ],
             "correct": [
@@ -1830,19 +1830,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dung lượng bộ nhớ tối đa"
+                "text": "Dung lượng tối đa của bộ nhớ chính"
               },
               {
                 "key": "B",
-                "text": "Số bit dữ liệu có thể được trao đổi đồng thời"
+                "text": "Số bit dữ liệu trao đổi đồng thời"
               },
               {
                 "key": "C",
-                "text": "Số lệnh của CPU"
+                "text": "Số lượng lệnh mà CPU thực hiện được"
               },
               {
                 "key": "D",
-                "text": "Số thanh ghi của CPU"
+                "text": "Số lượng thanh ghi có trong CPU"
               }
             ],
             "correct": [
@@ -1902,7 +1902,7 @@
               },
               {
                 "key": "D",
-                "text": "Lưu trữ lệnh"
+                "text": "Lưu trữ lệnh của chương trình"
               }
             ],
             "correct": [
@@ -1920,11 +1920,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "CU giải mã lệnh"
+                "text": "CU giải mã lệnh trong IR"
               },
               {
                 "key": "B",
-                "text": "PC tăng lên 1"
+                "text": "PC tăng lên một đơn vị"
               },
               {
                 "key": "C",
@@ -1932,7 +1932,7 @@
               },
               {
                 "key": "D",
-                "text": "Hệ điều hành nạp chương trình vào bộ nhớ trong"
+                "text": "Hệ điều hành nạp chương trình vào RAM"
               }
             ],
             "correct": [
@@ -2040,19 +2040,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ nhận lệnh và thực hiện lệnh"
+                "text": "Nhận lệnh, giải mã, thực hiện lệnh, hiển thị kết quả"
               },
               {
                 "key": "B",
-                "text": "Nạp, nén, giải nén, ghi"
+                "text": "Nạp chương trình, nén, giải nén, ghi đĩa"
               },
               {
                 "key": "C",
-                "text": "Đọc đĩa, ghi đĩa, in, hiển thị"
+                "text": "Đọc đĩa, ghi đĩa, in ấn, hiển thị, ngắt"
               },
               {
                 "key": "D",
-                "text": "Nhận lệnh, giải mã lệnh, nhận toán hạng, thực hiện lệnh, cất toán hạng, ngắt"
+                "text": "Nhận lệnh, giải mã, nhận toán hạng, thực hiện, cất toán hạng, ngắt"
               }
             ],
             "correct": [
@@ -2070,19 +2070,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đưa địa chỉ từ PC ra bus địa chỉ, phát tín hiệu đọc, lệnh đưa vào IR và tăng PC"
+                "text": "Đưa địa chỉ từ PC ra bus địa chỉ, phát tín hiệu đọc, lệnh vào IR, tăng PC"
               },
               {
                 "key": "B",
-                "text": "Đưa địa chỉ từ SP ra bus dữ liệu"
+                "text": "Đưa địa chỉ từ SP ra bus dữ liệu, phát tín hiệu đọc, nạp lệnh vào IR"
               },
               {
                 "key": "C",
-                "text": "Ghi lệnh vào bộ nhớ"
+                "text": "Ghi lệnh từ IR vào bộ nhớ, phát tín hiệu ghi, tăng PC"
               },
               {
                 "key": "D",
-                "text": "Chỉ giải mã lệnh"
+                "text": "Giải mã lệnh trong IR, phát tín hiệu điều khiển ALU"
               }
             ],
             "correct": [
@@ -2220,19 +2220,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bị xoá và không cần lưu"
+                "text": "Bị xoá đi và không cần lưu lại"
               },
               {
                 "key": "B",
-                "text": "Được ghi vào ROM"
+                "text": "Được ghi vào bộ nhớ ROM của máy"
               },
               {
                 "key": "C",
-                "text": "Được chuyển sang IR"
+                "text": "Được chuyển sang thanh ghi lệnh IR"
               },
               {
                 "key": "D",
-                "text": "Được đưa ra bus dữ liệu để cất vào ngăn xếp (địa chỉ trở về)"
+                "text": "Được đưa ra bus dữ liệu để cất vào ngăn xếp"
               }
             ],
             "correct": [
