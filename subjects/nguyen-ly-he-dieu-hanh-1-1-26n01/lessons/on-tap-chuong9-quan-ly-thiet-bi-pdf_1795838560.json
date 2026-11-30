@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T04:02:40.494Z",
-  "updatedAt": "2026-11-28T04:04:17.565Z",
+  "updatedAt": "2026-11-30T06:30:34.123Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -30,19 +30,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì thiết bị vào/ra không bao giờ gặp lỗi"
+                "text": "Vì thiết bị vào/ra là phần cứng nên không thể gặp lỗi khi hoạt động"
               },
               {
                 "key": "B",
-                "text": "Vì thiết bị khác nhau về lệnh và tốc độ, chậm hơn CPU, được nhiều chương trình dùng chung và có thể gặp lỗi"
+                "text": "Vì thiết bị khác nhau về lệnh, tốc độ; chậm hơn CPU, dùng chung, có thể lỗi"
               },
               {
                 "key": "C",
-                "text": "Vì thiết bị vào/ra luôn nhanh hơn CPU nên cần làm chậm lại"
+                "text": "Vì thiết bị vào/ra nhanh hơn CPU nên cần phải làm chậm bớt lại"
               },
               {
                 "key": "D",
-                "text": "Vì mỗi thiết bị chỉ do một chương trình duy nhất sử dụng"
+                "text": "Vì mỗi thiết bị vào/ra chỉ được một chương trình duy nhất sử dụng"
               }
             ],
             "correct": [
@@ -90,19 +90,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Ứng dụng gọi read → hệ điều hành kiểm tra → driver tạo lệnh → thiết bị thực hiện → ứng dụng nhận dữ liệu"
+                "text": "Ứng dụng gọi read → HĐH kiểm tra → driver tạo lệnh → thiết bị thực hiện → ứng dụng nhận dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Driver tạo lệnh → ứng dụng gọi read → thiết bị thực hiện"
+                "text": "Driver tạo lệnh → ứng dụng gọi read → HĐH kiểm tra → thiết bị thực hiện → ứng dụng nhận dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Ứng dụng đọc trực tiếp ổ đĩa → hệ điều hành nhận dữ liệu"
+                "text": "Ứng dụng đọc trực tiếp ổ đĩa → thiết bị thực hiện → HĐH kiểm tra → driver tạo lệnh → nhận dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Thiết bị thực hiện → driver tạo lệnh → ứng dụng gọi read → hệ điều hành kiểm tra"
+                "text": "Thiết bị thực hiện → driver tạo lệnh → ứng dụng gọi read → HĐH kiểm tra → ứng dụng nhận dữ liệu"
               }
             ],
             "correct": [
@@ -120,19 +120,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chương trình phần mềm chạy trong chế độ người dùng"
+                "text": "Chương trình phần mềm chạy trong chế độ người dùng và gọi lệnh thiết bị"
               },
               {
                 "key": "B",
-                "text": "Mạch điện tử đứng giữa CPU và thiết bị, nhận lệnh, lưu trạng thái, truyền dữ liệu và báo hoàn thành"
+                "text": "Mạch điện tử giữa CPU và thiết bị, nhận lệnh, giữ trạng thái, truyền dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Phần cơ khí quay đĩa hoặc in giấy"
+                "text": "Phần cơ khí dùng để quay đĩa hoặc đưa giấy vào máy in của thiết bị"
               },
               {
                 "key": "D",
-                "text": "Một thuật toán lập lịch đĩa"
+                "text": "Một thuật toán lập lịch dùng để sắp xếp các yêu cầu truy cập đĩa"
               }
             ],
             "correct": [
@@ -184,15 +184,15 @@
               },
               {
                 "key": "B",
-                "text": "Cần ngắt phần cứng đặc biệt"
+                "text": "Cần phải có ngắt phần cứng đặc biệt để thực hiện được"
               },
               {
                 "key": "C",
-                "text": "Không thể dùng cho thiết bị nhanh"
+                "text": "Không thể áp dụng được cho các thiết bị có tốc độ nhanh"
               },
               {
                 "key": "D",
-                "text": "Thiết bị không thể hoàn thành thao tác"
+                "text": "Thiết bị không thể hoàn thành được thao tác vào/ra"
               }
             ],
             "correct": [
@@ -210,19 +210,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "CPU đứng chờ cho tới khi thiết bị xong"
+                "text": "CPU đứng chờ, không làm gì khác cho tới khi thiết bị thực hiện xong"
               },
               {
                 "key": "B",
-                "text": "Thiết bị tự chuyển dữ liệu vào RAM mà không báo gì"
+                "text": "Thiết bị tự chuyển dữ liệu vào RAM mà không phát tín hiệu nào cho CPU"
               },
               {
                 "key": "C",
-                "text": "CPU làm việc khác; khi thiết bị xong, nó phát tín hiệu ngắt để CPU xử lý kết quả"
+                "text": "CPU làm việc khác; khi thiết bị xong, nó phát tín hiệu ngắt cho CPU"
               },
               {
                 "key": "D",
-                "text": "CPU liên tục đọc thanh ghi trạng thái"
+                "text": "CPU liên tục đọc thanh ghi trạng thái để biết thiết bị xong chưa"
               }
             ],
             "correct": [
@@ -240,11 +240,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "RAM"
+                "text": "Bộ nhớ RAM"
               },
               {
                 "key": "B",
-                "text": "CPU"
+                "text": "Bộ xử lý CPU"
               },
               {
                 "key": "C",
@@ -330,19 +330,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không có địa chỉ"
+                "text": "Không có địa chỉ riêng nên CPU không thể truy cập trực tiếp được"
               },
               {
                 "key": "B",
-                "text": "Có không gian địa chỉ riêng và dùng lệnh vào/ra chuyên dụng"
+                "text": "Có không gian địa chỉ riêng và dùng lệnh vào/ra chuyên dụng của CPU"
               },
               {
                 "key": "C",
-                "text": "Chỉ truy cập được bằng DMA"
+                "text": "Chỉ truy cập được thông qua bộ điều khiển DMA chứ không qua CPU"
               },
               {
                 "key": "D",
-                "text": "Nằm trong cùng không gian địa chỉ với bộ nhớ; CPU dùng lệnh đọc/ghi bộ nhớ thông thường"
+                "text": "Nằm chung không gian địa chỉ với RAM; CPU dùng lệnh đọc/ghi thông thường"
               }
             ],
             "correct": [
@@ -360,19 +360,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đồng bộ: lời gọi trả về khi thao tác hoàn thành; bất đồng bộ: trả về sớm và kết quả được báo sau"
+                "text": "Đồng bộ: gọi trả về khi xong; bất đồng bộ: trả về sớm, kết quả báo sau"
               },
               {
                 "key": "B",
-                "text": "Hai khái niệm giống nhau"
+                "text": "Hai khái niệm này giống hệt nhau, chỉ khác nhau ở cách gọi tên của chúng"
               },
               {
                 "key": "C",
-                "text": "Đồng bộ: thiết bị nhanh hơn; bất đồng bộ: thiết bị chậm hơn"
+                "text": "Đồng bộ dùng cho thiết bị nhanh; bất đồng bộ dùng cho thiết bị chậm"
               },
               {
                 "key": "D",
-                "text": "Đồng bộ dùng DMA; bất đồng bộ dùng polling"
+                "text": "Đồng bộ dùng cơ chế DMA còn bất đồng bộ dùng cơ chế polling"
               }
             ],
             "correct": [
@@ -390,19 +390,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "CPU bị đứng hoàn toàn"
+                "text": "CPU bị đứng hoàn toàn và không làm được việc gì cho đến khi có dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Hệ điều hành kết thúc tiến trình"
+                "text": "Hệ điều hành kết thúc tiến trình đã gọi vào/ra vì chưa có dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Tiến trình bị chuyển sang trạng thái chờ và CPU chạy tiến trình khác"
+                "text": "Tiến trình chuyển sang trạng thái chờ, CPU chạy tiếp tiến trình khác"
               },
               {
                 "key": "D",
-                "text": "Lời gọi trả về ngay với lỗi"
+                "text": "Lời gọi trả về ngay lập tức kèm theo một mã lỗi cho tiến trình"
               }
             ],
             "correct": [
@@ -420,19 +420,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cân bằng tốc độ giữa thiết bị và ứng dụng, gom dữ liệu và giữ tạm khi bên nhận chưa sẵn sàng"
+                "text": "Cân bằng tốc độ thiết bị – ứng dụng, giữ tạm dữ liệu khi bên nhận chưa sẵn sàng"
               },
               {
                 "key": "B",
-                "text": "Mã hóa dữ liệu truyền"
+                "text": "Mã hóa dữ liệu khi truyền giữa thiết bị và ứng dụng để đảm bảo bảo mật"
               },
               {
                 "key": "C",
-                "text": "Thay thế driver"
+                "text": "Thay thế hoàn toàn vai trò của trình điều khiển thiết bị trong hệ thống"
               },
               {
                 "key": "D",
-                "text": "Tăng tốc độ quay của đĩa"
+                "text": "Tăng tốc độ quay của đĩa để dữ liệu được đọc ra nhanh hơn nhiều lần"
               }
             ],
             "correct": [
@@ -450,15 +450,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ dùng một vùng luân phiên cho thiết bị và chương trình"
+                "text": "Dùng chung một vùng luân phiên cho cả thiết bị và chương trình"
               },
               {
                 "key": "B",
-                "text": "Dữ liệu được sao chép ra đĩa hai lần"
+                "text": "Dữ liệu được sao chép ra đĩa hai lần để phòng khi mất dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Hai vùng cùng nhận dữ liệu và xử lý đồng thời một khối"
+                "text": "Hai vùng cùng nhận dữ liệu và cùng xử lý đồng thời một khối"
               },
               {
                 "key": "D",
@@ -480,15 +480,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dữ liệu cấu hình hệ thống"
+                "text": "Dữ liệu cấu hình hệ thống ít khi thay đổi nội dung"
               },
               {
                 "key": "B",
-                "text": "Tệp văn bản nhỏ đọc một lần"
+                "text": "Tệp văn bản nhỏ chỉ cần đọc một lần duy nhất"
               },
               {
                 "key": "C",
-                "text": "Dữ liệu chỉ ghi một lần"
+                "text": "Dữ liệu chỉ cần ghi một lần rồi không dùng lại"
               },
               {
                 "key": "D",
@@ -514,15 +514,15 @@
               },
               {
                 "key": "B",
-                "text": "Cache chỉ dùng cho CPU, buffer chỉ dùng cho ổ đĩa"
+                "text": "Cache chỉ được dùng cho bộ xử lý, còn buffer chỉ được dùng cho ổ đĩa"
               },
               {
                 "key": "C",
-                "text": "Buffer và cache luôn là hai vùng nhớ tách biệt hoàn toàn"
+                "text": "Buffer và cache luôn là hai vùng nhớ vật lý hoàn toàn tách biệt nhau"
               },
               {
                 "key": "D",
-                "text": "Buffer giữ dữ liệu tạm trên đường từ nguồn đến đích; cache giữ bản sao dữ liệu đã dùng để truy cập nhanh lần sau"
+                "text": "Buffer giữ dữ liệu tạm trên đường truyền; cache giữ bản sao dùng lại cho lần sau"
               }
             ],
             "correct": [
@@ -540,19 +540,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cho phép nhiều chương trình điều khiển trực tiếp máy in cùng lúc"
+                "text": "Cho phép nhiều chương trình cùng điều khiển trực tiếp máy in tại một lúc"
               },
               {
                 "key": "B",
-                "text": "Xếp công việc vào vùng chờ để chương trình gửi nhanh rồi tiếp tục chạy; dịch vụ in xử lý hàng đợi phía sau"
+                "text": "Xếp công việc in vào vùng chờ, chương trình gửi xong chạy tiếp, dịch vụ in xử lý sau"
               },
               {
                 "key": "C",
-                "text": "Làm máy in in nhanh hơn gấp nhiều lần"
+                "text": "Làm cho máy in in nhanh hơn gấp nhiều lần so với tốc độ thiết kế của nó"
               },
               {
                 "key": "D",
-                "text": "Mã hóa nội dung in"
+                "text": "Mã hóa nội dung cần in để người khác không thể đọc được trên đường truyền"
               }
             ],
             "correct": [
@@ -570,11 +570,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "B → C"
+                "text": "B → C → A"
               },
               {
                 "key": "B",
-                "text": "C"
+                "text": "C → B → A"
               },
               {
                 "key": "C",
@@ -582,7 +582,7 @@
               },
               {
                 "key": "D",
-                "text": "A → B"
+                "text": "A → C → B"
               }
             ],
             "correct": [
@@ -604,15 +604,15 @@
               },
               {
                 "key": "B",
-                "text": "Chạy hàm xử lý → lưu trạng thái → khôi phục → xác định nguồn"
+                "text": "Chạy hàm xử lý → lưu trạng thái → khôi phục → xác định nguồn ngắt và chạy tiếp"
               },
               {
                 "key": "C",
-                "text": "Khôi phục → lưu trạng thái → chạy hàm xử lý → xác định nguồn"
+                "text": "Khôi phục → lưu trạng thái → chạy hàm xử lý → xác định nguồn ngắt và chạy tiếp"
               },
               {
                 "key": "D",
-                "text": "Xác định nguồn → khôi phục → chạy hàm xử lý → lưu trạng thái"
+                "text": "Xác định nguồn ngắt → khôi phục → chạy hàm xử lý → lưu trạng thái và chạy tiếp"
               }
             ],
             "correct": [
@@ -720,15 +720,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Xếp hàng → yêu cầu → thu hồi → cấp thiết bị"
+                "text": "Xếp hàng → yêu cầu → kiểm tra quyền → thu hồi → cấp thiết bị → thực hiện"
               },
               {
                 "key": "B",
-                "text": "Kiểm tra quyền → thực hiện → yêu cầu → thu hồi"
+                "text": "Kiểm tra quyền → thực hiện → yêu cầu → xếp hàng → cấp thiết bị → thu hồi"
               },
               {
                 "key": "C",
-                "text": "Yêu cầu → cấp thiết bị → kiểm tra quyền → xếp hàng → thu hồi"
+                "text": "Yêu cầu → cấp thiết bị → kiểm tra quyền → xếp hàng → thực hiện → thu hồi"
               },
               {
                 "key": "D",
@@ -750,19 +750,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lỗi trang; thay trang"
+                "text": "Lỗi trang; giải quyết bằng cách thay trang theo thuật toán FIFO"
               },
               {
                 "key": "B",
-                "text": "Phân mảnh ngoài; kết khối"
+                "text": "Phân mảnh ngoài; giải quyết bằng cách kết khối (compaction)"
               },
               {
                 "key": "C",
-                "text": "Bế tắc; thu hồi thiết bị ngay"
+                "text": "Bế tắc; giải quyết bằng cách thu hồi thiết bị ngay lập tức"
               },
               {
                 "key": "D",
-                "text": "Chết đói đối với yêu cầu ưu tiên thấp; tăng dần ưu tiên cho yêu cầu chờ lâu"
+                "text": "Chết đói yêu cầu ưu tiên thấp; tăng dần ưu tiên cho yêu cầu chờ lâu"
               }
             ],
             "correct": [
@@ -780,19 +780,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai cách giống nhau"
+                "text": "Hai cách đánh địa chỉ này giống nhau, chỉ khác tên gọi trong tài liệu"
               },
               {
                 "key": "B",
-                "text": "LBA mô tả trụ–mặt–sector; CHS đánh số khối liên tiếp"
+                "text": "LBA mô tả theo trụ–mặt–sector; CHS đánh số các khối liên tiếp 0, 1, 2, ..."
               },
               {
                 "key": "C",
-                "text": "LBA chỉ dùng cho băng từ"
+                "text": "LBA chỉ dùng cho băng từ còn CHS chỉ dùng cho đĩa từ truyền thống"
               },
               {
                 "key": "D",
-                "text": "LBA đánh số các khối liên tiếp 0, 1, 2, ... để hệ điều hành truy cập đơn giản; CHS mô tả trụ–mặt–sector gắn với hình học của đĩa"
+                "text": "LBA đánh số khối liên tiếp 0, 1, 2, ...; CHS gắn với trụ–mặt–sector của đĩa"
               }
             ],
             "correct": [
@@ -814,15 +814,15 @@
               },
               {
                 "key": "B",
-                "text": "Thời gian nạp trang, thay trang và ghi dirty"
+                "text": "Thời gian nạp trang, thay trang và ghi lại trang dirty"
               },
               {
                 "key": "C",
-                "text": "Thời gian thăm dò, ngắt và DMA"
+                "text": "Thời gian thăm dò, xử lý ngắt và thực hiện chuyển DMA"
               },
               {
                 "key": "D",
-                "text": "Thời gian nén, mã hóa và giải mã"
+                "text": "Thời gian nén, mã hóa và giải mã dữ liệu đĩa"
               }
             ],
             "correct": [
@@ -840,11 +840,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Truy cập ngẫu nhiên nhanh cho cơ sở dữ liệu"
+                "text": "Truy cập ngẫu nhiên nhanh cho các cơ sở dữ liệu lớn"
               },
               {
                 "key": "B",
-                "text": "Lưu bộ nhớ đệm"
+                "text": "Làm bộ nhớ đệm tốc độ cao cho các tiến trình"
               },
               {
                 "key": "C",
@@ -852,7 +852,7 @@
               },
               {
                 "key": "D",
-                "text": "Chạy hệ điều hành"
+                "text": "Chạy hệ điều hành và các ứng dụng hằng ngày"
               }
             ],
             "correct": [
@@ -870,19 +870,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Một mức RAID"
+                "text": "Một mức RAID dùng để tăng độ tin cậy của đĩa"
               },
               {
                 "key": "B",
-                "text": "Một thuật toán lập lịch đĩa"
+                "text": "Một thuật toán lập lịch đĩa dùng cho đầu đọc"
               },
               {
                 "key": "C",
-                "text": "Tập lệnh và mô hình initiator–target–LUN"
+                "text": "Tập lệnh cùng mô hình initiator–target–LUN"
               },
               {
                 "key": "D",
-                "text": "Một loại đầu cắm vật lý duy nhất"
+                "text": "Một loại đầu cắm vật lý duy nhất cho mọi thiết bị"
               }
             ],
             "correct": [
@@ -900,11 +900,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đi như thang máy theo hai chiều"
+                "text": "Di chuyển như thang máy theo hai chiều qua lại"
               },
               {
                 "key": "B",
-                "text": "Luôn chọn yêu cầu gần nhất"
+                "text": "Chọn yêu cầu có vị trí gần đầu đọc hiện tại nhất"
               },
               {
                 "key": "C",
@@ -912,7 +912,7 @@
               },
               {
                 "key": "D",
-                "text": "Chỉ phục vụ một chiều rồi quay nhanh về đầu"
+                "text": "Chỉ phục vụ theo một chiều rồi quay nhanh về đầu đĩa"
               }
             ],
             "correct": [
@@ -990,19 +990,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Di chuyển nhiều hơn FCFS luôn luôn"
+                "text": "Di chuyển đầu đọc nhiều hơn FCFS trong mọi tình huống"
               },
               {
                 "key": "B",
-                "text": "Cần biết tương lai của hàng đợi"
+                "text": "Cần biết trước tương lai của hàng đợi yêu cầu đĩa"
               },
               {
                 "key": "C",
-                "text": "Không thể dùng cho đĩa từ"
+                "text": "Không thể áp dụng được cho các đĩa từ có đầu đọc cơ khí"
               },
               {
                 "key": "D",
-                "text": "Có thể làm các yêu cầu ở xa chờ rất lâu (chết đói)"
+                "text": "Yêu cầu ở xa có thể phải chờ rất lâu, dẫn tới chết đói"
               }
             ],
             "correct": [
@@ -1020,19 +1020,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đi theo một hướng phục vụ yêu cầu trên đường, đến cuối phạm vi thì đổi hướng ngược lại"
+                "text": "Đi một hướng phục vụ yêu cầu trên đường, đến cuối phạm vi thì đổi hướng"
               },
               {
                 "key": "B",
-                "text": "Chỉ phục vụ một chiều rồi quay về đầu mà không phục vụ gì"
+                "text": "Phục vụ một chiều rồi quay về đầu đĩa mà không phục vụ yêu cầu nào"
               },
               {
                 "key": "C",
-                "text": "Phục vụ theo thứ tự đến"
+                "text": "Phục vụ các yêu cầu theo đúng thứ tự mà chúng đã đến hàng đợi"
               },
               {
                 "key": "D",
-                "text": "Luôn chọn yêu cầu gần nhất"
+                "text": "Chọn yêu cầu có vị trí gần đầu đọc hiện tại nhất để phục vụ"
               }
             ],
             "correct": [
@@ -1110,19 +1110,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "LOOK/C-LOOK chỉ đi đến yêu cầu xa nhất, không đi đến mép đĩa nếu không cần"
+                "text": "LOOK/C-LOOK chỉ đi tới yêu cầu xa nhất, không đến mép đĩa nếu không cần"
               },
               {
                 "key": "B",
-                "text": "LOOK/C-LOOK luôn đi đến mép đĩa"
+                "text": "LOOK/C-LOOK đi tới tận mép đĩa trước khi đổi hướng phục vụ yêu cầu"
               },
               {
                 "key": "C",
-                "text": "LOOK/C-LOOK phục vụ theo thứ tự đến"
+                "text": "LOOK/C-LOOK phục vụ các yêu cầu theo thứ tự đến trong hàng đợi"
               },
               {
                 "key": "D",
-                "text": "LOOK/C-LOOK chỉ dùng cho SSD"
+                "text": "LOOK/C-LOOK chỉ có thể được sử dụng cho các ổ SSD thế hệ mới"
               }
             ],
             "correct": [
@@ -1140,19 +1140,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì SSD không có hàng đợi"
+                "text": "Vì SSD không có hàng đợi để lưu các yêu cầu đang chờ"
               },
               {
                 "key": "B",
-                "text": "Vì SSD không có đầu đọc cơ khí và độ trễ ít phụ thuộc vị trí khối"
+                "text": "Vì SSD không có đầu đọc cơ khí, độ trễ ít phụ thuộc vị trí khối"
               },
               {
                 "key": "C",
-                "text": "Vì SSD không lưu dữ liệu theo khối"
+                "text": "Vì SSD không lưu dữ liệu theo từng khối như ổ đĩa từ"
               },
               {
                 "key": "D",
-                "text": "Vì SSD chậm hơn HDD rất nhiều"
+                "text": "Vì SSD chậm hơn HDD rất nhiều nên không cần lập lịch"
               }
             ],
             "correct": [
@@ -1230,19 +1230,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Có một parity và chịu hỏng một đĩa"
+                "text": "Có một khối parity và chịu được hỏng một đĩa trong mảng"
               },
               {
                 "key": "B",
-                "text": "Đọc/ghi song song và dùng toàn bộ dung lượng nhưng không chịu lỗi"
+                "text": "Đọc/ghi song song, dùng hết dung lượng nhưng không chịu lỗi"
               },
               {
                 "key": "C",
-                "text": "Có hai parity và chịu hỏng hai đĩa"
+                "text": "Có hai khối parity và chịu được hỏng hai đĩa trong mảng"
               },
               {
                 "key": "D",
-                "text": "Có bản sao tức thời và chịu hỏng một đĩa"
+                "text": "Có bản sao tức thời nên chịu được hỏng một đĩa trong cặp"
               }
             ],
             "correct": [
@@ -1320,19 +1320,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dữ liệu giống nhau; các cặp mirror được striping với nhau"
+                "text": "Dữ liệu giống nhau, còn các cặp mirror được striping với nhau"
               },
               {
                 "key": "B",
-                "text": "Một đĩa chứa dữ liệu, đĩa kia chứa parity"
+                "text": "Một đĩa chứa dữ liệu, đĩa còn lại chứa parity của dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Dữ liệu khác nhau hoàn toàn"
+                "text": "Dữ liệu khác nhau hoàn toàn, mỗi đĩa giữ một nửa tệp"
               },
               {
                 "key": "D",
-                "text": "Cả hai đĩa chỉ chứa thông tin kiểm tra"
+                "text": "Cả hai đĩa chỉ chứa thông tin kiểm tra lỗi, không có dữ liệu"
               }
             ],
             "correct": [
@@ -1350,11 +1350,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Gián đoạn do thay ổ và phục hồi"
+                "text": "Gián đoạn do phải thay ổ và phục hồi dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Hỏng một ổ đĩa"
+                "text": "Hỏng một ổ đĩa vật lý nằm trong mảng RAID"
               },
               {
                 "key": "C",
@@ -1362,7 +1362,7 @@
               },
               {
                 "key": "D",
-                "text": "Nhu cầu duy trì dịch vụ liên tục"
+                "text": "Nhu cầu duy trì dịch vụ liên tục không gián đoạn"
               }
             ],
             "correct": [
@@ -1380,19 +1380,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lập lịch CPU và quản lý bộ nhớ ảo"
+                "text": "Lập lịch CPU, quản lý bộ nhớ ảo và quản lý các tiến trình của hệ thống"
               },
               {
                 "key": "B",
-                "text": "Biên dịch chương trình ứng dụng"
+                "text": "Biên dịch chương trình ứng dụng sang mã máy và liên kết các thư viện"
               },
               {
                 "key": "C",
-                "text": "Khởi tạo, gửi lệnh, nhận kết quả, xử lý ngắt, quản lý hàng đợi, quản lý DMA và báo lỗi"
+                "text": "Khởi tạo, gửi lệnh, nhận kết quả, xử lý ngắt, quản lý hàng đợi/DMA, báo lỗi"
               },
               {
                 "key": "D",
-                "text": "Quản lý thư mục và quyền tệp"
+                "text": "Quản lý thư mục, quyền truy cập tệp và cấu trúc của hệ thống tệp tin"
               }
             ],
             "correct": [
@@ -1410,19 +1410,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cả hai đều chỉ truy cập tuần tự"
+                "text": "Thiết bị khối: truy cập tuần tự theo byte; thiết bị ký tự: truy cập ngẫu nhiên theo khối"
               },
               {
                 "key": "B",
-                "text": "Thiết bị khối truyền theo khối, thường truy cập ngẫu nhiên (HDD, SSD); thiết bị ký tự theo dòng byte, thường tuần tự (bàn phím, cổng nối tiếp)"
+                "text": "Thiết bị khối: truyền theo khối, thường ngẫu nhiên; ký tự: theo dòng byte, thường tuần tự"
               },
               {
                 "key": "C",
-                "text": "Thiết bị khối không có cache"
+                "text": "Thiết bị khối không có cache nên truy cập chậm hơn thiết bị ký tự trong mọi trường hợp"
               },
               {
                 "key": "D",
-                "text": "Thiết bị khối truyền theo ký tự; thiết bị ký tự truyền theo khối"
+                "text": "Thiết bị khối truyền theo từng ký tự; thiết bị ký tự truyền theo từng khối dữ liệu"
               }
             ],
             "correct": [
@@ -1440,19 +1440,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai kiểu hoàn toàn giống nhau"
+                "text": "Hai kiểu này hoàn toàn giống nhau về hiệu năng lẫn độ an toàn của hệ thống"
               },
               {
                 "key": "B",
-                "text": "Trong nhân: cách ly tốt và an toàn hơn; ngoài nhân: nhanh hơn"
+                "text": "Trong nhân: cách ly tốt, an toàn hơn; ngoài nhân: nhanh hơn do ít chuyển ngữ cảnh"
               },
               {
                 "key": "C",
-                "text": "Driver ngoài nhân không thể truy cập phần cứng"
+                "text": "Driver chạy ngoài nhân không có khả năng truy cập trực tiếp vào phần cứng của máy"
               },
               {
                 "key": "D",
-                "text": "Trong nhân: nhanh, hiệu năng cao nhưng lỗi có thể làm sập hệ thống; ngoài nhân: cách ly, lỗi ít ảnh hưởng nhưng có chi phí giao tiếp"
+                "text": "Trong nhân: nhanh nhưng lỗi có thể sập hệ thống; ngoài nhân: cách ly nhưng tốn giao tiếp"
               }
             ],
             "correct": [
@@ -1470,19 +1470,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chương trình dùng thao tác chung như open, read, write; driver xử lý chi tiết riêng nên dễ thay phần cứng mà không sửa ứng dụng"
+                "text": "Dùng thao tác chung như open, read, write; driver xử lý chi tiết nên dễ thay phần cứng"
               },
               {
                 "key": "B",
-                "text": "Mỗi thiết bị chỉ chạy với một chương trình"
+                "text": "Mỗi thiết bị vào/ra chỉ hoạt động được với một chương trình duy nhất đã cài"
               },
               {
                 "key": "C",
-                "text": "Thiết bị hoạt động không cần driver"
+                "text": "Thiết bị có thể hoạt động bình thường mà không cần có driver điều khiển nào"
               },
               {
                 "key": "D",
-                "text": "Chương trình ghi rõ loại máy in và địa chỉ phần cứng trong mã nguồn"
+                "text": "Chương trình ghi rõ loại máy in và địa chỉ phần cứng ngay trong mã nguồn"
               }
             ],
             "correct": [
