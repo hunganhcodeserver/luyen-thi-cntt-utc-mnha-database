@@ -18,7 +18,7 @@
     "email": "hunganh.okokok.0@gmail.com"
   },
   "createdAt": "2026-11-28T03:43:47.446Z",
-  "updatedAt": "2026-11-28T03:43:47.446Z",
+  "updatedAt": "2026-11-30T06:28:58.934Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -38,15 +38,15 @@
               },
               {
                 "key": "B",
-                "text": "Tốc độ CPU khỏi tốc độ ổ đĩa"
+                "text": "Tốc độ xử lý của CPU khỏi tốc độ truy xuất của ổ đĩa"
               },
               {
                 "key": "C",
-                "text": "Dữ liệu khỏi chương trình"
+                "text": "Dữ liệu của người dùng khỏi các chương trình đang chạy"
               },
               {
                 "key": "D",
-                "text": "Hệ điều hành khỏi phần cứng"
+                "text": "Hệ điều hành khỏi phần cứng mà nó đang quản lý"
               }
             ],
             "correct": [
@@ -124,19 +124,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Làm RAM vật lý tăng dung lượng thật"
+                "text": "Làm cho RAM vật lý tăng được dung lượng thật của nó trong hệ thống"
               },
               {
                 "key": "B",
-                "text": "Chạy được chương trình lớn hơn RAM và tăng số tiến trình cùng hoạt động"
+                "text": "Chạy được chương trình lớn hơn RAM, tăng số tiến trình cùng hoạt động"
               },
               {
                 "key": "C",
-                "text": "Loại bỏ hoàn toàn lỗi trang"
+                "text": "Loại bỏ hoàn toàn mọi lỗi trang phát sinh trong quá trình chạy"
               },
               {
                 "key": "D",
-                "text": "Làm ổ đĩa nhanh bằng RAM"
+                "text": "Làm cho ổ đĩa có tốc độ truy xuất nhanh bằng RAM của máy tính"
               }
             ],
             "correct": [
@@ -154,19 +154,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "CPU tăng tốc quá mức"
+                "text": "CPU tăng tốc quá mức và bị quá nhiệt khi hoạt động"
               },
               {
                 "key": "B",
-                "text": "RAM bị hỏng vĩnh viễn"
+                "text": "RAM bị hỏng vĩnh viễn do bị ghi quá nhiều lần"
               },
               {
                 "key": "C",
-                "text": "Chương trình bị mất mã nguồn"
+                "text": "Chương trình bị mất mã nguồn khi trang bị đẩy ra đĩa"
               },
               {
                 "key": "D",
-                "text": "Ổ đĩa trở thành nút thắt và hệ thống rất chậm"
+                "text": "Ổ đĩa trở thành nút thắt và làm hệ thống chạy rất chậm"
               }
             ],
             "correct": [
@@ -184,19 +184,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cục bộ theo bảng trang và cục bộ theo TLB"
+                "text": "Cục bộ theo bảng trang (page table) và cục bộ theo bộ đệm TLB"
               },
               {
                 "key": "B",
-                "text": "Cục bộ theo CPU và cục bộ theo ổ đĩa"
+                "text": "Cục bộ theo CPU (bộ xử lý) và cục bộ theo ổ đĩa (đĩa cứng)"
               },
               {
                 "key": "C",
-                "text": "Cục bộ theo thời gian (dùng lại sớm) và cục bộ theo không gian (địa chỉ gần cũng sắp được dùng)"
+                "text": "Cục bộ theo thời gian (hay dùng lại) và theo không gian (địa chỉ gần nhau)"
               },
               {
                 "key": "D",
-                "text": "Cục bộ theo tiến trình và cục bộ theo người dùng"
+                "text": "Cục bộ theo tiến trình (process) và cục bộ theo người dùng"
               }
             ],
             "correct": [
@@ -214,19 +214,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lỗi bảo vệ và tiến trình bị kết thúc"
+                "text": "Lỗi bảo vệ và tiến trình bị kết thúc ngay lập tức"
               },
               {
                 "key": "B",
-                "text": "Hệ điều hành bỏ qua truy cập"
+                "text": "Hệ điều hành bỏ qua lần truy cập và chạy tiếp lệnh sau"
               },
               {
                 "key": "C",
-                "text": "Lỗi trang, vì trang 5 chưa ở RAM nên hệ điều hành phải nạp từ ổ đĩa"
+                "text": "Lỗi trang, vì trang 5 chưa ở RAM nên HĐH phải nạp từ ổ đĩa"
               },
               {
                 "key": "D",
-                "text": "Truy cập RAM bình thường vì trang 5 đang ở RAM"
+                "text": "Truy cập RAM bình thường vì trang 5 đang nằm trong RAM"
               }
             ],
             "correct": [
@@ -244,19 +244,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Phần cứng phát hiện thiếu trang → hệ điều hành nạp trang từ đĩa → cập nhật bảng trang và chạy lại lệnh"
+                "text": "Phần cứng phát hiện thiếu trang → HĐH nạp trang từ đĩa → cập nhật bảng trang → chạy lại lệnh"
               },
               {
                 "key": "B",
-                "text": "Chạy lại lệnh → nạp trang → cập nhật bảng trang"
+                "text": "Chạy lại lệnh → phần cứng phát hiện thiếu trang → HĐH nạp trang từ đĩa → cập nhật bảng trang"
               },
               {
                 "key": "C",
-                "text": "Cập nhật bảng trang → nạp trang → phát hiện thiếu trang"
+                "text": "Cập nhật bảng trang → HĐH nạp trang từ đĩa → phần cứng phát hiện thiếu trang → chạy lại lệnh"
               },
               {
                 "key": "D",
-                "text": "Hệ điều hành nạp trang → phần cứng phát hiện thiếu trang → bỏ qua lệnh"
+                "text": "HĐH nạp trang từ đĩa → phần cứng phát hiện thiếu trang → cập nhật bảng trang → chạy lại lệnh"
               }
             ],
             "correct": [
@@ -274,19 +274,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Truy cập khung 5"
+                "text": "Truy cập bình thường vào khung 5 trong RAM"
               },
               {
                 "key": "B",
-                "text": "Lỗi trang, vì trang 1 chưa ở RAM"
+                "text": "Lỗi trang, vì trang 1 chưa nằm trong RAM"
               },
               {
                 "key": "C",
-                "text": "Truy cập khung 7"
+                "text": "Truy cập bình thường vào khung 7 trong RAM"
               },
               {
                 "key": "D",
-                "text": "Truy cập khung 1"
+                "text": "Truy cập bình thường vào khung 1 trong RAM"
               }
             ],
             "correct": [
@@ -334,19 +334,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Trang chưa ở RAM; truy cập sẽ tạo lỗi trang"
+                "text": "Trang chưa nằm trong RAM; truy cập sẽ tạo ra lỗi trang"
               },
               {
                 "key": "B",
-                "text": "Trang đã bị sửa nội dung"
+                "text": "Trang đã bị sửa đổi nội dung kể từ khi được nạp vào"
               },
               {
                 "key": "C",
-                "text": "Trang chỉ được đọc, không được ghi"
+                "text": "Trang chỉ được phép đọc, không được phép ghi vào"
               },
               {
                 "key": "D",
-                "text": "Trang đang ở RAM và được bảo vệ"
+                "text": "Trang đang ở trong RAM và đang được bảo vệ khỏi ghi"
               }
             ],
             "correct": [
@@ -394,19 +394,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mọi trang được nạp trước khi tiến trình bắt đầu"
+                "text": "Mọi trang được nạp sẵn vào RAM trước khi tiến trình bắt đầu"
               },
               {
                 "key": "B",
-                "text": "Chỉ nạp các trang chứa mã chương trình"
+                "text": "Chỉ nạp các trang chứa mã chương trình, không nạp dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Trang được nạp theo thứ tự địa chỉ"
+                "text": "Các trang được nạp tuần tự theo thứ tự tăng dần của địa chỉ"
               },
               {
                 "key": "D",
-                "text": "Trang chỉ được nạp vào RAM khi CPU thực sự truy cập đến trang đó"
+                "text": "Trang chỉ được nạp vào RAM khi CPU thực sự truy cập đến nó"
               }
             ],
             "correct": [
@@ -424,19 +424,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Toàn bộ chương trình đã nằm sẵn trong RAM"
+                "text": "Toàn bộ chương trình đã nằm sẵn trong RAM từ trước khi chạy"
               },
               {
                 "key": "B",
-                "text": "Lệnh đầu tiên gây lỗi trang vì chưa có trang nào của tiến trình trong RAM"
+                "text": "Lệnh đầu tiên gây lỗi trang vì chưa có trang nào nằm trong RAM"
               },
               {
                 "key": "C",
-                "text": "Không có lỗi trang nào xảy ra"
+                "text": "Không có lỗi trang nào xảy ra trong suốt quá trình chạy"
               },
               {
                 "key": "D",
-                "text": "Hệ điều hành từ chối chạy tiến trình"
+                "text": "Hệ điều hành từ chối chạy tiến trình khi chưa đủ khung"
               }
             ],
             "correct": [
@@ -454,19 +454,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "CPU tạo địa chỉ (trang p, độ lệch d) → MMU tra TLB/bảng trang → present = 1 thì lấy khung; present = 0 thì lỗi trang"
+                "text": "CPU tạo địa chỉ (p, d) → MMU tra TLB/bảng trang → present = 1 lấy khung, present = 0 lỗi trang"
               },
               {
                 "key": "B",
-                "text": "MMU luôn tạo lỗi trang ở lần truy cập đầu tiên"
+                "text": "CPU tạo địa chỉ (p, d) → MMU tạo ngay lỗi trang → HĐH nạp trang → tra bảng trang để lấy khung"
               },
               {
                 "key": "C",
-                "text": "Hệ điều hành tạo địa chỉ vật lý rồi gửi cho CPU"
+                "text": "HĐH tạo địa chỉ vật lý → gửi lại cho CPU → CPU tra TLB/bảng trang → truy cập khung"
               },
               {
                 "key": "D",
-                "text": "CPU truy cập ổ đĩa trước, rồi mới tra bảng trang"
+                "text": "CPU truy cập ổ đĩa trước → nạp trang vào RAM → rồi mới tra bảng trang để tìm khung"
               }
             ],
             "correct": [
@@ -484,19 +484,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai khái niệm giống nhau"
+                "text": "Hai khái niệm này giống nhau, đều là lỗi do tiến trình truy cập địa chỉ không hợp lệ"
               },
               {
                 "key": "B",
-                "text": "Truy cập sai có thể xử lý bằng cách nạp trang từ ổ đĩa"
+                "text": "Truy cập sai xử lý được bằng cách nạp trang từ đĩa, còn lỗi trang thì kết thúc tiến trình"
               },
               {
                 "key": "C",
-                "text": "Lỗi trang là trang hợp lệ nhưng chưa nằm trong RAM, xử lý được rồi chạy tiếp; truy cập sai thường dẫn đến kết thúc tiến trình"
+                "text": "Lỗi trang: trang hợp lệ chưa ở RAM, xử lý được; truy cập sai: thường kết thúc tiến trình"
               },
               {
                 "key": "D",
-                "text": "Lỗi trang luôn do lập trình viên viết sai chương trình"
+                "text": "Lỗi trang xảy ra do lập trình viên viết sai, còn truy cập sai do phần cứng hỏng"
               }
             ],
             "correct": [
@@ -514,19 +514,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kiểm tra địa chỉ hợp lệ → tìm trang trên đĩa → chọn khung (rỗi hoặc thay trang) → đọc trang vào RAM → cập nhật bảng trang và chạy lại lệnh"
+                "text": "Kiểm tra địa chỉ hợp lệ → tìm trang trên đĩa → chọn khung → đọc trang vào RAM → cập nhật bảng trang, chạy lại lệnh"
               },
               {
                 "key": "B",
-                "text": "Đọc trang → kiểm tra địa chỉ → chọn khung → chạy lại lệnh"
+                "text": "Đọc trang vào RAM → kiểm tra địa chỉ hợp lệ → tìm trang trên đĩa → chọn khung → chạy lại lệnh, cập nhật bảng trang"
               },
               {
                 "key": "C",
-                "text": "Kiểm tra địa chỉ → chạy lại lệnh → đọc trang → cập nhật bảng trang"
+                "text": "Kiểm tra địa chỉ hợp lệ → chạy lại lệnh → tìm trang trên đĩa → chọn khung → đọc trang vào RAM"
               },
               {
                 "key": "D",
-                "text": "Chọn khung → cập nhật bảng trang → kiểm tra địa chỉ → đọc trang"
+                "text": "Chọn khung → cập nhật bảng trang → kiểm tra địa chỉ hợp lệ → tìm trang trên đĩa → đọc trang vào RAM"
               }
             ],
             "correct": [
@@ -664,19 +664,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Khi có lỗi trang nhưng không còn khung rỗi"
+                "text": "Khi xảy ra lỗi trang nhưng không còn khung rỗi nào trong RAM"
               },
               {
                 "key": "B",
-                "text": "Khi bảng trang bị xóa"
+                "text": "Khi bảng trang của tiến trình bị hệ điều hành xóa đi"
               },
               {
                 "key": "C",
-                "text": "Khi tiến trình mới được tạo"
+                "text": "Khi một tiến trình mới vừa được tạo ra trong hệ thống"
               },
               {
                 "key": "D",
-                "text": "Khi mọi trang đều đang ở RAM"
+                "text": "Khi mọi trang của tiến trình đều đang nằm sẵn trong RAM"
               }
             ],
             "correct": [
@@ -698,15 +698,15 @@
               },
               {
                 "key": "B",
-                "text": "Kết thúc tiến trình"
+                "text": "Kết thúc tiến trình sở hữu trang đó để giải phóng khung"
               },
               {
                 "key": "C",
-                "text": "Bỏ qua và ghi đè lên khung"
+                "text": "Bỏ qua việc ghi lại và ghi đè trực tiếp lên khung đó"
               },
               {
                 "key": "D",
-                "text": "Đưa trang vào TLB"
+                "text": "Đưa trang đó vào TLB để dùng lại trong lần truy cập sau"
               }
             ],
             "correct": [
@@ -784,19 +784,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tăng số khung làm số lỗi trang luôn giảm"
+                "text": "Tăng số khung làm cho số lỗi trang luôn luôn giảm xuống"
               },
               {
                 "key": "B",
-                "text": "Tăng số khung nhưng số lỗi trang lại tăng (xảy ra với FIFO)"
+                "text": "Tăng số khung nhưng số lỗi trang lại tăng lên (thường với FIFO)"
               },
               {
                 "key": "C",
-                "text": "Số lỗi trang không phụ thuộc vào số khung"
+                "text": "Số lỗi trang không phụ thuộc vào số khung được cấp phát"
               },
               {
                 "key": "D",
-                "text": "Giảm số khung làm số lỗi trang giảm"
+                "text": "Giảm số khung lại làm cho số lỗi trang giảm theo"
               }
             ],
             "correct": [
@@ -844,19 +844,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Trang có kích thước nhỏ nhất"
+                "text": "Trang có kích thước nhỏ nhất trong số các trang đang ở trong RAM"
               },
               {
                 "key": "B",
-                "text": "Trang vào RAM lâu nhất"
+                "text": "Trang đã nằm trong RAM lâu nhất kể từ lúc được nạp vào"
               },
               {
                 "key": "C",
-                "text": "Trang sẽ được dùng lại muộn nhất trong tương lai"
+                "text": "Trang sẽ được sử dụng lại muộn nhất trong chuỗi tham chiếu sau này"
               },
               {
                 "key": "D",
-                "text": "Trang lâu nhất chưa được dùng"
+                "text": "Trang lâu nhất chưa được truy cập đến tính từ thời điểm hiện tại"
               }
             ],
             "correct": [
@@ -1178,7 +1178,7 @@
               },
               {
                 "key": "B",
-                "text": "Cả hai đều không cho thay trang"
+                "text": "Cả hai đều không cho phép thay trang khi RAM đã đầy, mà phải dừng tiến trình"
               },
               {
                 "key": "C",
@@ -1186,7 +1186,7 @@
               },
               {
                 "key": "D",
-                "text": "Cục bộ luôn cho thông lượng tốt hơn toàn cục"
+                "text": "Cục bộ cho thông lượng tốt hơn toàn cục, còn toàn cục dùng ít khung hơn cục bộ"
               }
             ],
             "correct": [
@@ -1204,15 +1204,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tập các trang đang ở trên ổ đĩa"
+                "text": "Tập các trang hiện đang nằm trên ổ đĩa của tiến trình"
               },
               {
                 "key": "B",
-                "text": "Tập mọi trang của tiến trình"
+                "text": "Tập tất cả các trang thuộc không gian địa chỉ của tiến trình"
               },
               {
                 "key": "C",
-                "text": "Tập các trang bị thay ra gần nhất"
+                "text": "Tập các trang vừa bị thay ra khỏi RAM gần đây nhất"
               },
               {
                 "key": "D",
@@ -1234,19 +1234,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hệ thống liên tục thay trang, ổ đĩa bận, CPU rảnh và công việc hữu ích chạy rất ít"
+                "text": "Hệ thống liên tục thay trang, ổ đĩa bận, CPU rảnh, công việc hữu ích rất ít"
               },
               {
                 "key": "B",
-                "text": "Tiến trình bị khóa chờ nhau mãi mãi"
+                "text": "Các tiến trình bị khóa chờ nhau mãi mãi và không thể chạy tiếp được"
               },
               {
                 "key": "C",
-                "text": "RAM bị hỏng và mất dữ liệu"
+                "text": "RAM bị hỏng phần cứng nên dữ liệu đang lưu trong đó bị mất hết"
               },
               {
                 "key": "D",
-                "text": "CPU hoạt động hết công suất để tính toán"
+                "text": "CPU hoạt động hết công suất để thực hiện các phép tính của người dùng"
               }
             ],
             "correct": [
@@ -1294,19 +1294,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tắt bộ nhớ ảo"
+                "text": "Tắt bộ nhớ ảo để tránh các lỗi trang phát sinh"
               },
               {
                 "key": "B",
-                "text": "Tăng số tiến trình để tận dụng CPU"
+                "text": "Tăng số tiến trình để tận dụng tối đa thời gian CPU"
               },
               {
                 "key": "C",
-                "text": "Giảm số khung cấp cho mọi tiến trình"
+                "text": "Giảm số khung được cấp cho mọi tiến trình đang chạy"
               },
               {
                 "key": "D",
-                "text": "Giảm số tiến trình đang chạy (tạm dừng hoặc swap out) và cấp đủ khung cho tập làm việc"
+                "text": "Giảm số tiến trình đang chạy và cấp đủ khung cho tập làm việc"
               }
             ],
             "correct": [
@@ -1324,7 +1324,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kích thước của tiến trình"
+                "text": "Kích thước của tiến trình so với dung lượng RAM đang có"
               },
               {
                 "key": "B",
@@ -1332,11 +1332,11 @@
               },
               {
                 "key": "C",
-                "text": "Độ ưu tiên của tiến trình"
+                "text": "Độ ưu tiên lập lịch của tiến trình trong hàng đợi sẵn sàng"
               },
               {
                 "key": "D",
-                "text": "Số lần tiến trình gọi hệ thống"
+                "text": "Số lần tiến trình gọi các lời gọi hệ thống trong mỗi giây"
               }
             ],
             "correct": [
@@ -1444,19 +1444,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kết thúc chương trình vì thiếu bộ nhớ"
+                "text": "Kết thúc chương trình vì không đủ bộ nhớ để nạp mô-đun"
               },
               {
                 "key": "B",
-                "text": "Chỉ nạp một trang của đoạn A"
+                "text": "Chỉ nạp một trang của đoạn A vào một khung rỗi bất kỳ"
               },
               {
                 "key": "C",
-                "text": "Nạp tất cả các đoạn của chương trình"
+                "text": "Nạp tất cả các đoạn còn lại của chương trình vào RAM"
               },
               {
                 "key": "D",
-                "text": "Nạp toàn bộ đoạn A vào một vùng RAM liên tục"
+                "text": "Nạp toàn bộ đoạn A vào một vùng RAM liên tục đủ lớn"
               }
             ],
             "correct": [
@@ -1474,19 +1474,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đơn vị cố định, đặt vào khung rỗi bất kỳ, chủ yếu phân mảnh trong"
+                "text": "Đơn vị cố định, đặt vào khung rỗi bất kỳ, chủ yếu gây phân mảnh trong"
               },
               {
                 "key": "B",
-                "text": "Không có lỗi khi thiếu đoạn"
+                "text": "Không xảy ra lỗi nào khi thiếu đoạn vì đoạn luôn nằm sẵn trong RAM"
               },
               {
                 "key": "C",
-                "text": "Không cần bảng quản lý"
+                "text": "Không cần bảng quản lý riêng vì vị trí đoạn được suy ra từ địa chỉ"
               },
               {
                 "key": "D",
-                "text": "Đơn vị có kích thước khác nhau, cần vùng liên tục đủ lớn và gây phân mảnh ngoài"
+                "text": "Đơn vị kích thước khác nhau, cần vùng liên tục đủ lớn, gây phân mảnh ngoài"
               }
             ],
             "correct": [
