@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T03:14:02.644Z",
-  "updatedAt": "2026-11-28T03:14:05.395Z",
+  "updatedAt": "2026-11-30T06:37:31.304Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -30,19 +30,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Viết gọn các số nhị phân (mỗi nhóm 4 bit thay bằng một chữ số Hexa)"
+                "text": "Viết gọn các số nhị phân bằng cách thay mỗi nhóm 4 bit bằng một chữ số Hexa"
               },
               {
                 "key": "B",
-                "text": "Thay thế hoàn toàn hệ nhị phân trong máy tính"
+                "text": "Thay thế hệ nhị phân trong việc lưu trữ dữ liệu bên trong máy tính"
               },
               {
                 "key": "C",
-                "text": "Biểu diễn số thập phân"
+                "text": "Biểu diễn các số thập phân có giá trị lớn một cách ngắn gọn hơn"
               },
               {
                 "key": "D",
-                "text": "Biểu diễn số thực dấu phẩy động"
+                "text": "Biểu diễn số thực dạng dấu phẩy động với độ chính xác cao hơn"
               }
             ],
             "correct": [
@@ -210,19 +210,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Là số hữu hạn 0.01"
+                "text": "Là số hữu hạn, biểu diễn chính xác bằng 0.01"
               },
               {
                 "key": "B",
-                "text": "Là số hữu hạn 0.0011"
+                "text": "Là số hữu hạn, biểu diễn chính xác bằng 0.0011"
               },
               {
                 "key": "C",
-                "text": "Là số lẻ nhị phân vô hạn tuần hoàn (0.00110011...)"
+                "text": "Là số lẻ nhị phân vô hạn tuần hoàn dạng 0.00110011..."
               },
               {
                 "key": "D",
-                "text": "Không đổi được sang nhị phân"
+                "text": "Không thể đổi sang nhị phân vì là số thập phân lẻ"
               }
             ],
             "correct": [
@@ -300,7 +300,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Byte cao"
+                "text": "Byte cao (byte có trọng số lớn nhất)"
               },
               {
                 "key": "B",
@@ -308,11 +308,11 @@
               },
               {
                 "key": "C",
-                "text": "Byte giữa"
+                "text": "Byte ở giữa của dữ liệu nhiều byte"
               },
               {
                 "key": "D",
-                "text": "Không xác định"
+                "text": "Thứ tự lưu tuỳ thuộc vào hệ điều hành"
               }
             ],
             "correct": [
@@ -330,19 +330,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Big-endian"
+                "text": "Big-endian (byte cao ở địa chỉ nhỏ)"
               },
               {
                 "key": "B",
-                "text": "Chỉ Big-endian"
+                "text": "Cả hai kiểu, tuỳ chương trình lựa chọn"
               },
               {
                 "key": "C",
-                "text": "Little-endian"
+                "text": "Little-endian (byte thấp ở địa chỉ nhỏ)"
               },
               {
                 "key": "D",
-                "text": "Không dùng cách nào"
+                "text": "Kiểu riêng, không thuộc hai cách trên"
               }
             ],
             "correct": [
@@ -450,19 +450,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chia cho 0"
+                "text": "Lỗi chia cho 0"
               },
               {
                 "key": "B",
-                "text": "Lỗi làm tròn"
+                "text": "Lỗi làm tròn số"
               },
               {
                 "key": "C",
-                "text": "Tràn (nhớ ra ngoài)"
+                "text": "Tràn số (nhớ ra ngoài)"
               },
               {
                 "key": "D",
-                "text": "Bù hai"
+                "text": "Hiện tượng bù hai"
               }
             ],
             "correct": [
@@ -510,19 +510,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đảo bit của A rồi cộng 1"
+                "text": "Đảo bit của A rồi cộng thêm 1"
               },
               {
                 "key": "B",
-                "text": "Đảo giá trị tất cả các bit của A"
+                "text": "Đảo giá trị của tất cả các bit trong A"
               },
               {
                 "key": "C",
-                "text": "Dịch A sang trái 1 bit"
+                "text": "Dịch A sang trái đúng một bit"
               },
               {
                 "key": "D",
-                "text": "Lấy A trừ 1"
+                "text": "Lấy A trừ đi 1 đơn vị"
               }
             ],
             "correct": [
@@ -540,19 +540,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Số bù một của A cộng 1"
+                "text": "Lấy số bù một của A rồi cộng thêm 1"
               },
               {
                 "key": "B",
-                "text": "Số bù một của A trừ 1"
+                "text": "Lấy số bù một của A rồi trừ đi 1"
               },
               {
                 "key": "C",
-                "text": "Đảo bit của A"
+                "text": "Đảo giá trị của tất cả các bit trong A"
               },
               {
                 "key": "D",
-                "text": "Dịch A sang phải 1 bit"
+                "text": "Dịch A sang phải đúng một bit"
               }
             ],
             "correct": [
@@ -604,11 +604,11 @@
               },
               {
                 "key": "B",
-                "text": "Bit chẵn lẻ"
+                "text": "Bit chẵn lẻ dùng để kiểm tra lỗi"
               },
               {
                 "key": "C",
-                "text": "Bit tràn"
+                "text": "Bit tràn báo hiệu kết quả sai"
               },
               {
                 "key": "D",
@@ -870,19 +870,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đảo bit dấu"
+                "text": "Chỉ đảo bit dấu, giữ nguyên các bit còn lại"
               },
               {
                 "key": "B",
-                "text": "Lấy bù hai của số đó"
+                "text": "Lấy số bù hai của số đó"
               },
               {
                 "key": "C",
-                "text": "Lấy bù một của số đó"
+                "text": "Lấy số bù một của số đó"
               },
               {
                 "key": "D",
-                "text": "Dịch số đó sang trái"
+                "text": "Dịch số đó sang trái một bit"
               }
             ],
             "correct": [
@@ -912,7 +912,7 @@
               },
               {
                 "key": "D",
-                "text": "Luôn đúng"
+                "text": "Khi hai số có cùng số bit"
               }
             ],
             "correct": [
@@ -930,11 +930,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai số cùng dấu"
+                "text": "Hai số cộng vào có cùng dấu"
               },
               {
                 "key": "B",
-                "text": "Số 209 là số âm"
+                "text": "Số 209 được hiểu là số âm"
               },
               {
                 "key": "C",
@@ -942,7 +942,7 @@
               },
               {
                 "key": "D",
-                "text": "Bit dấu bằng 1"
+                "text": "Bit dấu của kết quả bằng 1"
               }
             ],
             "correct": [
@@ -960,19 +960,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Luôn bị tràn"
+                "text": "Dễ bị tràn khi hai số có độ lớn gần nhau"
               },
               {
                 "key": "B",
-                "text": "Kết quả luôn đúng, không bao giờ tràn"
+                "text": "Kết quả nằm trong dải biểu diễn nên không tràn"
               },
               {
                 "key": "C",
-                "text": "Chỉ đúng khi C<sub>out</sub> = 1"
+                "text": "Kết quả chỉ đúng khi C<sub>out</sub> = 1"
               },
               {
                 "key": "D",
-                "text": "Luôn bằng 0"
+                "text": "Kết quả bằng 0 khi hai số có độ lớn khác nhau"
               }
             ],
             "correct": [
@@ -990,11 +990,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai số khác dấu"
+                "text": "Hai số có dấu khác nhau được cộng với nhau"
               },
               {
                 "key": "B",
-                "text": "Kết quả bằng 0"
+                "text": "Kết quả của phép cộng bằng 0"
               },
               {
                 "key": "C",
@@ -1032,7 +1032,7 @@
               },
               {
                 "key": "D",
-                "text": "−99 (sai do tràn)"
+                "text": "−99"
               }
             ],
             "correct": [
@@ -1050,19 +1050,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lấy bù một của X rồi cộng Y"
+                "text": "Lấy số bù một của X rồi cộng với Y"
               },
               {
                 "key": "B",
-                "text": "Cộng X với Y rồi đảo dấu"
+                "text": "Cộng X với Y rồi đảo dấu kết quả"
               },
               {
                 "key": "C",
-                "text": "Lấy bù hai của Y rồi cộng với X"
+                "text": "Lấy số bù hai của Y rồi cộng với X"
               },
               {
                 "key": "D",
-                "text": "Dịch Y sang phải rồi trừ X"
+                "text": "Dịch Y sang phải rồi trừ cho X"
               }
             ],
             "correct": [
@@ -1092,7 +1092,7 @@
               },
               {
                 "key": "D",
-                "text": "2n bit (không bao giờ tràn)"
+                "text": "2n bit"
               }
             ],
             "correct": [
@@ -1230,11 +1230,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đặt Q<sub>0</sub> ← 1"
+                "text": "Đặt Q<sub>0</sub> ← 1 và giữ nguyên giá trị A"
               },
               {
                 "key": "B",
-                "text": "Dừng thuật giải"
+                "text": "Dừng thuật giải và báo lỗi chia"
               },
               {
                 "key": "C",
@@ -1242,7 +1242,7 @@
               },
               {
                 "key": "D",
-                "text": "Đổi dấu M"
+                "text": "Đổi dấu M rồi thực hiện trừ lại"
               }
             ],
             "correct": [
@@ -1260,19 +1260,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Thương đảo dấu, số dư giữ nguyên"
+                "text": "Thương đảo dấu, số dư giữ nguyên dấu"
               },
               {
                 "key": "B",
-                "text": "Cả hai giữ nguyên"
+                "text": "Thương và số dư đều giữ nguyên dấu"
               },
               {
                 "key": "C",
-                "text": "Cả hai đảo dấu"
+                "text": "Thương và số dư đều bị đảo dấu"
               },
               {
                 "key": "D",
-                "text": "Thương giữ nguyên, số dư đảo dấu"
+                "text": "Thương giữ nguyên dấu, số dư đảo dấu"
               }
             ],
             "correct": [
@@ -1332,7 +1332,7 @@
               },
               {
                 "key": "D",
-                "text": "1 bit dấu, 8 bit mũ (e), 23 bit định trị (m)"
+                "text": "1 bit dấu, 8 bit mũ, 23 bit định trị"
               }
             ],
             "correct": [
@@ -1350,7 +1350,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bù hai"
+                "text": "Mã bù hai: e chính là số mũ E ở dạng bù hai"
               },
               {
                 "key": "B",
@@ -1358,7 +1358,7 @@
               },
               {
                 "key": "C",
-                "text": "Dấu và độ lớn"
+                "text": "Dấu và độ lớn: bit đầu của e là bit dấu"
               },
               {
                 "key": "D",
@@ -1542,7 +1542,7 @@
               },
               {
                 "key": "D",
-                "text": "1.0"
+                "text": "Số 1.0"
               }
             ],
             "correct": [
@@ -1628,11 +1628,11 @@
               },
               {
                 "key": "C",
-                "text": "Khi A và B bằng nhau"
+                "text": "Khi A và B có giá trị bằng nhau"
               },
               {
                 "key": "D",
-                "text": "Khi cả hai bằng 0"
+                "text": "Khi cả A và B cùng bằng 0"
               }
             ],
             "correct": [
@@ -1650,11 +1650,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Khi cả hai đầu vào bằng 1"
+                "text": "Khi cả hai đầu vào cùng bằng 1"
               },
               {
                 "key": "B",
-                "text": "Khi cả hai đầu vào bằng 0"
+                "text": "Khi cả hai đầu vào cùng bằng 0"
               },
               {
                 "key": "C",
@@ -1662,7 +1662,7 @@
               },
               {
                 "key": "D",
-                "text": "Khi hai đầu vào khác nhau"
+                "text": "Khi hai đầu vào có giá trị khác nhau"
               }
             ],
             "correct": [
@@ -1680,19 +1680,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ thực hiện được hàm AND"
+                "text": "Thực hiện được duy nhất hàm AND và hàm OR"
               },
               {
                 "key": "B",
-                "text": "Chỉ gồm các cổng một đầu vào"
+                "text": "Gồm các cổng chỉ có một đầu vào"
               },
               {
                 "key": "C",
-                "text": "Gồm tất cả các cổng nhiều đầu vào"
+                "text": "Gồm tất cả các cổng có nhiều đầu vào"
               },
               {
                 "key": "D",
-                "text": "Thực hiện được bất kỳ hàm logic nào từ các cổng của tập đó"
+                "text": "Thực hiện được bất kỳ hàm logic nào bằng các cổng của tập đó"
               }
             ],
             "correct": [
@@ -1744,15 +1744,15 @@
               },
               {
                 "key": "B",
-                "text": "Đầu ra chỉ phụ thuộc giá trị đầu vào ở thời điểm hiện tại, không có nhớ"
+                "text": "Đầu ra phụ thuộc giá trị đầu vào hiện tại, không có nhớ"
               },
               {
                 "key": "C",
-                "text": "Luôn có phần tử nhớ"
+                "text": "Có chứa phần tử nhớ để lưu trạng thái cũ"
               },
               {
                 "key": "D",
-                "text": "Chỉ gồm các flip-flop"
+                "text": "Gồm các flip-flop mắc nối tiếp nhau"
               }
             ],
             "correct": [
@@ -1842,7 +1842,7 @@
               },
               {
                 "key": "D",
-                "text": "2<sup>N</sup> đầu ra, chỉ một đầu ra tích cực"
+                "text": "2<sup>N</sup> đầu ra, một đầu ra tích cực"
               }
             ],
             "correct": [
@@ -1868,11 +1868,11 @@
               },
               {
                 "key": "C",
-                "text": "Chỉ có Sum"
+                "text": "Sum = A XOR B, Carry = A OR B"
               },
               {
                 "key": "D",
-                "text": "Bit tổng Sum = A XOR B và bit nhớ Carry = A AND B"
+                "text": "Sum = A XOR B, Carry = A AND B"
               }
             ],
             "correct": [
@@ -1890,19 +1890,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ cộng 1 bit"
+                "text": "Cộng được 1 bit và không có bit nhớ vào"
               },
               {
                 "key": "B",
-                "text": "Chỉ cộng 2 bit"
+                "text": "Cộng được 2 bit và có thêm bit nhớ ra"
               },
               {
                 "key": "C",
-                "text": "Cộng được 3 bit (có thêm bit nhớ vào C<sub>in</sub>)"
+                "text": "Cộng được 3 bit (A, B và bit nhớ vào C<sub>in</sub>)"
               },
               {
                 "key": "D",
-                "text": "Không có bit nhớ ra"
+                "text": "Cộng được 4 bit nhờ có hai bit nhớ vào"
               }
             ],
             "correct": [
@@ -1924,15 +1924,15 @@
               },
               {
                 "key": "B",
-                "text": "Không có mạch hồi tiếp"
+                "text": "Mạch không có đường hồi tiếp nào"
               },
               {
                 "key": "C",
-                "text": "Đầu ra phụ thuộc giá trị đầu vào hiện tại và các giá trị trước đó (có phần tử nhớ)"
+                "text": "Đầu ra phụ thuộc đầu vào hiện tại và trạng thái trước đó"
               },
               {
                 "key": "D",
-                "text": "Chỉ gồm các cổng AND, OR"
+                "text": "Mạch chỉ được xây dựng từ các cổng AND, OR"
               }
             ],
             "correct": [
@@ -2100,11 +2100,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mã 7 bit, chỉ có chữ cái Latinh"
+                "text": "Mã 7 bit, chỉ có chữ cái Latinh và số"
               },
               {
                 "key": "B",
-                "text": "Mã 8 bit, không hỗ trợ tiếng Việt"
+                "text": "Mã 8 bit, không hỗ trợ ký tự tiếng Việt"
               },
               {
                 "key": "C",
@@ -2112,7 +2112,7 @@
               },
               {
                 "key": "D",
-                "text": "Mã 4 bit, dùng cho số"
+                "text": "Mã 4 bit, dùng để biểu diễn chữ số"
               }
             ],
             "correct": [
@@ -2160,11 +2160,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không phát hiện lỗi đơn"
+                "text": "Không phát hiện được lỗi đơn bit"
               },
               {
                 "key": "B",
-                "text": "Không dùng được cho dữ liệu nhị phân"
+                "text": "Không áp dụng cho dữ liệu nhị phân"
               },
               {
                 "key": "C",
@@ -2172,7 +2172,7 @@
               },
               {
                 "key": "D",
-                "text": "Phải dùng thêm nhiều bit kiểm tra"
+                "text": "Cần thêm nhiều bit kiểm tra cho mỗi byte"
               }
             ],
             "correct": [
@@ -2190,19 +2190,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dữ liệu đọc từ đĩa mềm"
+                "text": "Dữ liệu lưu trên đĩa mềm"
               },
               {
                 "key": "B",
-                "text": "Bộ nhớ cache"
+                "text": "Dữ liệu trong bộ nhớ cache"
               },
               {
                 "key": "C",
-                "text": "Thanh ghi CPU"
+                "text": "Dữ liệu trong thanh ghi CPU"
               },
               {
                 "key": "D",
-                "text": "Bus địa chỉ"
+                "text": "Tín hiệu trên bus địa chỉ"
               }
             ],
             "correct": [
@@ -2224,11 +2224,11 @@
               },
               {
                 "key": "B",
-                "text": "Là số nguyên tố"
+                "text": "Là các số nguyên tố (2, 3, 5, 7, 11, ...)"
               },
               {
                 "key": "C",
-                "text": "Là số chẵn"
+                "text": "Là các số chẵn (2, 4, 6, 8, 10, ...)"
               },
               {
                 "key": "D",
