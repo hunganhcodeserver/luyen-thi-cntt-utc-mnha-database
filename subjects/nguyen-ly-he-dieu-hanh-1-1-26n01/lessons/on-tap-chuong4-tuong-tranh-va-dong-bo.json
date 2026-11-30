@@ -16,19 +16,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nhiều CPU cùng thực hiện nhiều công việc ở đúng một thời điểm"
+                "text": "Nhiều CPU cùng xử lý nhiều công việc thật sự đồng thời tại một thời điểm"
               },
               {
                 "key": "B",
-                "text": "Một CPU chuyển đổi nhanh giữa nhiều công việc nên có cảm giác cùng chạy"
+                "text": "Một CPU chuyển đổi qua lại giữa các công việc nên tạo cảm giác chạy cùng lúc"
               },
               {
                 "key": "C",
-                "text": "Một công việc được chia thành nhiều phần chạy hoàn toàn độc lập"
+                "text": "Một công việc được tách thành nhiều phần và các phần chạy hoàn toàn độc lập"
               },
               {
                 "key": "D",
-                "text": "Mỗi công việc được cấp một CPU riêng"
+                "text": "Mỗi công việc được hệ điều hành gán cho một CPU riêng để chạy cùng lúc"
               }
             ],
             "correct": [
@@ -46,19 +46,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Song song chỉ xảy ra trên hệ một CPU"
+                "text": "Song song chỉ có thể xảy ra trên hệ thống chỉ có một CPU duy nhất"
               },
               {
                 "key": "B",
-                "text": "Song song không bao giờ dùng dữ liệu chung"
+                "text": "Song song là cách chạy bắt buộc các công việc không được dùng chung dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Song song là nhiều CPU hoặc nhiều lõi thực hiện thật sự cùng lúc"
+                "text": "Song song là nhiều CPU hoặc nhiều lõi thực sự thực hiện công việc cùng lúc"
               },
               {
                 "key": "D",
-                "text": "Song song không cần hệ điều hành điều phối"
+                "text": "Song song là cách chạy không cần hệ điều hành điều phối các công việc"
               }
             ],
             "correct": [
@@ -76,19 +76,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kết quả phụ thuộc vào việc tiến trình nào chạy trước, tiến trình nào chạy sau"
+                "text": "Kết quả cuối cùng phụ thuộc vào thứ tự chạy xen kẽ của các tiến trình"
               },
               {
                 "key": "B",
-                "text": "Hai tiến trình chờ nhau mãi mãi"
+                "text": "Hai tiến trình chờ nhau giải phóng tài nguyên và cùng bị treo vô thời hạn"
               },
               {
                 "key": "C",
-                "text": "Một tiến trình bị CPU từ chối cấp thời gian chạy"
+                "text": "Một tiến trình không được CPU cấp thời gian chạy trong một thời gian dài"
               },
               {
                 "key": "D",
-                "text": "Hai tiến trình dùng hai biến khác nhau"
+                "text": "Hai tiến trình truy cập hai biến độc lập nên không ảnh hưởng lẫn nhau"
               }
             ],
             "correct": [
@@ -136,11 +136,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "1 bước"
+                "text": "1 bước: thực hiện trực tiếp trên bộ nhớ trong một lệnh duy nhất"
               },
               {
                 "key": "B",
-                "text": "2 bước"
+                "text": "2 bước: đọc giá trị từ bộ nhớ rồi ghi giá trị mới trở lại bộ nhớ"
               },
               {
                 "key": "C",
@@ -148,7 +148,7 @@
               },
               {
                 "key": "D",
-                "text": "5 bước"
+                "text": "5 bước: nạp lệnh, giải mã, đọc, tính toán rồi ghi kết quả vào bộ nhớ"
               }
             ],
             "correct": [
@@ -166,19 +166,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đoạn mã truy cập hoặc thay đổi tài nguyên dùng chung"
+                "text": "Đoạn mã có truy cập hoặc làm thay đổi tài nguyên dùng chung"
               },
               {
                 "key": "B",
-                "text": "Đoạn mã chỉ chứa các lệnh vào/ra"
+                "text": "Đoạn mã chỉ chứa các lệnh nhập/xuất dữ liệu với thiết bị ngoại vi"
               },
               {
                 "key": "C",
-                "text": "Vùng nhớ mà hệ điều hành cấm mọi tiến trình truy cập"
+                "text": "Vùng nhớ được hệ điều hành bảo vệ, không tiến trình nào được truy cập"
               },
               {
                 "key": "D",
-                "text": "Phần mã chạy lâu nhất của chương trình"
+                "text": "Phần mã có thời gian thực thi lâu nhất trong toàn bộ chương trình"
               }
             ],
             "correct": [
@@ -226,19 +226,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Phần còn lại"
+                "text": "Phần còn lại, nơi tiến trình thực hiện các tính toán riêng"
               },
               {
                 "key": "B",
-                "text": "Vùng tới hạn"
+                "text": "Vùng tới hạn, nơi tiến trình thao tác trực tiếp lên dữ liệu chung"
               },
               {
                 "key": "C",
-                "text": "Vùng vào và vùng ra"
+                "text": "Vùng vào và vùng ra, nơi tiến trình xin và trả quyền truy cập"
               },
               {
                 "key": "D",
-                "text": "Toàn bộ chương trình"
+                "text": "Toàn bộ mã chương trình từ lệnh đầu tiên đến lệnh cuối cùng"
               }
             ],
             "correct": [
@@ -286,19 +286,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không có hai tiến trình cùng ở trong vùng tới hạn"
+                "text": "Không có hai tiến trình nào cùng nằm trong vùng tới hạn một lúc"
               },
               {
                 "key": "B",
-                "text": "Mỗi tiến trình phải được vào sau một số lần chờ hữu hạn"
+                "text": "Mỗi tiến trình được vào vùng tới hạn sau một số lần chờ hữu hạn"
               },
               {
                 "key": "C",
-                "text": "Nếu vùng tới hạn đang trống, tiến trình có nhu cầu phải có cơ hội vào"
+                "text": "Khi vùng tới hạn đang trống, tiến trình có nhu cầu phải có cơ hội vào"
               },
               {
                 "key": "D",
-                "text": "Tiến trình ưu tiên cao luôn được vào trước"
+                "text": "Tiến trình có độ ưu tiên cao hơn sẽ được vào vùng tới hạn trước"
               }
             ],
             "correct": [
@@ -316,19 +316,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mỗi tiến trình phải được vào vùng tới hạn sau một số lần chờ hữu hạn"
+                "text": "Mỗi tiến trình được vào vùng tới hạn sau một số lần chờ hữu hạn"
               },
               {
                 "key": "B",
-                "text": "Tiến trình không bao giờ phải chờ"
+                "text": "Tiến trình có nhu cầu vào vùng tới hạn sẽ được vào ngay lập tức"
               },
               {
                 "key": "C",
-                "text": "Chỉ một tiến trình được vào vùng tới hạn"
+                "text": "Tại mỗi thời điểm chỉ một tiến trình được ở trong vùng tới hạn"
               },
               {
                 "key": "D",
-                "text": "Vùng tới hạn luôn phải ngắn hơn 1 ms"
+                "text": "Thời gian ở trong vùng tới hạn của mỗi tiến trình phải rất ngắn"
               }
             ],
             "correct": [
@@ -346,19 +346,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Độc quyền truy xuất"
+                "text": "Yêu cầu độc quyền truy xuất (mutual exclusion)"
               },
               {
                 "key": "B",
-                "text": "Không cản trở vô lý (progress)"
+                "text": "Yêu cầu không cản trở vô lý (progress)"
               },
               {
                 "key": "C",
-                "text": "Cả ba yêu cầu"
+                "text": "Cả ba yêu cầu của giải pháp vùng tới hạn"
               },
               {
                 "key": "D",
-                "text": "Không vi phạm yêu cầu nào"
+                "text": "Không vi phạm yêu cầu nào trong ba yêu cầu"
               }
             ],
             "correct": [
@@ -376,19 +376,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ biến turn"
+                "text": "Chỉ dùng một biến turn để xác định tiến trình được vào"
               },
               {
                 "key": "B",
-                "text": "Chỉ mảng flag[]"
+                "text": "Chỉ dùng mảng flag[] để thể hiện nhu cầu vào của mỗi tiến trình"
               },
               {
                 "key": "C",
-                "text": "Mảng flag[] và biến turn"
+                "text": "Dùng mảng flag[] kết hợp với biến turn để điều phối hai tiến trình"
               },
               {
                 "key": "D",
-                "text": "Mảng number[] và biến turn"
+                "text": "Dùng mảng number[] kết hợp với biến turn để điều phối hai tiến trình"
               }
             ],
             "correct": [
@@ -436,19 +436,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đặt turn = i"
+                "text": "Đặt turn = i để giành lại quyền ưu tiên"
               },
               {
                 "key": "B",
-                "text": "Đặt flag[j] = true"
+                "text": "Đặt flag[j] = true để báo tiến trình j được vào"
               },
               {
                 "key": "C",
-                "text": "Đặt flag[i] = false"
+                "text": "Đặt flag[i] = false để báo tiến trình i đã xong"
               },
               {
                 "key": "D",
-                "text": "Không làm gì"
+                "text": "Không thực hiện lệnh nào vì vòng chờ tự xử lý"
               }
             ],
             "correct": [
@@ -466,19 +466,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Áp dụng cho hai tiến trình và giả định đọc/ghi biến điều khiển là nguyên tử"
+                "text": "Áp dụng cho hai tiến trình và giả định các thao tác đọc/ghi biến là nguyên tử"
               },
               {
                 "key": "B",
-                "text": "Áp dụng trực tiếp cho n tiến trình bất kỳ"
+                "text": "Áp dụng trực tiếp được cho n tiến trình bất kỳ mà không cần chỉnh sửa"
               },
               {
                 "key": "C",
-                "text": "Không có chờ bận"
+                "text": "Không có hiện tượng chờ bận vì tiến trình bị chặn lại ở hàng đợi"
               },
               {
                 "key": "D",
-                "text": "Cho phép hai tiến trình cùng vượt qua vòng chờ"
+                "text": "Cho phép cả hai tiến trình cùng vượt qua vòng chờ khi flag đều true"
               }
             ],
             "correct": [
@@ -556,19 +556,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì giải pháp phần mềm không bao giờ đảm bảo độc quyền truy xuất"
+                "text": "Vì các giải pháp phần mềm không thể đảm bảo độc quyền truy xuất"
               },
               {
                 "key": "B",
-                "text": "Vì đọc/ghi biến điều khiển có thể bị xen kẽ, mã phần mềm phức tạp và dễ sai"
+                "text": "Vì thao tác đọc/ghi biến điều khiển có thể bị xen kẽ, mã phần mềm phức tạp"
               },
               {
                 "key": "C",
-                "text": "Vì phần cứng làm cho mọi chương trình chạy nhanh hơn"
+                "text": "Vì phần cứng giúp tăng tốc độ thực thi của mọi chương trình đang chạy"
               },
               {
                 "key": "D",
-                "text": "Vì hệ điều hành không có khái niệm tiến trình"
+                "text": "Vì hệ điều hành không có khái niệm tiến trình để quản lý đồng bộ"
               }
             ],
             "correct": [
@@ -586,19 +586,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Giá trị mới của khóa (luôn là true)"
+                "text": "Giá trị mới của khóa, và giá trị này luôn là true sau khi gọi"
               },
               {
                 "key": "B",
-                "text": "Giá trị cũ của khóa, đồng thời đặt khóa thành true trong cùng một thao tác"
+                "text": "Giá trị cũ của khóa, đồng thời đặt khóa thành true trong một thao tác"
               },
               {
                 "key": "C",
-                "text": "Số tiến trình đang chờ"
+                "text": "Số lượng tiến trình đang chờ để vào vùng tới hạn tại thời điểm gọi"
               },
               {
                 "key": "D",
-                "text": "Địa chỉ của khóa"
+                "text": "Địa chỉ ô nhớ của khóa mà lệnh vừa được thực hiện trên đó"
               }
             ],
             "correct": [
@@ -620,15 +620,15 @@
               },
               {
                 "key": "B",
-                "text": "Nhận old = true nên phải chờ"
+                "text": "Nhận old = true nên phải ở lại vòng lặp chờ đến khi khóa mở"
               },
               {
                 "key": "C",
-                "text": "Bị chặn vĩnh viễn"
+                "text": "Bị chặn vĩnh viễn vì giá trị khóa chưa được đặt lại bởi ai"
               },
               {
                 "key": "D",
-                "text": "Làm lock trở về false"
+                "text": "Làm giá trị của lock trở về false rồi tiếp tục vòng lặp"
               }
             ],
             "correct": [
@@ -646,7 +646,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Luôn ghi giá trị mới vào địa chỉ"
+                "text": "Ghi giá trị mới vào địa chỉ bất kể giá trị hiện tại là gì"
               },
               {
                 "key": "B",
@@ -654,11 +654,11 @@
               },
               {
                 "key": "C",
-                "text": "Chỉ đọc giá trị mà không ghi"
+                "text": "Chỉ đọc giá trị tại địa chỉ mà không thực hiện thao tác ghi nào"
               },
               {
                 "key": "D",
-                "text": "Hoán đổi giá trị của hai tiến trình"
+                "text": "Hoán đổi giá trị biến của hai tiến trình đang cùng truy cập"
               }
             ],
             "correct": [
@@ -676,19 +676,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tắt ngắt ở một CPU không ngăn các CPU khác truy cập dữ liệu"
+                "text": "Tắt ngắt ở một CPU không ngăn được các CPU khác truy cập dữ liệu chung"
               },
               {
                 "key": "B",
-                "text": "Tắt ngắt làm tăng số CPU"
+                "text": "Tắt ngắt làm tăng số lượng CPU cần thiết để chạy các tiến trình"
               },
               {
                 "key": "C",
-                "text": "Tắt ngắt làm mất dữ liệu trong bộ nhớ"
+                "text": "Tắt ngắt khiến dữ liệu lưu trong bộ nhớ chính bị mất đi"
               },
               {
                 "key": "D",
-                "text": "Không có hạn chế nào"
+                "text": "Tắt ngắt chỉ áp dụng được cho các tiến trình có độ ưu tiên thấp"
               }
             ],
             "correct": [
@@ -706,19 +706,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vùng tới hạn kéo dài nhiều giây"
+                "text": "Vùng tới hạn kéo dài trong nhiều giây liên tục"
               },
               {
                 "key": "B",
-                "text": "Thời gian giữ khóa rất ngắn"
+                "text": "Thời gian giữ khóa rất ngắn, chỉ vài chu kỳ lệnh"
               },
               {
                 "key": "C",
-                "text": "Tiến trình phải chờ thiết bị I/O chậm"
+                "text": "Tiến trình phải chờ thiết bị vào/ra có tốc độ chậm"
               },
               {
                 "key": "D",
-                "text": "Số tiến trình rất lớn và chờ lâu"
+                "text": "Số lượng tiến trình lớn và mỗi tiến trình chờ rất lâu"
               }
             ],
             "correct": [
@@ -736,19 +736,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không đảm bảo độc quyền truy xuất"
+                "text": "Không đảm bảo được độc quyền truy xuất vùng tới hạn"
               },
               {
                 "key": "B",
-                "text": "Cần chuyển trạng thái tiến trình liên tục"
+                "text": "Cần chuyển trạng thái tiến trình liên tục trong lúc chờ"
               },
               {
                 "key": "C",
-                "text": "Tốn thời gian CPU khi chờ"
+                "text": "Tốn thời gian CPU trong lúc tiến trình đang chờ khóa"
               },
               {
                 "key": "D",
-                "text": "Chỉ chạy được trên hệ một CPU"
+                "text": "Chỉ có thể chạy được trên hệ thống chỉ có một CPU"
               }
             ],
             "correct": [
@@ -766,19 +766,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chờ rất ngắn thì block; chờ lâu thì spin"
+                "text": "Chờ rất ngắn thì block (chờ ngủ); chờ lâu thì spin (chờ bận)"
               },
               {
                 "key": "B",
-                "text": "Chờ rất ngắn thì spin; chờ có thể lâu thì block"
+                "text": "Chờ rất ngắn thì spin (chờ bận); chờ có thể lâu thì block (chờ ngủ)"
               },
               {
                 "key": "C",
-                "text": "Luôn dùng spin"
+                "text": "Dùng spin cho mọi trường hợp để tránh chi phí chuyển ngữ cảnh"
               },
               {
                 "key": "D",
-                "text": "Luôn dùng block"
+                "text": "Dùng block cho mọi trường hợp để tiết kiệm thời gian CPU"
               }
             ],
             "correct": [
@@ -856,19 +856,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tiến trình được vào ngay và S thành -1 rồi trở về 0"
+                "text": "Tiến trình được vào ngay, S giảm xuống -1 rồi tự trở về 0"
               },
               {
                 "key": "B",
-                "text": "Tiến trình bị hủy"
+                "text": "Tiến trình bị hệ điều hành hủy bỏ vì không còn tài nguyên"
               },
               {
                 "key": "C",
-                "text": "Tiến trình bị đưa vào hàng đợi chờ"
+                "text": "Tiến trình bị chặn và được đưa vào hàng đợi của semaphore"
               },
               {
                 "key": "D",
-                "text": "S được đặt lại bằng 1"
+                "text": "Giá trị S được đặt lại bằng 1 rồi tiến trình tiếp tục chạy"
               }
             ],
             "correct": [
@@ -886,19 +886,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "0 hoặc 1"
+                "text": "Chỉ nhận giá trị 0 hoặc 1"
               },
               {
                 "key": "B",
-                "text": "Từ 0 đến N bất kỳ"
+                "text": "Nhận giá trị từ 0 đến N tùy ý"
               },
               {
                 "key": "C",
-                "text": "Chỉ số âm"
+                "text": "Chỉ nhận các giá trị là số âm"
               },
               {
                 "key": "D",
-                "text": "Từ 1 trở lên"
+                "text": "Nhận mọi giá trị từ 1 trở lên"
               }
             ],
             "correct": [
@@ -976,19 +976,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Để chạy nhanh hơn"
+                "text": "Để các thao tác chạy nhanh hơn trên mọi hệ thống"
               },
               {
                 "key": "B",
-                "text": "Để không tiến trình khác chen vào giữa khi đang cập nhật S"
+                "text": "Để không tiến trình khác chen vào giữa lúc đang cập nhật S"
               },
               {
                 "key": "C",
-                "text": "Để tránh dùng bộ nhớ"
+                "text": "Để tránh việc phải sử dụng bộ nhớ cho giá trị S"
               },
               {
                 "key": "D",
-                "text": "Để tiến trình không cần chờ"
+                "text": "Để tiến trình gọi wait() không phải chờ đợi gì cả"
               }
             ],
             "correct": [
@@ -1036,19 +1036,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ ở đường thoát bình thường"
+                "text": "Chỉ đặt ở đường thoát bình thường của vùng tới hạn"
               },
               {
                 "key": "B",
-                "text": "Chỉ khi chương trình kết thúc"
+                "text": "Chỉ đặt khi toàn bộ chương trình đã kết thúc"
               },
               {
                 "key": "C",
-                "text": "Ở mọi đường ra khỏi vùng tới hạn, kể cả khi có lỗi"
+                "text": "Đặt ở mọi đường ra khỏi vùng tới hạn, kể cả khi có lỗi"
               },
               {
                 "key": "D",
-                "text": "Trước khi gọi wait()"
+                "text": "Đặt trước khi gọi wait() để chuẩn bị cho lần vào sau"
               }
             ],
             "correct": [
@@ -1066,7 +1066,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cho phép nhiều luồng cùng thực hiện bên trong monitor"
+                "text": "Cho phép nhiều luồng cùng thực hiện bên trong monitor một lúc"
               },
               {
                 "key": "B",
@@ -1074,11 +1074,11 @@
               },
               {
                 "key": "C",
-                "text": "Không có dữ liệu dùng chung"
+                "text": "Monitor không chứa dữ liệu dùng chung giữa các luồng"
               },
               {
                 "key": "D",
-                "text": "Chỉ dùng được giữa các máy khác nhau"
+                "text": "Monitor chỉ dùng để trao đổi dữ liệu giữa các máy khác nhau"
               }
             ],
             "correct": [
@@ -1096,19 +1096,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nó dùng để chờ một điều kiện logic bên trong monitor"
+                "text": "Dùng để chờ một điều kiện logic cụ thể bên trong monitor"
               },
               {
                 "key": "B",
-                "text": "Nó luôn không bao giờ chặn tiến trình"
+                "text": "Không chặn tiến trình gọi mà cho tiếp tục chạy ngay lập tức"
               },
               {
                 "key": "C",
-                "text": "Nó chỉ dùng cho spinlock"
+                "text": "Chỉ có thể sử dụng kết hợp với spinlock để chờ bận"
               },
               {
                 "key": "D",
-                "text": "Nó không cho phép đánh thức tiến trình khác"
+                "text": "Không cho phép đánh thức các tiến trình đang chờ khác"
               }
             ],
             "correct": [
@@ -1126,19 +1126,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không tốn chi phí sao chép"
+                "text": "Không tốn chi phí sao chép dữ liệu khi trao đổi giữa các tiến trình"
               },
               {
                 "key": "B",
-                "text": "Giảm chia sẻ dữ liệu trực tiếp; phù hợp tiến trình ở các máy khác nhau"
+                "text": "Giảm chia sẻ dữ liệu trực tiếp, phù hợp với tiến trình ở các máy khác nhau"
               },
               {
                 "key": "C",
-                "text": "Luôn nhanh hơn mutex"
+                "text": "Tốc độ thực thi nhanh hơn mutex trong mọi tình huống sử dụng"
               },
               {
                 "key": "D",
-                "text": "Không cần hàng đợi"
+                "text": "Không cần dùng hàng đợi để lưu giữ các thông điệp đang chờ"
               }
             ],
             "correct": [
@@ -1156,19 +1156,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mutex"
+                "text": "Mutex (khóa loại trừ tương hỗ)"
               },
               {
                 "key": "B",
-                "text": "Spinlock"
+                "text": "Spinlock (khóa quay chờ bận)"
               },
               {
                 "key": "C",
-                "text": "Semaphore đếm"
+                "text": "Semaphore đếm (counting semaphore)"
               },
               {
                 "key": "D",
-                "text": "Barrier"
+                "text": "Barrier (rào chắn đồng bộ)"
               }
             ],
             "correct": [
@@ -1186,19 +1186,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Khi buffer rỗng"
+                "text": "Khi buffer rỗng và không còn dữ liệu nào để lấy ra"
               },
               {
                 "key": "B",
-                "text": "Khi buffer đầy"
+                "text": "Khi buffer đầy và không còn ô trống để đặt dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Khi Consumer đang ngủ"
+                "text": "Khi Consumer đang ở trạng thái ngủ chờ dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Khi mutex bằng 0"
+                "text": "Khi giá trị của mutex đang bằng 0"
               }
             ],
             "correct": [
@@ -1246,19 +1246,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đảo thứ tự (wait(mutex) trước wait(empty)/wait(full)) có thể gây khóa chéo"
+                "text": "Vì đảo thứ tự (wait(mutex) trước wait(empty)/wait(full)) có thể gây khóa chéo"
               },
               {
                 "key": "B",
-                "text": "Vì thứ tự quyết định kích thước buffer"
+                "text": "Vì thứ tự các lệnh wait quyết định kích thước của buffer"
               },
               {
                 "key": "C",
-                "text": "Vì wait(mutex) luôn phải đặt sau signal"
+                "text": "Vì wait(mutex) bắt buộc phải được đặt sau lệnh signal"
               },
               {
                 "key": "D",
-                "text": "Thứ tự không quan trọng"
+                "text": "Vì thứ tự các lệnh wait không ảnh hưởng đến tính đúng đắn"
               }
             ],
             "correct": [
@@ -1276,19 +1276,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ một reader được đọc tại một thời điểm"
+                "text": "Tại mỗi thời điểm chỉ một reader được phép đọc dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Nhiều reader có thể đọc cùng lúc, còn writer cần độc quyền"
+                "text": "Nhiều reader được đọc cùng lúc, còn writer phải truy cập độc quyền"
               },
               {
                 "key": "C",
-                "text": "Writer có thể ghi cùng lúc với reader"
+                "text": "Writer được phép ghi đồng thời với các reader đang đọc"
               },
               {
                 "key": "D",
-                "text": "Hai writer có thể ghi cùng lúc"
+                "text": "Hai writer được phép cùng ghi vào cơ sở dữ liệu một lúc"
               }
             ],
             "correct": [
@@ -1306,7 +1306,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mỗi triết gia chỉ cần một chiếc đũa"
+                "text": "Mỗi triết gia chỉ cần dùng một chiếc đũa để ăn"
               },
               {
                 "key": "B",
@@ -1314,11 +1314,11 @@
               },
               {
                 "key": "C",
-                "text": "Chỉ có hai triết gia muốn ăn"
+                "text": "Chỉ có hai triết gia muốn ăn tại cùng một thời điểm"
               },
               {
                 "key": "D",
-                "text": "Có nhiều đũa hơn số triết gia"
+                "text": "Số đũa trên bàn nhiều hơn số lượng triết gia"
               }
             ],
             "correct": [
@@ -1336,19 +1336,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cho cả năm người cùng lấy đũa trái trước"
+                "text": "Cho cả năm triết gia cùng lấy đũa bên trái trước"
               },
               {
                 "key": "B",
-                "text": "Chỉ cho tối đa 4 người cùng cố lấy đũa"
+                "text": "Chỉ cho tối đa 4 triết gia cùng cố lấy đũa"
               },
               {
                 "key": "C",
-                "text": "Cho phép giữ đũa vô thời hạn"
+                "text": "Cho phép triết gia giữ đũa trong thời gian vô hạn"
               },
               {
                 "key": "D",
-                "text": "Bỏ bớt một chiếc đũa khỏi bàn"
+                "text": "Bỏ bớt một chiếc đũa ra khỏi bàn ăn"
               }
             ],
             "correct": [
@@ -1366,19 +1366,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Khi cần độc quyền truy xuất một biến"
+                "text": "Khi cần cấp quyền độc quyền truy xuất cho một biến dùng chung"
               },
               {
                 "key": "B",
-                "text": "Khi một công việc chia thành nhiều giai đoạn song song và tất cả luồng phải đến rồi mới đi tiếp"
+                "text": "Khi công việc chia nhiều giai đoạn và mọi luồng phải đến đủ mới đi tiếp"
               },
               {
                 "key": "C",
-                "text": "Khi cần truyền dữ liệu giữa hai máy"
+                "text": "Khi cần truyền dữ liệu qua lại giữa hai máy khác nhau trên mạng"
               },
               {
                 "key": "D",
-                "text": "Khi cần tắt ngắt"
+                "text": "Khi cần tắt ngắt để bảo vệ một đoạn mã quan trọng của hệ thống"
               }
             ],
             "correct": [
@@ -1426,19 +1426,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Các tiến trình chờ nhau mãi mãi và đứng yên"
+                "text": "Các tiến trình chờ nhau và đứng yên, không thay đổi trạng thái nào cả"
               },
               {
                 "key": "B",
-                "text": "Các tiến trình vẫn thay đổi trạng thái nhưng không tiến gần đến kết quả, ví dụ hai bên liên tục nhường nhau"
+                "text": "Tiến trình vẫn đổi trạng thái nhưng không tiến tới kết quả, ví dụ liên tục nhường nhau"
               },
               {
                 "key": "C",
-                "text": "Một tiến trình bị giết bởi hệ điều hành"
+                "text": "Một tiến trình bị hệ điều hành chấm dứt đột ngột khi đang chạy"
               },
               {
                 "key": "D",
-                "text": "Một tiến trình chiếm CPU quá lâu"
+                "text": "Một tiến trình chiếm dụng CPU quá lâu khiến các tiến trình khác phải đợi"
               }
             ],
             "correct": [
@@ -1456,19 +1456,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lấy khóa theo thứ tự ngẫu nhiên"
+                "text": "Lấy các khóa theo một thứ tự ngẫu nhiên tùy từng luồng"
               },
               {
                 "key": "B",
-                "text": "Dùng cùng một thứ tự khi lấy nhiều khóa"
+                "text": "Lấy nhiều khóa theo cùng một thứ tự thống nhất ở mọi luồng"
               },
               {
                 "key": "C",
-                "text": "Giữ khóa càng lâu càng tốt"
+                "text": "Giữ khóa càng lâu càng tốt để tránh phải lấy lại"
               },
               {
                 "key": "D",
-                "text": "Gọi hàm I/O chậm khi đang giữ khóa"
+                "text": "Gọi các hàm I/O chậm trong lúc vẫn đang giữ khóa"
               }
             ],
             "correct": [
@@ -1546,7 +1546,7 @@
   "isPublished": true,
   "isDeleted": false,
   "createdAt": "2026-10-10T17:59:28.266Z",
-  "updatedAt": "2026-11-29T03:39:35.696Z",
+  "updatedAt": "2026-11-30T05:59:02.746Z",
   "description": "",
   "sampleSolution": "",
   "order": 0,
