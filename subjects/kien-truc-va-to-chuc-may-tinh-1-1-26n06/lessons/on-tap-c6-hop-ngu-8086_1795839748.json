@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T04:22:28.355Z",
-  "updatedAt": "2026-11-28T04:22:29.629Z",
+  "updatedAt": "2026-11-30T06:57:19.126Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -68,7 +68,7 @@
               },
               {
                 "key": "C",
-                "text": "Chứa địa chỉ cơ sở của một vùng nhớ"
+                "text": "Chứa địa chỉ cơ sở của vùng nhớ"
               },
               {
                 "key": "D",
@@ -102,7 +102,7 @@
               },
               {
                 "key": "D",
-                "text": "Đỉnh ngăn xếp"
+                "text": "Địa chỉ đỉnh ngăn xếp"
               }
             ],
             "correct": [
@@ -120,19 +120,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ chứa số lần lặp"
+                "text": "Chứa số lần lặp của vòng lặp LOOP"
               },
               {
                 "key": "B",
-                "text": "Kết hợp với AX chứa kết quả phép nhân/chia 16 bit và chứa địa chỉ cổng vào/ra"
+                "text": "Cùng AX chứa kết quả nhân/chia 16 bit và địa chỉ cổng vào/ra"
               },
               {
                 "key": "C",
-                "text": "Chỉ trỏ tới đỉnh ngăn xếp"
+                "text": "Trỏ tới đỉnh của ngăn xếp hiện hành"
               },
               {
                 "key": "D",
-                "text": "Chứa địa chỉ đoạn mã lệnh"
+                "text": "Chứa địa chỉ đoạn mã lệnh đang chạy"
               }
             ],
             "correct": [
@@ -240,15 +240,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Thanh ghi đoạn phụ, thường dùng chứa địa chỉ chuỗi"
+                "text": "Thanh ghi đoạn phụ, chứa địa chỉ chuỗi"
               },
               {
                 "key": "B",
-                "text": "Thanh ghi đoạn mã lệnh"
+                "text": "Thanh ghi đoạn mã lệnh của chương trình"
               },
               {
                 "key": "C",
-                "text": "Thanh ghi cờ"
+                "text": "Thanh ghi cờ của bộ xử lý"
               },
               {
                 "key": "D",
@@ -390,11 +390,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "4 byte, không có giá trị ban đầu"
+                "text": "4 byte, chưa có giá trị ban đầu"
               },
               {
                 "key": "B",
-                "text": "2 byte, không có giá trị ban đầu"
+                "text": "2 byte, chưa có giá trị ban đầu"
               },
               {
                 "key": "C",
@@ -420,15 +420,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mảng 10 phần tử, mỗi phần tử bằng 10"
+                "text": "Mảng 10 phần tử, mỗi phần tử có giá trị ban đầu 10"
               },
               {
                 "key": "B",
-                "text": "Một biến byte có giá trị 10"
+                "text": "Một biến byte có giá trị ban đầu là 10"
               },
               {
                 "key": "C",
-                "text": "Mảng 2 phần tử"
+                "text": "Mảng 10 phần tử word, không gán giá trị ban đầu"
               },
               {
                 "key": "D",
@@ -450,15 +450,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cấp phát một byte nhớ tên Muoi"
+                "text": "Cấp phát một byte nhớ có tên Muoi"
               },
               {
                 "key": "B",
-                "text": "Khai báo mảng 10 phần tử"
+                "text": "Khai báo mảng có 10 phần tử"
               },
               {
                 "key": "C",
-                "text": "Nhảy tới nhãn Muoi"
+                "text": "Nhảy tới nhãn có tên Muoi"
               },
               {
                 "key": "D",
@@ -522,7 +522,7 @@
               },
               {
                 "key": "D",
-                "text": "Cả hai là thanh ghi"
+                "text": "Cả đích và nguồn đều là thanh ghi"
               }
             ],
             "correct": [
@@ -570,19 +570,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "SP ← SP + 2 rồi cất nguồn"
+                "text": "SP ← SP + 2 rồi cất nguồn vào ô nhớ SP chỉ ra"
               },
               {
                 "key": "B",
-                "text": "Cất nguồn rồi SP ← SP − 1"
+                "text": "Cất nguồn vào ô nhớ SP chỉ ra rồi SP ← SP − 1"
               },
               {
                 "key": "C",
-                "text": "SP ← SP − 1 rồi cất 1 byte"
+                "text": "SP ← SP − 1 rồi cất 1 byte vào ô nhớ SP chỉ ra"
               },
               {
                 "key": "D",
-                "text": "SP ← SP − 2 rồi cất nguồn vào ô nhớ do SP chỉ ra"
+                "text": "SP ← SP − 2 rồi cất nguồn vào ô nhớ SP chỉ ra"
               }
             ],
             "correct": [
@@ -600,19 +600,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lấy 2 byte rồi SP ← SP − 2"
+                "text": "Lấy 2 byte vào đích rồi SP ← SP − 2"
               },
               {
                 "key": "B",
-                "text": "Lấy 2 byte tại đỉnh ngăn xếp vào đích rồi SP ← SP + 2"
+                "text": "Lấy 2 byte đỉnh ngăn xếp vào đích rồi SP ← SP + 2"
               },
               {
                 "key": "C",
-                "text": "Lấy 1 byte rồi SP ← SP + 1"
+                "text": "Lấy 1 byte vào đích rồi SP ← SP + 1"
               },
               {
                 "key": "D",
-                "text": "Xoá ngăn xếp"
+                "text": "Lấy 2 byte vào đích rồi xoá toàn bộ ngăn xếp"
               }
             ],
             "correct": [
@@ -818,11 +818,11 @@
               },
               {
                 "key": "C",
-                "text": "16 bit chỉ từ cổng Port"
+                "text": "16 bit từ cổng Port rồi giảm Port"
               },
               {
                 "key": "D",
-                "text": "8 bit từ Port+1"
+                "text": "8 bit từ cổng Port+1"
               }
             ],
             "correct": [
@@ -840,11 +840,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Gán địa chỉ cổng vào CX"
+                "text": "Gán địa chỉ cổng vào CX rồi dùng IN Acc, CX"
               },
               {
                 "key": "B",
-                "text": "Gán địa chỉ cổng vào BX"
+                "text": "Gán địa chỉ cổng vào BX rồi dùng IN Acc, BX"
               },
               {
                 "key": "C",
@@ -852,7 +852,7 @@
               },
               {
                 "key": "D",
-                "text": "Không thể thực hiện được"
+                "text": "Ghi trực tiếp địa chỉ 16 bit vào lệnh IN/OUT"
               }
             ],
             "correct": [
@@ -1230,19 +1230,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Lệnh MOV AL không tồn tại"
+                "text": "Lệnh MOV AL, 06H không tồn tại trong 8086"
               },
               {
                 "key": "B",
-                "text": "Để CL không bị thay đổi"
+                "text": "Để thanh ghi CL không bị thay đổi sau khi chia"
               },
               {
                 "key": "C",
-                "text": "Số bị chia là AX nên byte cao AH phải được xoá để không gây sai kết quả"
+                "text": "Vì số bị chia là AX nên AH phải được xoá về 0"
               },
               {
                 "key": "D",
-                "text": "Để cờ Z luôn bằng 1"
+                "text": "Để cờ Z luôn bằng 1 sau phép chia"
               }
             ],
             "correct": [
@@ -1388,7 +1388,7 @@
               },
               {
                 "key": "C",
-                "text": "61H ('a')"
+                "text": "61H"
               },
               {
                 "key": "D",
@@ -1444,15 +1444,15 @@
               },
               {
                 "key": "B",
-                "text": "Byte tại ES:DI ← AL"
+                "text": "Byte tại ES:DI ← AL rồi cập nhật DI"
               },
               {
                 "key": "C",
-                "text": "AX ← word tại DS:SI"
+                "text": "AX ← word tại DS:SI rồi cập nhật SI"
               },
               {
                 "key": "D",
-                "text": "So sánh DS:SI với ES:DI"
+                "text": "So sánh byte tại DS:SI với ES:DI"
               }
             ],
             "correct": [
@@ -1470,19 +1470,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "AL ← DS:SI"
+                "text": "AL ← byte tại DS:SI rồi cập nhật SI"
               },
               {
                 "key": "B",
-                "text": "Chuyển DS:SI sang ES:DI"
+                "text": "Chuyển byte từ DS:SI sang ES:DI"
               },
               {
                 "key": "C",
-                "text": "So sánh AL với DS:SI"
+                "text": "So sánh AL với byte tại DS:SI"
               },
               {
                 "key": "D",
-                "text": "Lưu AL vào ô nhớ ES:DI rồi cập nhật DI"
+                "text": "Lưu AL vào ES:DI rồi cập nhật DI"
               }
             ],
             "correct": [
@@ -1500,11 +1500,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Từ ES:DI đến DS:SI"
+                "text": "Từ ô nhớ ES:DI đến ô nhớ DS:SI"
               },
               {
                 "key": "B",
-                "text": "Từ AL đến ES:DI"
+                "text": "Từ thanh ghi AL đến ô nhớ ES:DI"
               },
               {
                 "key": "C",
@@ -1512,7 +1512,7 @@
               },
               {
                 "key": "D",
-                "text": "Từ cổng vào AL"
+                "text": "Từ cổng vào đến thanh ghi AL"
               }
             ],
             "correct": [
@@ -1538,11 +1538,11 @@
               },
               {
                 "key": "C",
-                "text": "Đặt cờ Z bằng 0"
+                "text": "Đặt cờ Z bằng 0 sau khi chuyển"
               },
               {
                 "key": "D",
-                "text": "Nạp AL từ DS:SI"
+                "text": "Nạp AL từ ô nhớ DS:SI"
               }
             ],
             "correct": [
@@ -1572,7 +1572,7 @@
               },
               {
                 "key": "D",
-                "text": "Lệnh lặp theo CX"
+                "text": "Lệnh lặp theo giá trị CX"
               }
             ],
             "correct": [
@@ -1590,19 +1590,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai toán hạng bằng nhau"
+                "text": "Hai toán hạng ở phép so sánh trước bằng nhau"
               },
               {
                 "key": "B",
-                "text": "Toán hạng thứ nhất nhỏ hơn"
+                "text": "Toán hạng thứ nhất nhỏ hơn toán hạng thứ hai"
               },
               {
                 "key": "C",
-                "text": "Luôn nhảy"
+                "text": "Không phụ thuộc kết quả của phép so sánh nào"
               },
               {
                 "key": "D",
-                "text": "Toán hạng thứ nhất lớn hơn toán hạng thứ hai trong phép so sánh trước đó"
+                "text": "Toán hạng thứ nhất lớn hơn toán hạng thứ hai"
               }
             ],
             "correct": [
@@ -1650,19 +1650,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Gán B cho AX"
+                "text": "Gán giá trị B cho thanh ghi AX"
               },
               {
                 "key": "B",
-                "text": "Trừ B khỏi AX và lưu kết quả vào AX"
+                "text": "Trừ B khỏi AX rồi lưu kết quả vào AX"
               },
               {
                 "key": "C",
-                "text": "So sánh AX với B, chỉ ảnh hưởng tới cờ, không thay đổi AX"
+                "text": "So sánh AX với B, không thay đổi AX"
               },
               {
                 "key": "D",
-                "text": "Cộng B vào AX"
+                "text": "Cộng B vào AX và cập nhật các cờ"
               }
             ],
             "correct": [
@@ -1680,19 +1680,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kiểm tra ký tự có phải chữ hoa không"
+                "text": "Kiểm tra ký tự nhập có phải chữ hoa"
               },
               {
                 "key": "B",
-                "text": "Đếm số ký tự nhập"
+                "text": "Đếm số ký tự đã nhập vào"
               },
               {
                 "key": "C",
-                "text": "Kiểm tra ký tự nhập vào có phải phím Enter không"
+                "text": "Kiểm tra ký tự nhập có phải phím Enter"
               },
               {
                 "key": "D",
-                "text": "Kiểm tra AL bằng 0"
+                "text": "Kiểm tra thanh ghi AL có bằng 0"
               }
             ],
             "correct": [
@@ -1714,15 +1714,15 @@
               },
               {
                 "key": "B",
-                "text": "Xuất chuỗi kết thúc bằng $"
+                "text": "Xuất chuỗi tại DS:DX kết thúc bằng $"
               },
               {
                 "key": "C",
-                "text": "Nhập chuỗi đến khi Enter"
+                "text": "Nhập chuỗi ký tự đến khi gõ Enter"
               },
               {
                 "key": "D",
-                "text": "Nhập 1 ký tự từ bàn phím, hiện ra màn hình, ký tự lưu trong AL"
+                "text": "Nhập 1 ký tự có hiện lên màn hình, lưu ở AL"
               }
             ],
             "correct": [
@@ -1740,7 +1740,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nhập 1 ký tự vào AL"
+                "text": "Nhập 1 ký tự từ bàn phím vào AL"
               },
               {
                 "key": "B",
@@ -1748,11 +1748,11 @@
               },
               {
                 "key": "C",
-                "text": "Xuất chuỗi tại DS:DX"
+                "text": "Xuất chuỗi ký tự tại DS:DX"
               },
               {
                 "key": "D",
-                "text": "Nhập chuỗi tại DS:DX"
+                "text": "Nhập chuỗi ký tự vào vùng đệm DS:DX"
               }
             ],
             "correct": [
@@ -1774,7 +1774,7 @@
               },
               {
                 "key": "B",
-                "text": "Hiển thị chuỗi A$"
+                "text": "Hiển thị chuỗi A$ ra màn hình"
               },
               {
                 "key": "C",
@@ -1782,7 +1782,7 @@
               },
               {
                 "key": "D",
-                "text": "Thoát về DOS"
+                "text": "Thoát chương trình về DOS"
               }
             ],
             "correct": [
@@ -1808,7 +1808,7 @@
               },
               {
                 "key": "C",
-                "text": "Địa chỉ ở DS:DX; kết thúc bằng ký tự $"
+                "text": "Địa chỉ ở DS:DX; kết thúc bằng $"
               },
               {
                 "key": "D",
@@ -1830,19 +1830,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Nhập một chuỗi ký tự từ bàn phím đến khi gõ Enter, vùng đệm ở DS:DX"
+                "text": "Nhập chuỗi đến khi gõ Enter, vùng đệm ở DS:DX"
               },
               {
                 "key": "B",
-                "text": "Xuất một chuỗi ra màn hình"
+                "text": "Xuất chuỗi ra màn hình từ vùng đệm DS:DX"
               },
               {
                 "key": "C",
-                "text": "Nhập 1 ký tự"
+                "text": "Nhập 1 ký tự từ bàn phím vào thanh ghi AL"
               },
               {
                 "key": "D",
-                "text": "Thoát chương trình"
+                "text": "Thoát chương trình về hệ điều hành DOS"
               }
             ],
             "correct": [
@@ -1950,19 +1950,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Khởi động thanh ghi DS trỏ tới đoạn dữ liệu"
+                "text": "Khởi động DS trỏ tới đoạn dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Khởi động thanh ghi SS"
+                "text": "Khởi động SS trỏ tới đoạn ngăn xếp"
               },
               {
                 "key": "C",
-                "text": "Xoá thanh ghi AX"
+                "text": "Xoá thanh ghi AX và DS về 0"
               },
               {
                 "key": "D",
-                "text": "Nhập dữ liệu từ bàn phím"
+                "text": "Nhập dữ liệu từ bàn phím vào DS"
               }
             ],
             "correct": [
@@ -1980,11 +1980,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đưa nội dung chuỗi vào AL"
+                "text": "Đưa nội dung chuỗi vào thanh ghi AL"
               },
               {
                 "key": "B",
-                "text": "Đưa độ dài chuỗi vào CX"
+                "text": "Đưa độ dài chuỗi vào thanh ghi CX"
               },
               {
                 "key": "C",
@@ -1992,7 +1992,7 @@
               },
               {
                 "key": "D",
-                "text": "Đưa địa chỉ chuỗi vào DS"
+                "text": "Đưa địa chỉ chuỗi vào thanh ghi DS"
               }
             ],
             "correct": [
@@ -2010,11 +2010,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Khai báo biến main"
+                "text": "Khai báo biến main kiểu byte"
               },
               {
                 "key": "B",
-                "text": "Nhảy tới nhãn main"
+                "text": "Nhảy tới nhãn main trong chương trình"
               },
               {
                 "key": "C",
@@ -2022,7 +2022,7 @@
               },
               {
                 "key": "D",
-                "text": "Gọi hàm main hai lần"
+                "text": "Gọi thủ tục main hai lần liên tiếp"
               }
             ],
             "correct": [
@@ -2172,7 +2172,7 @@
               },
               {
                 "key": "D",
-                "text": "Ô nhớ DS:BX cộng 10"
+                "text": "Ô nhớ DS:BX rồi cộng thêm 10"
               }
             ],
             "correct": [
@@ -2194,11 +2194,11 @@
               },
               {
                 "key": "B",
-                "text": "Ô nhớ DS:4321H và DS:4320H"
+                "text": "Hai ô nhớ DS:4321H và DS:4320H"
               },
               {
                 "key": "C",
-                "text": "Cổng 4321H"
+                "text": "Cổng vào/ra có địa chỉ 4321H"
               },
               {
                 "key": "D",
