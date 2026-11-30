@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T03:54:13.879Z",
-  "updatedAt": "2026-11-28T03:54:15.236Z",
+  "updatedAt": "2026-11-30T06:29:35.328Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -60,19 +60,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Một vùng nhớ tạm thời trong RAM"
+                "text": "Một vùng nhớ tạm thời được hệ điều hành cấp phát trong RAM"
               },
               {
                 "key": "B",
-                "text": "Một đối tượng có tên, có thuộc tính, nội dung và có thể thao tác, do hệ điều hành quản lý"
+                "text": "Đối tượng có tên, thuộc tính, nội dung, thao tác được, do HĐH quản lý"
               },
               {
                 "key": "C",
-                "text": "Một thiết bị lưu trữ vật lý"
+                "text": "Một thiết bị lưu trữ vật lý như ổ đĩa cứng hoặc thẻ nhớ"
               },
               {
                 "key": "D",
-                "text": "Một chương trình đang thực thi"
+                "text": "Một chương trình đang được thực thi bởi bộ xử lý của máy"
               }
             ],
             "correct": [
@@ -94,15 +94,15 @@
               },
               {
                 "key": "B",
-                "text": "Mất khi tắt máy nhưng truy cập chậm hơn"
+                "text": "Mất khi tắt máy nhưng truy cập chậm hơn RAM"
               },
               {
                 "key": "C",
-                "text": "Chỉ truy cập qua địa chỉ bộ nhớ"
+                "text": "Chỉ có thể truy cập thông qua địa chỉ bộ nhớ"
               },
               {
                 "key": "D",
-                "text": "Mất khi tắt máy và truy cập rất nhanh"
+                "text": "Mất khi tắt máy và truy cập nhanh hơn RAM"
               }
             ],
             "correct": [
@@ -120,15 +120,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Kiểm tra quyền → đóng → gửi tên → nhận mã"
+                "text": "Kiểm tra tồn tại và quyền → gửi tên tập tin → đọc/ghi bằng mã → nhận mã mở tạm → đóng"
               },
               {
                 "key": "B",
-                "text": "Nhận mã mở → gửi tên → kiểm tra quyền → đọc/ghi"
+                "text": "Nhận mã mở tạm → gửi tên tập tin → kiểm tra tồn tại và quyền → đọc/ghi bằng mã → đóng"
               },
               {
                 "key": "C",
-                "text": "Đọc/ghi → kiểm tra quyền → gửi tên → đóng"
+                "text": "Đọc/ghi bằng mã → gửi tên tập tin → kiểm tra tồn tại và quyền → nhận mã mở tạm → đóng"
               },
               {
                 "key": "D",
@@ -150,19 +150,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Quyền truy cập của tập tin"
+                "text": "Quyền truy cập của tập tin đối với từng người dùng"
               },
               {
                 "key": "B",
-                "text": "Tên đầy đủ của tập tin"
+                "text": "Tên đầy đủ của tập tin kèm theo đường dẫn"
               },
               {
                 "key": "C",
-                "text": "Một số nguyên nhỏ do hệ điều hành trả về, đại diện cho tập tin đã mở"
+                "text": "Số nguyên nhỏ do HĐH trả về, đại diện cho tập tin đã mở"
               },
               {
                 "key": "D",
-                "text": "Địa chỉ vật lý của khối đầu tiên"
+                "text": "Địa chỉ vật lý của khối dữ liệu đầu tiên của tập tin"
               }
             ],
             "correct": [
@@ -210,11 +210,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bảng thư mục gốc"
+                "text": "Bảng thư mục gốc của hệ thống tập tin"
               },
               {
                 "key": "B",
-                "text": "Bảng trang"
+                "text": "Bảng trang của tiến trình đang truy cập"
               },
               {
                 "key": "C",
@@ -222,7 +222,7 @@
               },
               {
                 "key": "D",
-                "text": "Bảng của từng tiến trình"
+                "text": "Bảng riêng của từng tiến trình đang chạy"
               }
             ],
             "correct": [
@@ -330,19 +330,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bản sao lưu của tập tin"
+                "text": "Bản sao lưu của tập tin được lưu giữ ở một vị trí khác trên đĩa"
               },
               {
                 "key": "B",
-                "text": "Chỉ là tên của tập tin"
+                "text": "Tên của tập tin cùng với phần mở rộng và đường dẫn đầy đủ của nó"
               },
               {
                 "key": "C",
-                "text": "Nội dung chính của tập tin"
+                "text": "Nội dung chính của tập tin mà người dùng đã lưu vào thiết bị lưu trữ"
               },
               {
                 "key": "D",
-                "text": "Thông tin mô tả tập tin như chủ sở hữu, quyền, kích thước, thời gian và vị trí khối, không phải nội dung chính"
+                "text": "Thông tin mô tả tập tin: chủ sở hữu, quyền, kích thước, thời gian, vị trí khối"
               }
             ],
             "correct": [
@@ -360,19 +360,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Gỡ liên kết và đánh dấu vùng lưu trữ có thể dùng lại; dữ liệu có thể chưa biến mất ngay"
+                "text": "Gỡ liên kết, đánh dấu vùng lưu trữ dùng lại được; dữ liệu chưa chắc mất ngay"
               },
               {
                 "key": "B",
-                "text": "Chỉ đổi tên tập tin"
+                "text": "Đổi tên tập tin và chuyển nó vào thư mục thùng rác của hệ thống"
               },
               {
                 "key": "C",
-                "text": "Dữ liệu bị ghi đè bằng số 0 ngay lập tức"
+                "text": "Dữ liệu bị ghi đè bằng toàn số 0 ngay lập tức sau khi xóa xong"
               },
               {
                 "key": "D",
-                "text": "Tập tin được nén lại"
+                "text": "Tập tin được nén lại để chiếm ít dung lượng lưu trữ hơn trước"
               }
             ],
             "correct": [
@@ -420,19 +420,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bảng FAT"
+                "text": "Bảng FAT dùng để theo dõi các khối dữ liệu của toàn bộ phân vùng"
               },
               {
                 "key": "B",
-                "text": "Bản ghi quản lý của tập tin, lưu loại, quyền, kích thước, chủ sở hữu, thời gian và cách tìm các khối dữ liệu"
+                "text": "Bản ghi quản lý tập tin: loại, quyền, kích thước, chủ sở hữu, cách tìm khối"
               },
               {
                 "key": "C",
-                "text": "Một khối dữ liệu của tập tin"
+                "text": "Một khối dữ liệu chứa nội dung thực sự của tập tin đó trên đĩa"
               },
               {
                 "key": "D",
-                "text": "Tên tập tin trong thư mục"
+                "text": "Tên tập tin được lưu trong thư mục chứa tập tin đó trên đĩa"
               }
             ],
             "correct": [
@@ -480,19 +480,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Các khối của tập tin nằm cạnh nhau trên thiết bị"
+                "text": "Các khối của tập tin nằm cạnh nhau trên thiết bị lưu trữ"
               },
               {
                 "key": "B",
-                "text": "Một khối chỉ mục chứa danh sách các khối"
+                "text": "Một khối chỉ mục chứa danh sách các khối của tập tin"
               },
               {
                 "key": "C",
-                "text": "Các khối nằm rải rác khắp đĩa"
+                "text": "Các khối nằm rải rác ở nhiều vị trí khắp thiết bị"
               },
               {
                 "key": "D",
-                "text": "Mỗi khối chứa địa chỉ khối kế tiếp"
+                "text": "Mỗi khối chứa địa chỉ của khối kế tiếp trong tập tin"
               }
             ],
             "correct": [
@@ -540,19 +540,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tìm khối rất chậm"
+                "text": "Việc tìm đến một khối cụ thể trong tập tin diễn ra rất chậm chạp"
               },
               {
                 "key": "B",
-                "text": "Không thể đọc tuần tự"
+                "text": "Không thể đọc dữ liệu của tập tin theo thứ tự tuần tự từ đầu đến cuối"
               },
               {
                 "key": "C",
-                "text": "Khó tìm vùng trống đủ dài, tập tin lớn lên có thể hết chỗ bên cạnh và có phân mảnh ngoài"
+                "text": "Khó tìm vùng trống đủ dài, tập tin lớn lên dễ hết chỗ, gây phân mảnh ngoài"
               },
               {
                 "key": "D",
-                "text": "Bản ghi quản lý rất phức tạp"
+                "text": "Bản ghi quản lý của tập tin trở nên rất phức tạp và tốn nhiều chỗ"
               }
             ],
             "correct": [
@@ -660,19 +660,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Danh sách mọi khối của tập tin"
+                "text": "Danh sách địa chỉ của mọi khối thuộc tập tin đó"
               },
               {
                 "key": "B",
-                "text": "Dữ liệu và địa chỉ khối kế tiếp"
+                "text": "Phần dữ liệu cùng địa chỉ của khối kế tiếp trong tập tin"
               },
               {
                 "key": "C",
-                "text": "Chỉ dữ liệu"
+                "text": "Phần dữ liệu thuần túy, không kèm thông tin con trỏ nào"
               },
               {
                 "key": "D",
-                "text": "Chỉ quyền truy cập"
+                "text": "Thông tin về quyền truy cập và chủ sở hữu tập tin"
               }
             ],
             "correct": [
@@ -720,19 +720,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ độ dài tập tin"
+                "text": "Độ dài của tập tin tính theo số khối mà nó chiếm dụng"
               },
               {
                 "key": "B",
-                "text": "Danh sách tất cả các khối dữ liệu"
+                "text": "Danh sách của tất cả các khối dữ liệu của tập tin"
               },
               {
                 "key": "C",
-                "text": "Chỉ khối chỉ mục"
+                "text": "Địa chỉ của khối chỉ mục chứa các con trỏ khối"
               },
               {
                 "key": "D",
-                "text": "Khối bắt đầu (9) và khối kết thúc (25)"
+                "text": "Khối bắt đầu (9) và khối kết thúc (25) của danh sách"
               }
             ],
             "correct": [
@@ -840,19 +840,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bắt buộc các khối phải nằm cạnh nhau"
+                "text": "Bắt buộc các khối của tập tin phải nằm cạnh nhau trên đĩa"
               },
               {
                 "key": "B",
-                "text": "Không thể truy cập trực tiếp một khối bất kỳ"
+                "text": "Không thể truy cập trực tiếp vào một khối bất kỳ của tập tin"
               },
               {
                 "key": "C",
-                "text": "Phân mảnh ngoài nghiêm trọng"
+                "text": "Gây ra phân mảnh ngoài ở mức nghiêm trọng như cấp phát liên tục"
               },
               {
                 "key": "D",
-                "text": "Khối chỉ mục cũng chiếm dung lượng; tập tin rất lớn cần nhiều mức chỉ mục"
+                "text": "Khối chỉ mục tốn dung lượng; tập tin rất lớn cần nhiều mức chỉ mục"
               }
             ],
             "correct": [
@@ -900,19 +900,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bitmap, danh sách liên kết, nhóm (grouping) và đếm (counting)"
+                "text": "Bitmap, danh sách liên kết, nhóm (grouping), đếm (counting)"
               },
               {
                 "key": "B",
-                "text": "Cache, buffer, spool và journal"
+                "text": "Bộ đệm (buffer), bộ nhớ đệm (cache), spool và journal"
               },
               {
                 "key": "C",
-                "text": "Bitmap, FAT, inode và journal"
+                "text": "Bitmap, bảng FAT, inode và nhật ký journal của hệ thống"
               },
               {
                 "key": "D",
-                "text": "Thư mục, đường dẫn, mount và ACL"
+                "text": "Thư mục, đường dẫn, mount (gắn kết) và danh sách ACL"
               }
             ],
             "correct": [
@@ -990,19 +990,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ lưu được một khối rỗi"
+                "text": "Chỉ lưu được thông tin của đúng một khối rỗi tại một thời điểm"
               },
               {
                 "key": "B",
-                "text": "Tìm dải khối rỗi liên tiếp rất chậm"
+                "text": "Việc tìm dải khối rỗi liên tiếp diễn ra chậm hơn các cách khác"
               },
               {
                 "key": "C",
-                "text": "Không tốn chỗ lưu trữ"
+                "text": "Không tốn thêm chỗ lưu trữ nào trên thiết bị hay trong RAM"
               },
               {
                 "key": "D",
-                "text": "Dễ kiểm tra và tìm dải khối rỗi liên tục; khá gọn khi giữ trong RAM"
+                "text": "Dễ tìm dải khối rỗi liên tục và khá gọn khi giữ trong RAM"
               }
             ],
             "correct": [
@@ -1050,19 +1050,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mã hóa nội dung tập tin"
+                "text": "Mã hóa nội dung tập tin để người khác không thể đọc được nó"
               },
               {
                 "key": "B",
-                "text": "Tăng dung lượng đĩa"
+                "text": "Tăng dung lượng khả dụng của đĩa nhờ nén các khối dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Bảo vệ tính nhất quán của hệ thống tập tin sau sự cố; không thay thế sao lưu"
+                "text": "Giữ hệ thống tập tin nhất quán sau sự cố, không thay thế được sao lưu"
               },
               {
                 "key": "D",
-                "text": "Thay thế hoàn toàn việc sao lưu dữ liệu"
+                "text": "Thay thế hoàn toàn việc sao lưu dữ liệu định kỳ của người dùng"
               }
             ],
             "correct": [
@@ -1080,19 +1080,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tên tập tin hoặc thư mục con và liên kết tới bản ghi quản lý của đối tượng"
+                "text": "Tên tập tin hoặc thư mục con và liên kết tới bản ghi quản lý của nó"
               },
               {
                 "key": "B",
-                "text": "Toàn bộ dữ liệu của mọi tập tin"
+                "text": "Toàn bộ nội dung dữ liệu của mọi tập tin nằm trong thư mục"
               },
               {
                 "key": "C",
-                "text": "Chỉ bitmap của vùng trống"
+                "text": "Bitmap ghi lại các khối trống của toàn bộ phân vùng đĩa"
               },
               {
                 "key": "D",
-                "text": "Chỉ quyền truy cập của hệ thống"
+                "text": "Danh sách quyền truy cập của các tiến trình hệ thống"
               }
             ],
             "correct": [
@@ -1114,11 +1114,11 @@
               },
               {
                 "key": "B",
-                "text": "Đường dẫn tương đối không thể dùng dấu \"..\""
+                "text": "Đường dẫn tương đối không dùng được ký hiệu \"..\" để lên thư mục cha"
               },
               {
                 "key": "C",
-                "text": "Hai loại luôn cho kết quả giống nhau"
+                "text": "Hai loại đường dẫn này luôn cho cùng một kết quả ở mọi thư mục hiện tại"
               },
               {
                 "key": "D",
@@ -1140,19 +1140,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không cần thư mục gốc"
+                "text": "Không cần dùng đến thư mục gốc khi tổ chức các tập tin trên đĩa"
               },
               {
                 "key": "B",
-                "text": "Có thể chia sẻ tập tin tự nhiên giữa mọi người dùng"
+                "text": "Có thể chia sẻ tập tin một cách tự nhiên giữa tất cả người dùng"
               },
               {
                 "key": "C",
-                "text": "Hai người dùng có thể dùng cùng tên tập tin vì mỗi người có thư mục riêng"
+                "text": "Hai người dùng đặt trùng tên tập tin được vì mỗi người có thư mục riêng"
               },
               {
                 "key": "D",
-                "text": "Chỉ cần một đường dẫn duy nhất"
+                "text": "Chỉ cần dùng một đường dẫn duy nhất cho mọi tập tin của mọi người dùng"
               }
             ],
             "correct": [
@@ -1230,19 +1230,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Liên kết cứng: dữ liệu còn nếu vẫn có liên kết; liên kết mềm: có thể trở thành liên kết hỏng"
+                "text": "Liên kết cứng: dữ liệu còn nếu còn liên kết; liên kết mềm: có thể hỏng"
               },
               {
                 "key": "B",
-                "text": "Cả hai đều xóa dữ liệu ngay"
+                "text": "Cả hai loại liên kết đều khiến dữ liệu bị xóa ngay lập tức"
               },
               {
                 "key": "C",
-                "text": "Liên kết cứng thành hỏng; liên kết mềm vẫn còn dữ liệu"
+                "text": "Liên kết cứng thành hỏng; liên kết mềm vẫn còn nguyên dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Cả hai đều không bị ảnh hưởng"
+                "text": "Cả hai loại liên kết đều không bị ảnh hưởng gì khi xóa tên gốc"
               }
             ],
             "correct": [
@@ -1260,19 +1260,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Sao lưu hệ thống tập tin"
+                "text": "Sao lưu toàn bộ hệ thống tập tin sang một thiết bị lưu trữ khác"
               },
               {
                 "key": "B",
-                "text": "Xóa hệ thống tập tin cũ"
+                "text": "Xóa hệ thống tập tin cũ để giải phóng chỗ cho hệ thống mới"
               },
               {
                 "key": "C",
-                "text": "Mã hóa toàn bộ đĩa"
+                "text": "Mã hóa toàn bộ nội dung trên đĩa bằng một khóa bí mật duy nhất"
               },
               {
                 "key": "D",
-                "text": "Đưa một hệ thống tập tin khác vào một vị trí trong cây thư mục hiện có, truy cập qua đường dẫn thống nhất"
+                "text": "Gắn một hệ thống tập tin khác vào vị trí trong cây thư mục hiện có"
               }
             ],
             "correct": [
@@ -1290,19 +1290,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cả hai đều cho phép nhiều tiến trình ghi cùng lúc"
+                "text": "Cả hai loại khóa đều cho phép nhiều tiến trình cùng ghi vào tập tin"
               },
               {
                 "key": "B",
-                "text": "Khóa chia sẻ: nhiều tiến trình cùng giữ để đọc; khóa độc quyền: chỉ một tiến trình giữ khi cần ghi"
+                "text": "Chia sẻ: nhiều tiến trình cùng đọc; độc quyền: chỉ một tiến trình giữ để ghi"
               },
               {
                 "key": "C",
-                "text": "Cả hai đều chỉ cho phép một tiến trình"
+                "text": "Cả hai loại khóa đều chỉ cho phép một tiến trình giữ tại mỗi thời điểm"
               },
               {
                 "key": "D",
-                "text": "Khóa chia sẻ dành cho ghi; khóa độc quyền dành cho đọc"
+                "text": "Chia sẻ dành cho thao tác ghi dữ liệu; độc quyền dành cho thao tác đọc"
               }
             ],
             "correct": [
@@ -1320,19 +1320,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai kiểu cấp phát khối trên đĩa"
+                "text": "Hai kiểu cấp phát khối dữ liệu của tập tin trên thiết bị lưu trữ"
               },
               {
                 "key": "B",
-                "text": "Các giao thức chia sẻ thư mục và tập tin qua mạng, làm dữ liệu từ xa trông gần giống dữ liệu cục bộ"
+                "text": "Hai giao thức chia sẻ tập tin qua mạng, giúp dữ liệu từ xa giống cục bộ"
               },
               {
                 "key": "C",
-                "text": "Hai thuật toán thay trang"
+                "text": "Hai thuật toán thay trang dùng trong quản lý bộ nhớ ảo của hệ điều hành"
               },
               {
                 "key": "D",
-                "text": "Hai kiểu mã hóa tập tin"
+                "text": "Hai kiểu mã hóa nội dung tập tin khi lưu xuống thiết bị lưu trữ"
               }
             ],
             "correct": [
@@ -1440,19 +1440,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "ACL gắn với người dùng; capability gắn với tập tin"
+                "text": "ACL gắn với người dùng (tôi làm được gì); capability gắn với tập tin (ai được làm gì)"
               },
               {
                 "key": "B",
-                "text": "ACL gắn với đối tượng (\"ai được làm gì với tập tin này?\"); capability gắn với người dùng/tiến trình (\"tôi làm được gì với đối tượng nào?\")"
+                "text": "ACL gắn với tập tin (ai được làm gì); capability gắn với chủ thể (tôi làm được gì)"
               },
               {
                 "key": "C",
-                "text": "ACL chỉ dùng cho mạng; capability chỉ dùng cho đĩa"
+                "text": "ACL chỉ dùng cho truy cập qua mạng, còn capability chỉ dùng cho truy cập đĩa"
               },
               {
                 "key": "D",
-                "text": "Hai khái niệm giống nhau"
+                "text": "Hai khái niệm này giống nhau, chỉ khác nhau ở cách gọi tên trong tài liệu"
               }
             ],
             "correct": [
@@ -1470,19 +1470,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mã hóa thay thế hoàn toàn phân quyền"
+                "text": "Mã hóa thay thế hoàn toàn cho phân quyền nên không cần dùng phân quyền nữa"
               },
               {
                 "key": "B",
-                "text": "Phân quyền quyết định ai được mở/đọc/sửa/xóa; mã hóa làm nội dung khó đọc nếu không có khóa, kể cả khi dữ liệu thô bị sao chép"
+                "text": "Phân quyền quyết định ai được đọc/sửa/xóa; mã hóa làm nội dung khó đọc khi thiếu khóa"
               },
               {
                 "key": "C",
-                "text": "Phân quyền biến nội dung thành dạng khó đọc; mã hóa quyết định ai được mở"
+                "text": "Phân quyền biến nội dung thành dạng khó đọc; mã hóa quyết định ai được mở tập tin"
               },
               {
                 "key": "D",
-                "text": "Hai khái niệm giống nhau"
+                "text": "Hai khái niệm này giống nhau, chỉ khác nhau ở cách gọi tên trong tài liệu"
               }
             ],
             "correct": [
