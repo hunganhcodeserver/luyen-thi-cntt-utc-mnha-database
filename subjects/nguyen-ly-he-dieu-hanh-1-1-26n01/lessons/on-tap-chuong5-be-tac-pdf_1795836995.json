@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-11-28T03:36:35.479Z",
-  "updatedAt": "2026-11-28T03:36:36.681Z",
+  "updatedAt": "2026-11-30T06:28:17.268Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -30,7 +30,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Một nhóm tiến trình chờ lẫn nhau và không thành viên nào tự tạo được sự kiện giải phóng"
+                "text": "Một nhóm tiến trình chờ lẫn nhau và không ai tự tạo được sự kiện giải phóng"
               },
               {
                 "key": "B",
@@ -38,11 +38,11 @@
               },
               {
                 "key": "C",
-                "text": "Bộ nhớ chính bị đầy hoàn toàn"
+                "text": "Bộ nhớ chính của hệ thống bị lấp đầy và không còn trang trống"
               },
               {
                 "key": "D",
-                "text": "Một tiến trình dùng quá nhiều thời gian CPU"
+                "text": "Một tiến trình dùng quá nhiều thời gian CPU so với các tiến trình khác"
               }
             ],
             "correct": [
@@ -64,15 +64,15 @@
               },
               {
                 "key": "B",
-                "text": "Chờ bình thường, vì P0 sẽ sớm trả băng từ 1"
+                "text": "Chờ bình thường, vì P0 sẽ sớm hoàn thành và trả băng từ 1"
               },
               {
                 "key": "C",
-                "text": "Chết đói, vì một tiến trình bị vượt mặt liên tục"
+                "text": "Chết đói, vì một tiến trình bị vượt mặt liên tục bởi tiến trình khác"
               },
               {
                 "key": "D",
-                "text": "Livelock, vì hai tiến trình vẫn đổi trạng thái hữu ích"
+                "text": "Livelock, vì hai tiến trình vẫn đổi trạng thái hữu ích liên tục"
               }
             ],
             "correct": [
@@ -90,19 +90,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cả một tập tiến trình và quan hệ chờ giữa chúng, không chỉ của một tiến trình đơn lẻ"
+                "text": "Cả một tập tiến trình và quan hệ chờ giữa chúng, không riêng một tiến trình"
               },
               {
                 "key": "B",
-                "text": "Chỉ một tiến trình duy nhất"
+                "text": "Riêng một tiến trình duy nhất đang bị chặn khi chờ tài nguyên"
               },
               {
                 "key": "C",
-                "text": "Chỉ của thuật toán lập lịch CPU"
+                "text": "Riêng thuật toán lập lịch CPU đang được hệ điều hành sử dụng"
               },
               {
                 "key": "D",
-                "text": "Chỉ của thiết bị phần cứng"
+                "text": "Riêng các thiết bị phần cứng được nối vào hệ thống máy tính"
               }
             ],
             "correct": [
@@ -120,19 +120,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ đúng hai thể hiện"
+                "text": "Luôn có đúng hai thể hiện tương đương nhau trong hệ thống"
               },
               {
                 "key": "B",
-                "text": "Một thể hiện hoặc nhiều thể hiện tương đương"
+                "text": "Có thể có một thể hiện hoặc nhiều thể hiện tương đương nhau"
               },
               {
                 "key": "C",
-                "text": "Chỉ đúng một thể hiện"
+                "text": "Chỉ có đúng một thể hiện duy nhất trong toàn hệ thống"
               },
               {
                 "key": "D",
-                "text": "Vô hạn thể hiện"
+                "text": "Số lượng thể hiện vô hạn, luôn đủ cho mọi tiến trình"
               }
             ],
             "correct": [
@@ -180,19 +180,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hai khái niệm hoàn toàn giống nhau"
+                "text": "Hai khái niệm này giống nhau về bản chất, chỉ khác nhau ở thời gian chờ"
               },
               {
                 "key": "B",
-                "text": "Chờ bình thường: tài nguyên sẽ được trả bởi tiến trình vẫn tiến triển; bế tắc: nhóm chờ khép kín không thể tự giải phóng"
+                "text": "Chờ thường: tài nguyên sẽ được trả; bế tắc: nhóm chờ khép kín, không tự giải phóng"
               },
               {
                 "key": "C",
-                "text": "Chờ bình thường không bao giờ kết thúc, bế tắc thì có"
+                "text": "Chờ bình thường kéo dài vô hạn, còn bế tắc thì luôn tự kết thúc sau một lúc"
               },
               {
                 "key": "D",
-                "text": "Chờ bình thường chỉ xảy ra với CPU, bế tắc chỉ với bộ nhớ"
+                "text": "Chờ bình thường chỉ xảy ra với CPU, còn bế tắc chỉ xảy ra với bộ nhớ"
               }
             ],
             "correct": [
@@ -210,19 +210,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Các tiến trình nhường nhau mãi mà không có tiến triển hữu ích"
+                "text": "Các tiến trình cứ nhường nhau liên tục nên không có tiến triển hữu ích nào"
               },
               {
                 "key": "B",
-                "text": "Tiến trình dùng hết bộ nhớ"
+                "text": "Một tiến trình chiếm dụng hết bộ nhớ nên các tiến trình khác không chạy được"
               },
               {
                 "key": "C",
-                "text": "Một nhóm tiến trình chờ khép kín"
+                "text": "Một nhóm tiến trình chờ khép kín, không ai có thể tự giải phóng tài nguyên"
               },
               {
                 "key": "D",
-                "text": "Hệ thống vẫn tiến triển nhưng một tiến trình liên tục bị vượt qua và không nhận được tài nguyên"
+                "text": "Hệ thống vẫn chạy nhưng một tiến trình liên tục bị vượt mặt, không có tài nguyên"
               }
             ],
             "correct": [
@@ -330,19 +330,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tiến trình có thể giành tài nguyên của tiến trình khác"
+                "text": "Một tiến trình có thể giành lấy tài nguyên của tiến trình khác"
               },
               {
                 "key": "B",
-                "text": "Ít nhất một tài nguyên chỉ phục vụ một tiến trình tại một thời điểm"
+                "text": "Có ít nhất một tài nguyên chỉ phục vụ một tiến trình tại một thời điểm"
               },
               {
                 "key": "C",
-                "text": "Các tiến trình chờ theo vòng tròn"
+                "text": "Các tiến trình xếp hàng chờ nhau theo một vòng tròn khép kín"
               },
               {
                 "key": "D",
-                "text": "Mọi tài nguyên đều được chia sẻ tự do"
+                "text": "Mọi tài nguyên trong hệ thống đều có thể được chia sẻ tự do"
               }
             ],
             "correct": [
@@ -360,19 +360,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tiến trình vừa giữ tài nguyên đã cấp, vừa chờ thêm tài nguyên khác"
+                "text": "Tiến trình vừa giữ tài nguyên đã được cấp, vừa chờ thêm tài nguyên khác"
               },
               {
                 "key": "B",
-                "text": "Tiến trình chỉ giữ tài nguyên mà không xin thêm"
+                "text": "Tiến trình chỉ giữ tài nguyên đã có mà không xin thêm tài nguyên nào"
               },
               {
                 "key": "C",
-                "text": "Tiến trình bị hệ thống thu hồi tài nguyên bất kỳ lúc nào"
+                "text": "Tiến trình bị hệ thống thu hồi tài nguyên đang giữ bất kỳ lúc nào"
               },
               {
                 "key": "D",
-                "text": "Tiến trình trả hết tài nguyên trước khi xin mới"
+                "text": "Tiến trình trả hết tài nguyên đang giữ trước khi xin tài nguyên mới"
               }
             ],
             "correct": [
@@ -390,19 +390,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mọi tiến trình đều phải chờ"
+                "text": "Mọi tiến trình trong hệ thống đều phải chờ tài nguyên"
               },
               {
                 "key": "B",
-                "text": "Tài nguyên chỉ được cấp cho tiến trình ưu tiên cao nhất"
+                "text": "Tài nguyên chỉ được cấp cho tiến trình có độ ưu tiên cao nhất"
               },
               {
                 "key": "C",
-                "text": "Tài nguyên không bị hệ thống thu hồi cưỡng bức; chủ sở hữu tự giải phóng"
+                "text": "Tài nguyên không bị thu hồi cưỡng bức; chủ sở hữu tự giải phóng"
               },
               {
                 "key": "D",
-                "text": "Hệ thống có thể lấy lại tài nguyên bất cứ lúc nào"
+                "text": "Hệ thống có thể lấy lại tài nguyên của tiến trình khi cần"
               }
             ],
             "correct": [
@@ -420,15 +420,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Một tiến trình chờ chính nó"
+                "text": "Một tiến trình chờ chính tài nguyên mà nó đang giữ"
               },
               {
                 "key": "B",
-                "text": "Các tiến trình chờ ở hàng đợi sẵn sàng"
+                "text": "Các tiến trình đang xếp hàng chờ ở hàng đợi sẵn sàng"
               },
               {
                 "key": "C",
-                "text": "Các tiến trình lần lượt dùng CPU theo lượt"
+                "text": "Các tiến trình lần lượt sử dụng CPU theo từng lượt"
               },
               {
                 "key": "D",
@@ -450,19 +450,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Bốn điều kiện không liên quan đến bế tắc"
+                "text": "Bốn điều kiện này không có liên quan trực tiếp đến việc xảy ra bế tắc"
               },
               {
                 "key": "B",
-                "text": "Phải làm cả bốn điều kiện sai mới ngăn được bế tắc"
+                "text": "Phải làm cho cả bốn điều kiện cùng sai thì mới có thể ngăn được bế tắc"
               },
               {
                 "key": "C",
-                "text": "Mỗi điều kiện cần nhưng chưa đủ; chỉ cần làm một điều kiện luôn sai thì bế tắc bị ngăn chặn"
+                "text": "Mỗi điều kiện cần nhưng chưa đủ; làm một điều kiện sai là ngăn được bế tắc"
               },
               {
                 "key": "D",
-                "text": "Chỉ cần một điều kiện đúng là chắc chắn có bế tắc"
+                "text": "Chỉ cần một trong bốn điều kiện đúng là chắc chắn xảy ra bế tắc"
               }
             ],
             "correct": [
@@ -480,19 +480,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Hình vuông là tiến trình, hình tròn là tài nguyên"
+                "text": "Hình vuông là tiến trình, hình tròn là tài nguyên, chấm là số thể hiện"
               },
               {
                 "key": "B",
-                "text": "Hình tròn là tài nguyên, hình vuông là CPU"
+                "text": "Hình tròn là tài nguyên, hình vuông là tiến trình, chấm là độ ưu tiên"
               },
               {
                 "key": "C",
-                "text": "Các chấm trong hình tròn là số thể hiện tài nguyên"
+                "text": "Hình tròn là tiến trình, hình vuông là CPU, chấm là số lần yêu cầu"
               },
               {
                 "key": "D",
-                "text": "Hình tròn là tiến trình, hình vuông là tài nguyên, các chấm trong hình vuông là số thể hiện"
+                "text": "Hình tròn là tiến trình, hình vuông là tài nguyên, chấm là số thể hiện"
               }
             ],
             "correct": [
@@ -510,7 +510,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Pi đang chờ một thể hiện của Rj"
+                "text": "Pi đang chờ để được cấp một thể hiện của Rj"
               },
               {
                 "key": "B",
@@ -518,11 +518,11 @@
               },
               {
                 "key": "C",
-                "text": "Pi giải phóng Rj"
+                "text": "Pi vừa giải phóng Rj sau khi dùng xong"
               },
               {
                 "key": "D",
-                "text": "Rj đang chờ Pi"
+                "text": "Rj đang chờ Pi giải phóng tài nguyên khác"
               }
             ],
             "correct": [
@@ -540,19 +540,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Có, vì P1, P2, P3 đều đang chờ"
+                "text": "Có, vì P1, P2, P3 đều đang ở trạng thái chờ"
               },
               {
                 "key": "B",
-                "text": "Không, vì đồ thị không có chu trình"
+                "text": "Không, vì đồ thị này không chứa chu trình nào"
               },
               {
                 "key": "C",
-                "text": "Không thể kết luận"
+                "text": "Không thể kết luận nếu chưa biết số thể hiện"
               },
               {
                 "key": "D",
-                "text": "Có, vì R4 có nhiều thể hiện"
+                "text": "Có, vì tài nguyên R4 có nhiều thể hiện"
               }
             ],
             "correct": [
@@ -600,19 +600,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Có bế tắc, các tiến trình P1, P2, P3 bị bế tắc"
+                "text": "Có bế tắc; các tiến trình P1, P2, P3 đều bị bế tắc"
               },
               {
                 "key": "B",
-                "text": "Chỉ P1 bị bế tắc"
+                "text": "Chỉ P1 bị bế tắc, còn P2 và P3 vẫn chạy được"
               },
               {
                 "key": "C",
-                "text": "Không có bế tắc vì có nhiều thể hiện"
+                "text": "Không có bế tắc vì tài nguyên có nhiều thể hiện"
               },
               {
                 "key": "D",
-                "text": "Chỉ P3 bị bế tắc"
+                "text": "Chỉ P3 bị bế tắc, còn P1 và P2 chạy được"
               }
             ],
             "correct": [
@@ -630,19 +630,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Vì R1 và R2 chỉ có một thể hiện"
+                "text": "Vì cả R1 và R2 đều chỉ có một thể hiện tài nguyên"
               },
               {
                 "key": "B",
-                "text": "Vì P1 không yêu cầu tài nguyên nào"
+                "text": "Vì P1 không còn yêu cầu thêm tài nguyên nào nữa"
               },
               {
                 "key": "C",
-                "text": "Các tiến trình P2 và P4 ngoài chu trình có thể kết thúc và trả tài nguyên"
+                "text": "P2, P4 ngoài chu trình có thể kết thúc và trả tài nguyên"
               },
               {
                 "key": "D",
-                "text": "Vì chu trình luôn đồng nghĩa không bế tắc"
+                "text": "Vì chu trình luôn có nghĩa là hệ thống không bế tắc"
               }
             ],
             "correct": [
@@ -690,19 +690,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Làm cho ít nhất một điều kiện cần không thể xảy ra bằng các quy tắc cấp phát cố định"
+                "text": "Làm cho ít nhất một điều kiện cần không thể xảy ra bằng quy tắc cấp phát"
               },
               {
                 "key": "B",
-                "text": "Giả định bế tắc không xảy ra"
+                "text": "Giả định bế tắc không xảy ra rồi bỏ qua việc xử lý trong hệ thống"
               },
               {
                 "key": "C",
-                "text": "Cho phép bế tắc rồi phát hiện và khắc phục"
+                "text": "Cho phép bế tắc xảy ra, sau đó phát hiện và khắc phục hậu quả"
               },
               {
                 "key": "D",
-                "text": "Chỉ cấp phát khi trạng thái sau cấp phát vẫn an toàn dựa trên nhu cầu cực đại"
+                "text": "Chỉ cấp phát khi trạng thái sau cấp phát vẫn an toàn theo nhu cầu cực đại"
               }
             ],
             "correct": [
@@ -720,19 +720,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Giữ và chờ; áp dụng cho máy in"
+                "text": "Giữ và chờ; áp dụng được cho máy in và các thiết bị ngoại vi"
               },
               {
                 "key": "B",
-                "text": "Độc quyền truy xuất; áp dụng cho dữ liệu bất biến, tệp chỉ đọc, thư viện dùng chung"
+                "text": "Độc quyền truy xuất; áp dụng cho tệp chỉ đọc, thư viện dùng chung"
               },
               {
                 "key": "C",
-                "text": "Không chiếm đoạt; áp dụng cho khóa ghi"
+                "text": "Không chiếm đoạt; áp dụng cho khóa ghi và các tài nguyên độc quyền"
               },
               {
                 "key": "D",
-                "text": "Chờ vòng tròn; áp dụng cho mọi tài nguyên"
+                "text": "Chờ vòng tròn; áp dụng cho mọi loại tài nguyên trong hệ thống"
               }
             ],
             "correct": [
@@ -750,19 +750,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không chiếm đoạt; cần rollback"
+                "text": "Không chiếm đoạt; cần rollback và khôi phục trạng thái của tiến trình"
               },
               {
                 "key": "B",
-                "text": "Giữ và chờ; tài nguyên bị giữ lâu chưa dùng, hiệu suất thấp và có thể dẫn tới chết đói"
+                "text": "Giữ và chờ; tài nguyên bị giữ lâu chưa dùng, hiệu suất thấp, có thể chết đói"
               },
               {
                 "key": "C",
-                "text": "Độc quyền; không áp dụng cho máy in"
+                "text": "Độc quyền; nhược điểm là không áp dụng được cho máy in và thiết bị chia sẻ"
               },
               {
                 "key": "D",
-                "text": "Chờ vòng tròn; làm mã phức tạp"
+                "text": "Chờ vòng tròn; nhược điểm là làm cho mã chương trình phức tạp hơn nhiều"
               }
             ],
             "correct": [
@@ -870,7 +870,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mỗi tài nguyên chỉ có đúng một thể hiện"
+                "text": "Mỗi loại tài nguyên chỉ có đúng một thể hiện trong hệ thống"
               },
               {
                 "key": "B",
@@ -878,11 +878,11 @@
               },
               {
                 "key": "C",
-                "text": "Hệ thống không có tiến trình nào chờ"
+                "text": "Hệ thống không có bất kỳ tiến trình nào đang ở trạng thái chờ"
               },
               {
                 "key": "D",
-                "text": "Không có tiến trình nào giữ tài nguyên"
+                "text": "Không có tiến trình nào đang giữ bất kỳ tài nguyên nào cả"
               }
             ],
             "correct": [
@@ -900,19 +900,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Mọi trạng thái không an toàn đều là bế tắc"
+                "text": "Mọi trạng thái không an toàn đều chắc chắn là trạng thái bế tắc"
               },
               {
                 "key": "B",
-                "text": "Trạng thái an toàn có thể là bế tắc"
+                "text": "Một trạng thái an toàn vẫn có thể đồng thời là trạng thái bế tắc"
               },
               {
                 "key": "C",
-                "text": "Ba trạng thái hoàn toàn giống nhau"
+                "text": "Ba loại trạng thái này có cùng ý nghĩa, luôn trùng nhau hoàn toàn"
               },
               {
                 "key": "D",
-                "text": "Mọi trạng thái bế tắc đều không an toàn, nhưng trạng thái không an toàn có thể chưa bế tắc"
+                "text": "Mọi trạng thái bế tắc đều không an toàn, nhưng ngược lại thì chưa chắc"
               }
             ],
             "correct": [
@@ -990,19 +990,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Không an toàn, vì chỉ P1 hoàn thành được; P0 cần 5 và P2 cần 6 đều vượt số rỗi"
+                "text": "Không an toàn, vì chỉ P1 hoàn thành được; P0 cần 5, P2 cần 6 đều vượt số rỗi"
               },
               {
                 "key": "B",
-                "text": "An toàn với chuỗi ⟨P0, P1, P2⟩"
+                "text": "An toàn với chuỗi ⟨P0, P1, P2⟩ vì mỗi tiến trình lần lượt đều đủ tài nguyên"
               },
               {
                 "key": "C",
-                "text": "Bế tắc hoàn toàn ngay lập tức"
+                "text": "Bế tắc hoàn toàn ngay lập tức vì hệ thống không còn tài nguyên rỗi nào"
               },
               {
                 "key": "D",
-                "text": "An toàn với chuỗi ⟨P1, P0, P2⟩"
+                "text": "An toàn với chuỗi ⟨P1, P0, P2⟩ vì P1 hoàn thành trước rồi trả lại băng từ"
               }
             ],
             "correct": [
@@ -1024,15 +1024,15 @@
               },
               {
                 "key": "B",
-                "text": "Cạnh liền Pi → Rj"
+                "text": "Cạnh liền Pi → Rj, cho biết Pi đang yêu cầu tài nguyên Rj ngay"
               },
               {
                 "key": "C",
-                "text": "Hình vuông có chấm bên trong"
+                "text": "Hình vuông có chấm bên trong, biểu diễn số thể hiện của tài nguyên"
               },
               {
                 "key": "D",
-                "text": "Cạnh liền Rj → Pi"
+                "text": "Cạnh liền Rj → Pi, cho biết Rj đã được cấp phát hoàn toàn cho Pi"
               }
             ],
             "correct": [
@@ -1050,11 +1050,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Tài nguyên đang rỗi, bất kể chu trình"
+                "text": "Tài nguyên đang rỗi, không cần xét đến chu trình trong đồ thị"
               },
               {
                 "key": "B",
-                "text": "Đồ thị có chu trình"
+                "text": "Đồ thị sau khi thêm cạnh yêu cầu có chứa chu trình"
               },
               {
                 "key": "C",
@@ -1062,7 +1062,7 @@
               },
               {
                 "key": "D",
-                "text": "Tiến trình có độ ưu tiên cao nhất"
+                "text": "Tiến trình đưa ra yêu cầu có độ ưu tiên cao nhất hệ thống"
               }
             ],
             "correct": [
@@ -1170,11 +1170,11 @@
             "options": [
               {
                 "key": "A",
-                "text": "Đặt Work = 0 và Finish = true"
+                "text": "Đặt Work = 0 và đặt Finish = true cho mọi tiến trình"
               },
               {
                 "key": "B",
-                "text": "Đặt Work = Max"
+                "text": "Đặt Work = Max rồi đánh dấu mọi tiến trình là chưa hoàn thành"
               },
               {
                 "key": "C",
@@ -1182,7 +1182,7 @@
               },
               {
                 "key": "D",
-                "text": "Chọn tiến trình có Need lớn nhất"
+                "text": "Chọn tiến trình có Need lớn nhất để thử cho chạy trước"
               }
             ],
             "correct": [
@@ -1230,19 +1230,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chạy Safety, rồi kiểm tra Need, rồi kiểm tra Available"
+                "text": "Chạy Safety trước, rồi mới kiểm tra Need, sau cùng là kiểm tra Available"
               },
               {
                 "key": "B",
-                "text": "Request > Available thì không hợp lệ; Request > Need thì chờ; cấp thật ngay"
+                "text": "Request > Available: không hợp lệ; Request > Need: chờ; sau đó cấp thật ngay"
               },
               {
                 "key": "C",
-                "text": "Cấp thử rồi kiểm tra Max"
+                "text": "Cấp thử trước, rồi kiểm tra Max, sau đó mới kiểm tra Available và Need"
               },
               {
                 "key": "D",
-                "text": "Request > Need thì không hợp lệ; Request > Available thì chờ; cấp thử rồi chạy Safety"
+                "text": "Request > Need: không hợp lệ; Request > Available: chờ; cấp thử rồi chạy Safety"
               }
             ],
             "correct": [
@@ -1260,15 +1260,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cho chờ, vì Request > Available"
+                "text": "Cho chờ, vì Request lớn hơn lượng Available hiện có của hệ thống"
               },
               {
                 "key": "B",
-                "text": "Cho chờ, vì sau cấp thử trạng thái không an toàn"
+                "text": "Cho chờ, vì sau cấp thử trạng thái trở thành không an toàn"
               },
               {
                 "key": "C",
-                "text": "Từ chối, vì Request > Need"
+                "text": "Từ chối, vì Request lớn hơn Need còn lại của tiến trình P1"
               },
               {
                 "key": "D",
@@ -1290,15 +1290,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Từ chối vì Request > Need"
+                "text": "Từ chối, vì Request lớn hơn Need còn lại của P4"
               },
               {
                 "key": "B",
-                "text": "Cấp ngay vì Available còn dư"
+                "text": "Cấp ngay, vì Available còn dư so với yêu cầu"
               },
               {
                 "key": "C",
-                "text": "Cấp ngay, vì (3,3,0) ≤ (3,3,2)"
+                "text": "Cấp ngay, vì (3,3,0) ≤ (3,3,2) nên đủ tài nguyên"
               },
               {
                 "key": "D",
@@ -1320,19 +1320,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Thêm nút tài nguyên vào đồ thị"
+                "text": "Thêm các nút tài nguyên vào đồ thị để biểu diễn yêu cầu"
               },
               {
                 "key": "B",
-                "text": "Dùng hình vuông cho tiến trình"
+                "text": "Dùng hình vuông thay cho hình tròn để biểu diễn các tiến trình"
               },
               {
                 "key": "C",
-                "text": "Bỏ các nút tài nguyên, chỉ còn nút tiến trình với cạnh Pi → Pj"
+                "text": "Bỏ các nút tài nguyên, chỉ giữ nút tiến trình với cạnh Pi → Pj"
               },
               {
                 "key": "D",
-                "text": "Chỉ dùng cạnh claim nét đứt"
+                "text": "Chỉ dùng cạnh claim nét đứt để biểu diễn quan hệ chờ"
               }
             ],
             "correct": [
@@ -1350,15 +1350,15 @@
             "options": [
               {
                 "key": "A",
-                "text": "Detection không dùng Available"
+                "text": "Detection không sử dụng vector Available trong quá trình kiểm tra"
               },
               {
                 "key": "B",
-                "text": "Detection chỉ hoạt động khi mỗi loại có một thể hiện"
+                "text": "Detection chỉ hoạt động khi mỗi loại tài nguyên có một thể hiện"
               },
               {
                 "key": "C",
-                "text": "Detection dùng Max và Need, Banker dùng Request"
+                "text": "Detection dùng Max và Need, còn Banker dùng Request hiện tại"
               },
               {
                 "key": "D",
@@ -1410,19 +1410,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Dừng tất cả: nhanh, chắc chắn nhưng mất nhiều công việc; dừng từng tiến trình: ít thiệt hại hơn nhưng phải chạy Detection nhiều lần"
+                "text": "Dừng tất cả: nhanh, chắc chắn nhưng mất nhiều việc; dừng từng tiến trình: ít thiệt hại nhưng phải chạy Detection nhiều lần"
               },
               {
                 "key": "B",
-                "text": "Hai cách giống nhau"
+                "text": "Hai cách giống nhau về chi phí và hiệu quả, chỉ khác nhau ở thứ tự dừng các tiến trình để khắc phục"
               },
               {
                 "key": "C",
-                "text": "Dừng tất cả: ít thiệt hại; dừng từng tiến trình: chắc chắn hơn"
+                "text": "Dừng tất cả: ít thiệt hại hơn; dừng từng tiến trình: chắc chắn phá được bế tắc hơn và nhanh hơn"
               },
               {
                 "key": "D",
-                "text": "Chỉ dừng từng tiến trình mới phá được bế tắc"
+                "text": "Chỉ có cách dừng từng tiến trình mới phá được bế tắc, còn dừng tất cả thì không hiệu quả"
               }
             ],
             "correct": [
@@ -1440,19 +1440,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ thời điểm tạo tiến trình"
+                "text": "Thời điểm tạo ra tiến trình và tổng thời gian đã chạy đến nay"
               },
               {
                 "key": "B",
-                "text": "Chỉ kích thước tệp thực thi"
+                "text": "Kích thước tệp thực thi và dung lượng bộ nhớ mà tiến trình dùng"
               },
               {
                 "key": "C",
-                "text": "Ưu tiên và loại tiến trình, tiến độ, tài nguyên đang giữ, ảnh hưởng dây chuyền"
+                "text": "Độ ưu tiên, tiến độ, tài nguyên đang giữ và ảnh hưởng dây chuyền"
               },
               {
                 "key": "D",
-                "text": "Chỉ tên của tiến trình"
+                "text": "Tên tiến trình và tên người dùng đang sở hữu tiến trình đó"
               }
             ],
             "correct": [
@@ -1470,19 +1470,19 @@
             "options": [
               {
                 "key": "A",
-                "text": "Luôn chọn tiến trình có chi phí thấp nhất"
+                "text": "Chọn tiến trình có chi phí thấp nhất mỗi lần xảy ra bế tắc trong hệ"
               },
               {
                 "key": "B",
-                "text": "Luôn chọn cùng một tiến trình"
+                "text": "Chọn đúng một tiến trình làm nạn nhân ở mọi lần phát hiện bế tắc"
               },
               {
                 "key": "C",
-                "text": "Tính cả lịch sử, tăng chi phí nạn nhân theo số lần bị chọn và giới hạn số lần rollback"
+                "text": "Tính cả lịch sử, tăng chi phí theo số lần bị chọn, giới hạn số lần rollback"
               },
               {
                 "key": "D",
-                "text": "Không bao giờ rollback"
+                "text": "Cấm việc rollback đối với các tiến trình bị chọn làm nạn nhân"
               }
             ],
             "correct": [
@@ -1500,7 +1500,7 @@
             "options": [
               {
                 "key": "A",
-                "text": "Cấp thêm tài nguyên mới cho nạn nhân"
+                "text": "Cấp thêm tài nguyên mới cho nạn nhân sau khi bị lấy lại"
               },
               {
                 "key": "B",
@@ -1508,11 +1508,11 @@
               },
               {
                 "key": "C",
-                "text": "Bỏ qua trạng thái của nạn nhân"
+                "text": "Bỏ qua trạng thái hiện tại của nạn nhân khi lấy tài nguyên"
               },
               {
                 "key": "D",
-                "text": "Tắt toàn bộ hệ thống"
+                "text": "Tắt toàn bộ hệ thống rồi khởi động lại mọi tiến trình từ đầu"
               }
             ],
             "correct": [
