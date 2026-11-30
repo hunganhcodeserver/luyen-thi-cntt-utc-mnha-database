@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T03:39:36.790Z",
-  "total": 58,
+  "updatedAt": "2026-11-30T05:59:03.980Z",
+  "total": 59,
   "logs": [
     {
       "id": "6ac45a48c3fe67bf29ff941c",
@@ -1174,6 +1174,26 @@
       "ipAddress": "14.0.22.192",
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "createdAt": "2026-11-29T03:39:36.669Z"
+    },
+    {
+      "id": "6b0d10a764e7ade66db5e205",
+      "actor": "6ab3d694415010bf620349e5",
+      "action": "update_quiz",
+      "entity": "Lesson",
+      "entityId": "ac3c83285dc81ae525f00665",
+      "description": "",
+      "metadata": {
+        "title": "Ôn tập Chuong4_Tuong_tranh_va_dong_bo",
+        "duration": 75,
+        "counts": {
+          "mcq": 50,
+          "tf": 0,
+          "fill": 0
+        }
+      },
+      "ipAddress": "116.96.47.185",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-11-30T05:59:03.846Z"
     }
   ]
 }
