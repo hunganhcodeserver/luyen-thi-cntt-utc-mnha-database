@@ -1,0 +1,2284 @@
+{
+  "type": "quiz",
+  "lessonId": "6b0f9df151d60a16b126e8c6",
+  "title": "(Remake1) Ôn tập C4. Memory (1)",
+  "slug": "remake1-on-tap-c4-memory-1",
+  "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
+  "duration": 75,
+  "promptId": null,
+  "analysisAiKeyIds": [],
+  "isPublished": true,
+  "visibility": "public",
+  "allowedUserIds": [],
+  "allowedGroupIds": [],
+  "isDeleted": false,
+  "createdBy": {
+    "id": "6ab3d694415010bf620349e5",
+    "name": "Mai Ngọc Hùng Anh",
+    "email": "hunganh.okokok.0@gmail.com"
+  },
+  "createdAt": "2026-12-02T04:26:25.842Z",
+  "updatedAt": "2026-12-02T04:26:25.842Z",
+  "contentHtml": null,
+  "quiz": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.1333,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Đối với bộ nhớ ROM, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có tất cả 5 loại ROM"
+              },
+              {
+                "key": "B",
+                "text": "Là loại bộ nhớ khả biến"
+              },
+              {
+                "key": "C",
+                "text": "Là nơi chứa các chương trình hệ thống (BIOS)"
+              },
+              {
+                "key": "D",
+                "text": "Là nơi chứa các vi chương trình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 7,
+            "text": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có thể dùng điện để xoá PROM"
+              },
+              {
+                "key": "B",
+                "text": "PROM là loại ROM có thể xoá và ghi lại nhiều lần"
+              },
+              {
+                "key": "C",
+                "text": "EPROM là loại ROM có thể xoá và ghi lại nhiều lần"
+              },
+              {
+                "key": "D",
+                "text": "Có thể dùng điện để xoá EPROM"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 13,
+            "text": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là loại bộ nhớ không khả biến"
+              },
+              {
+                "key": "B",
+                "text": "Là nơi lưu giữ thông tin tạm thời"
+              },
+              {
+                "key": "C",
+                "text": "Có hai loại RAM"
+              },
+              {
+                "key": "D",
+                "text": "Là bộ nhớ đọc/ghi tuỳ ý"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 19,
+            "text": "Đối với bộ nhớ RAM, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là loại bộ nhớ không khả biến"
+              },
+              {
+                "key": "B",
+                "text": "RAM là viết tắt của: Read Access Memory"
+              },
+              {
+                "key": "C",
+                "text": "SRAM được chế tạo từ các tụ điện"
+              },
+              {
+                "key": "D",
+                "text": "Là nơi lưu giữ thông tin mà máy tính đang xử lý"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 25,
+            "text": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Được chế tạo từ mạch lật"
+              },
+              {
+                "key": "B",
+                "text": "Được chế tạo từ transistor"
+              },
+              {
+                "key": "C",
+                "text": "Được chế tạo từ diode"
+              },
+              {
+                "key": "D",
+                "text": "Cả b và c"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 31,
+            "text": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "DRAM được chế tạo từ mạch lật"
+              },
+              {
+                "key": "B",
+                "text": "DRAM được chế tạo từ tụ điện"
+              },
+              {
+                "key": "C",
+                "text": "SRAM được chế tạo từ mạch lật"
+              },
+              {
+                "key": "D",
+                "text": "SRAM không cần phải làm tươi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 37,
+            "text": "Cho chip nhớ SRAM có dung lượng 64K x 4 bit, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Các đường địa chỉ là: A₀ -> A₁₅"
+              },
+              {
+                "key": "B",
+                "text": "Các đường địa chỉ là: D₀ -> D₁₅"
+              },
+              {
+                "key": "C",
+                "text": "Các đường dữ liệu là: A₀ -> A₃"
+              },
+              {
+                "key": "D",
+                "text": "Các đường dữ liệu là: D₁ -> D₈"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 43,
+            "text": "Cho chip nhớ SRAM có dung lượng 16K x 8 bit, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có 14 đường địa chỉ"
+              },
+              {
+                "key": "B",
+                "text": "Có 8 đường dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Các đường địa chỉ là: A₀ -> A₁₃"
+              },
+              {
+                "key": "D",
+                "text": "Các đường địa chỉ là: A₀ -> A₁₄"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 49,
+            "text": "Cho chip nhớ SRAM có các tín hiệu: A₀ -> A₁₃, D₀ -> D₁₅, RD, WE. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dung lượng của chip là: 16K x 16 bit"
+              },
+              {
+                "key": "B",
+                "text": "WE là tín hiệu điều khiển ghi dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "RD là tín hiệu điều khiển ghi dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "RD là tín hiệu điều khiển đọc dữ liệu"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 55,
+            "text": "Cho chip nhớ DRAM có các tín hiệu: A₀ -> A₇, D₀ -> D₇, RD, WE. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dung lượng của chip là: 64K x 8 bit"
+              },
+              {
+                "key": "B",
+                "text": "Dung lượng của chip là: 8K x 8 bit"
+              },
+              {
+                "key": "C",
+                "text": "RD là tín hiệu điều khiển ghi dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "WE là tín hiệu điều khiển đọc dữ liệu"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 61,
+            "text": "Xét về chức năng, hệ thống nhớ máy tính có thể có ở:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bên trong bộ xử lý, RAM, đĩa từ"
+              },
+              {
+                "key": "B",
+                "text": "Các thanh ghi, bộ nhớ trong, CD-ROM"
+              },
+              {
+                "key": "C",
+                "text": "Các thanh ghi, ROM, băng từ"
+              },
+              {
+                "key": "D",
+                "text": "Các thanh ghi, bộ nhớ trong, bộ nhớ ngoài"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 67,
+            "text": "Đối với bộ nhớ cache, xét nguyên lý định vị về thời gian, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thông tin vừa truy nhập thì xác suất bé là sau đó nó sẽ được truy nhập lại"
+              },
+              {
+                "key": "B",
+                "text": "Thông tin vừa truy nhập thì xác suất lớn là sau đó nó sẽ được truy nhập lại"
+              },
+              {
+                "key": "C",
+                "text": "Thông tin vừa truy nhập thì sau đó chắc chắn nó sẽ không được truy nhập lại"
+              },
+              {
+                "key": "D",
+                "text": "Thông tin vừa truy nhập thì chắc chắn là sau đó nó được truy nhập lại"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 73,
+            "text": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mức thanh ghi là mức trao đổi nhanh nhất"
+              },
+              {
+                "key": "B",
+                "text": "Mức thanh ghi là mức trao đổi chậm nhất"
+              },
+              {
+                "key": "C",
+                "text": "Mức cache được chia thành hai mức"
+              },
+              {
+                "key": "D",
+                "text": "Mức cache là mức gần thanh ghi nhất"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 79,
+            "text": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Từ bộ nhớ cache đến bộ nhớ ngoài, tốc độ nhanh dần"
+              },
+              {
+                "key": "B",
+                "text": "Từ thanh ghi đến bộ xử lý, tốc độ tăng dần"
+              },
+              {
+                "key": "C",
+                "text": "Từ bộ nhớ ngoài đến thanh ghi, dung lượng giảm dần"
+              },
+              {
+                "key": "D",
+                "text": "Từ bộ nhớ trong đến bộ nhớ cache, tần suất truy nhập giảm dần"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 85,
+            "text": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185520952.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "SRAM 4K x 8 bit"
+              },
+              {
+                "key": "B",
+                "text": "DRAM 4 K x 8 bit"
+              },
+              {
+                "key": "C",
+                "text": "SRAM 2K x 8 bit"
+              },
+              {
+                "key": "D",
+                "text": "DRAM 2 K x 8 bit"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 92,
+            "text": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185537817.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "SRAM 8K x 16 bit"
+              },
+              {
+                "key": "B",
+                "text": "DRAM 8K x 16 bit"
+              },
+              {
+                "key": "C",
+                "text": "SRAM 64M x 16 bit"
+              },
+              {
+                "key": "D",
+                "text": "DRAM 64M x 16 bit"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 99,
+            "text": "Đối với bộ nhớ chính (BNC) máy tính, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Việc đánh địa chỉ cho BNC tuỳ thuộc vào từng hệ điều hành"
+              },
+              {
+                "key": "B",
+                "text": "BNC do bộ xử lý đánh địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Có những loại máy tính không có BNC"
+              },
+              {
+                "key": "D",
+                "text": "Các ngăn nhớ không tổ chức theo byte"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 105,
+            "text": "Đối với bộ nhớ cache, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cache có thể được đặt trên cùng chip với CPU"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ chính có tốc độ nhanh hơn cache"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ cache được đặt giữa bộ nhớ chính và bộ nhớ ngoài"
+              },
+              {
+                "key": "D",
+                "text": "Cache không được đặt trên cùng chip với CPU"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 111,
+            "text": "Khi CPU truy nhập cache, có hai khả năng sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trượt cache, trúng cache"
+              },
+              {
+                "key": "B",
+                "text": "Sai cache, đúng cache"
+              },
+              {
+                "key": "C",
+                "text": "Trên cache, dưới cache"
+              },
+              {
+                "key": "D",
+                "text": "Trong cache, ngoài cache"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 117,
+            "text": "Cache hoạt động nhờ vào nguyên lý:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nguyên lý hoạt động của máy tính"
+              },
+              {
+                "key": "B",
+                "text": "Nguyên lý điều khiển ghi dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Nguyên lý điều khiển đọc dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Nguyên lý định vị tham số bộ nhớ"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 123,
+            "text": "Trong sự trao đổi giữa cache và bộ nhớ chính, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ chính chia thành các block nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Cache chia thành các line nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ chính chia thành các line nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Kích thước line bằng kích thước block"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 129,
+            "text": "Xét bộ nhớ cache, mỗi line được gắn thêm Tag là để:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Xác định block nào của bộ nhớ chính đang ở trong line"
+              },
+              {
+                "key": "B",
+                "text": "Xác định cache có dung lượng bao nhiêu"
+              },
+              {
+                "key": "C",
+                "text": "Xác định line có dung lượng bao nhiêu"
+              },
+              {
+                "key": "D",
+                "text": "Xác định cache có bao nhiêu line"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 135,
+            "text": "Xét bộ nhớ cache, có các kỹ thuật ánh xạ địa chỉ sau đây:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trực tiếp, liên kết hoàn toàn, liên kết tập hợp"
+              },
+              {
+                "key": "B",
+                "text": "Liên kết hoàn toàn, liên kết phụ thuộc, gián tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Liên kết tập hợp, liên kết phần tử, gián tiếp"
+              },
+              {
+                "key": "D",
+                "text": "Trực tiếp, liên kết phần tử, liên kết gián đoạn"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 141,
+            "text": "Đối với bộ nhớ cache, xét nguyên lý định vị về không gian, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mục thông tin vừa truy nhập thì xác suất lớn là sau đó các mục lân cận được truy nhập"
+              },
+              {
+                "key": "B",
+                "text": "Mục thông tin vừa truy nhập thì xác suất bé là sau đó các mục lân cận được truy nhập"
+              },
+              {
+                "key": "C",
+                "text": "Mục thông tin vừa truy nhập thì chắc chắn là sau đó các mục lân cận được truy nhập"
+              },
+              {
+                "key": "D",
+                "text": "Thông tin vừa truy nhập thì chắc chắn là sau đó các mục lân cận không được truy nhập"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 147,
+            "text": "Trong kỹ thuật ánh xạ trực tiếp, các trường địa chỉ là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tag + Word + Line"
+              },
+              {
+                "key": "B",
+                "text": "Tag + Word"
+              },
+              {
+                "key": "C",
+                "text": "Tag + Line + Word"
+              },
+              {
+                "key": "D",
+                "text": "Tag + Line"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 153,
+            "text": "Trong kỹ thuật ánh xạ liên kết tập hợp, các trường địa chỉ là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tag + Word + Set"
+              },
+              {
+                "key": "B",
+                "text": "Tag + Word"
+              },
+              {
+                "key": "C",
+                "text": "Tag + Set + Word"
+              },
+              {
+                "key": "D",
+                "text": "Tag + Set"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 159,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 8KB, line: 8 byte, độ dài ngăn nhớ: 1 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "12 + 10 + 5"
+              },
+              {
+                "key": "B",
+                "text": "13 + 10 + 4"
+              },
+              {
+                "key": "C",
+                "text": "14 + 11 + 2"
+              },
+              {
+                "key": "D",
+                "text": "14 + 10 + 3"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 165,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 64 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "11 + 11 + 5"
+              },
+              {
+                "key": "B",
+                "text": "12 + 11 + 4"
+              },
+              {
+                "key": "C",
+                "text": "12 + 12 + 3"
+              },
+              {
+                "key": "D",
+                "text": "11 + 12 + 4"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 171,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ liên kết hoàn toàn, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "13 + 11 + 2"
+              },
+              {
+                "key": "B",
+                "text": "12 + 12 + 2"
+              },
+              {
+                "key": "C",
+                "text": "24 + 4"
+              },
+              {
+                "key": "D",
+                "text": "24 + 2"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 177,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 1 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "13 + 10 + 4"
+              },
+              {
+                "key": "B",
+                "text": "13 + 9 + 5"
+              },
+              {
+                "key": "C",
+                "text": "14 + 9 + 4"
+              },
+              {
+                "key": "D",
+                "text": "14 + 10 + 4"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 183,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 32 byte, độ dài ngăn nhớ: 2 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "12 + 12 + 4"
+              },
+              {
+                "key": "B",
+                "text": "13 + 11 + 4"
+              },
+              {
+                "key": "C",
+                "text": "14 + 10 + 4"
+              },
+              {
+                "key": "D",
+                "text": "13 + 9 + 6"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 189,
+            "text": "Xét kỹ thuật ánh xạ trực tiếp khi truy nhập cache, thứ tự tìm block trong cache được thực hiện dựa theo các trường trong địa chỉ do CPU phát ra như sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Line -> Tag -> Word"
+              },
+              {
+                "key": "B",
+                "text": "Line -> Word -> Tag"
+              },
+              {
+                "key": "C",
+                "text": "Tag -> Line -> Word"
+              },
+              {
+                "key": "D",
+                "text": "Tag -> Word -> Line"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 195,
+            "text": "Đối với bộ nhớ cache, xét kỹ thuật ánh xạ liên kết tập hợp, thứ tự tìm block trong cache được thực hiện dựa theo các giá trị trong địa chỉ do CPU phát ra như sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Word -> Set -> Tag"
+              },
+              {
+                "key": "B",
+                "text": "Set -> Word -> Tag"
+              },
+              {
+                "key": "C",
+                "text": "Set -> Tag -> Word"
+              },
+              {
+                "key": "D",
+                "text": "Word -> Tag -> Set"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 201,
+            "text": "Đối với bộ nhớ cache, các thuật toán thay thế dữ liệu là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ngẫu nhiên, FIFO, LRU, LFU"
+              },
+              {
+                "key": "B",
+                "text": "Ngẫu nhiên, LIFO, LRU, LFU"
+              },
+              {
+                "key": "C",
+                "text": "Ngẫu nhiên, FIFO, LFU, LTU"
+              },
+              {
+                "key": "D",
+                "text": "Ngẫu nhiên, LIFO, LTU, LVU"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 207,
+            "text": "Đối với các phương pháp ghi dữ liệu vào cache, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Write through: ghi đồng thời vào cả cache và bộ nhớ chính"
+              },
+              {
+                "key": "B",
+                "text": "Write back: chỉ ghi vào cache, khi block tương ứng bị thay thế thì mới ghi vào bộ nhớ chính"
+              },
+              {
+                "key": "C",
+                "text": "Cả a và b đều sai"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 213,
+            "text": "Trong kỹ thuật ánh xạ liên kết hoàn toàn, các trường địa chỉ là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tag + Word + Line"
+              },
+              {
+                "key": "B",
+                "text": "Tag + Word"
+              },
+              {
+                "key": "C",
+                "text": "Tag + Line + Word"
+              },
+              {
+                "key": "D",
+                "text": "Tag + Line"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 219,
+            "text": "Với chip nhớ SRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "2^m x n bit"
+              },
+              {
+                "key": "B",
+                "text": "2^n x m bit"
+              },
+              {
+                "key": "C",
+                "text": "2^m x n byte"
+              },
+              {
+                "key": "D",
+                "text": "2^n x m byte"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 225,
+            "text": "Với chip nhớ DRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "2^(2m) x n bit"
+              },
+              {
+                "key": "B",
+                "text": "2^(2n) x m bit"
+              },
+              {
+                "key": "C",
+                "text": "2^(2m) x n byte"
+              },
+              {
+                "key": "D",
+                "text": "2^(2n) x m byte"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 231,
+            "text": "Mode địa chỉ của máy tính có tất cả:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "9 mode địa chỉ"
+              },
+              {
+                "key": "B",
+                "text": "8 mode địa chỉ"
+              },
+              {
+                "key": "C",
+                "text": "7 mode địa chỉ"
+              },
+              {
+                "key": "D",
+                "text": "6 mode địa chỉ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 237,
+            "text": "Mode địa chỉ tức thì là mode không có đặc điểm sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là một phần của lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nằm ngay trong trường địa chỉ"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng có thể là toán hạng nguồn hoặc đích"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng chỉ có thể là toán hạng nguồn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 243,
+            "text": "Cho lệnh assembly: ADD BX, 10. Toán hạng nguồn thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Mode địa chỉ gián tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Không tồn tại lệnh"
+              },
+              {
+                "key": "D",
+                "text": "Mode địa chỉ tức thì"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 249,
+            "text": "Cho lệnh assembly: SUB 100, CX. Toán hạng nguồn thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Mode địa chỉ hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Mode địa chỉ tức thì"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 255,
+            "text": "Mode địa chỉ trực tiếp là mode mà toán hạng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Một ngăn nhớ có địa chỉ ở ngăn nhớ khác"
+              },
+              {
+                "key": "C",
+                "text": "Một thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 261,
+            "text": "Cho lệnh assembly: MOV DX, [20]. Toán hạng nguồn thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Mode địa chỉ hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Mode địa chỉ tức thì"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 267,
+            "text": "Mode địa chỉ gián tiếp là mode mà toán hạng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Một ngăn nhớ có địa chỉ nằm trong ngăn nhớ khác"
+              },
+              {
+                "key": "C",
+                "text": "Một thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 273,
+            "text": "Mode địa chỉ thanh ghi là mode mà toán hạng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nội dung của ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Nội dung của ngăn nhớ có địa chỉ nằm trong ngăn nhớ khác"
+              },
+              {
+                "key": "C",
+                "text": "Nội dung của thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Nội dung của ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 279,
+            "text": "Cho lệnh assembly: SUB CX, [90]. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng đích là mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn là mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng nguồn là một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng nguồn là mode gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 285,
+            "text": "Đối với mode địa chỉ gián tiếp qua thanh ghi, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là một thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng là nội dung một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi tham gia gọi là thanh ghi con trỏ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 291,
+            "text": "Đối với mode địa chỉ dịch chuyển, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là sự kết hợp: mode gián tiếp qua thanh ghi và mode tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Có sự tham gia của mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Địa chỉ toán hạng gồm: nội dung thanh ghi + hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Có sự tham gia của mode địa chỉ gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 297,
+            "text": "Cho lệnh assembly: SUB AX, [CX] + 50. Mode địa chỉ của toán hạng nguồn là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dịch chuyển"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          },
+          {
+            "startLine": 303,
+            "text": "Mode địa chỉ ngăn xếp là mode:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng được ngầm hiểu"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là ngăn nhớ đỉnh ngăn xếp"
+              },
+              {
+                "key": "C",
+                "text": "Cả a và b đều sai"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-51",
+            "clusterId": null
+          },
+          {
+            "startLine": 309,
+            "text": "Cho lệnh assembly: POP BX. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đây là mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Đây là mode địa chỉ gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Đây là mode địa chỉ ngăn xếp"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-52",
+            "clusterId": null
+          },
+          {
+            "startLine": 315,
+            "text": "Mode địa chỉ tức thì là mode:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là hằng số nằm ngay trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là hằng số nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng là hằng số nằm trong một thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Cả b và c đều đúng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-53",
+            "clusterId": null
+          },
+          {
+            "startLine": 321,
+            "text": "Đối với mode địa chỉ trực tiếp, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là nội dung của ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là nội dung của ngăn nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Để tìm được toán hạng, phải biết địa chỉ ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Để tìm được toán hạng, phải biết địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-54",
+            "clusterId": null
+          },
+          {
+            "startLine": 327,
+            "text": "Đối với mode địa chỉ gián tiếp, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là nội dung của ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là nội dung của thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Có thể gián tiếp nhiều lần"
+              },
+              {
+                "key": "D",
+                "text": "Tốc độ xử lý chậm"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 333,
+            "text": "Đối với mode địa chỉ thanh ghi, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là nội dung ngăn nhớ có địa chỉ nằm trong thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là nội dung của thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Không tham chiếu bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Cả b và c đều đúng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 339,
+            "text": "Đối với mode địa chỉ gián tiếp qua thanh ghi, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là một thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng không phải là nội dung một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi tham gia gọi là bộ đếm chương trình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 345,
+            "text": "Đối với mode địa chỉ dịch chuyển, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là sự kết hợp: mode gián tiếp qua thanh ghi và mode trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Có sự tham gia của mode địa chỉ tức thì"
+              },
+              {
+                "key": "C",
+                "text": "Địa chỉ toán hạng không phải là: nội dung thanh ghi + hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Có sự tham gia của mode địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-58",
+            "clusterId": null
+          },
+          {
+            "startLine": 351,
+            "text": "Đối với lệnh mã máy, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có 2 thành phần: mã lệnh và các toán hạng"
+              },
+              {
+                "key": "B",
+                "text": "Mã lệnh cho biết thao tác cần thực hiện"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng cho biết thao tác cần thực hiện"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng cho biết nơi chứa dữ liệu cần tác động"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-59",
+            "clusterId": null
+          },
+          {
+            "startLine": 357,
+            "text": "Trong một lệnh mã máy, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có thể có nhiều mã lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại lệnh không có toán hạng"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng là duy nhất"
+              },
+              {
+                "key": "D",
+                "text": "Có thể có nhiều toán hạng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 363,
+            "text": "Đối với lệnh mã máy, số lượng toán hạng có thể là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1, 2, 3 toán hạng"
+              },
+              {
+                "key": "B",
+                "text": "0, 1, 2 toán hạng"
+              },
+              {
+                "key": "C",
+                "text": "2, 3, 4 toán hạng"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 369,
+            "text": "Đối với lệnh mã máy, toán hạng không thể là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một hằng số"
+              },
+              {
+                "key": "B",
+                "text": "Nội dung của thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Nội dung của ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Nội dung của thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-62",
+            "clusterId": null
+          },
+          {
+            "startLine": 375,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185563525.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Tức thì"
+              },
+              {
+                "key": "C",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Không tồn tại"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-63",
+            "clusterId": null
+          },
+          {
+            "startLine": 382,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185570709.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "B",
+                "text": "Gián tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Trực tiếp"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 389,
+            "text": "Cho lệnh assembly: ADD CX, 20. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích thuộc mode địa chỉ gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 395,
+            "text": "Cho lệnh assembly: ADD DX, [40]. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn không thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích thuộc mode địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 401,
+            "text": "Cho lệnh assembly: ADD AX, [BP]. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích thuộc mode địa chỉ gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 407,
+            "text": "Cho lệnh assembly: MOV AX, [BX]+50. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ dịch chuyển"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng đích không thuộc mode địa chỉ dịch chuyển"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích không thuộc mode địa chỉ gián tiếp"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 413,
+            "text": "Cho lệnh assembly: POP DX. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không có toán hạng nguồn"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng đích thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích được ngầm hiểu"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng nguồn được ngầm hiểu"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 419,
+            "text": "Tất cả có các mode địa chỉ sau đây:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tức thì, gián tiếp, thanh ghi, ngăn xếp, gián tiếp qua ngăn xếp, ngăn nhớ, con trỏ"
+              },
+              {
+                "key": "B",
+                "text": "Gián tiếp, gián tiếp qua thanh ghi, trực tiếp, dịch chuyển, ngăn xếp, con trỏ, thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Tức thì, gián tiếp, thanh ghi, dịch chuyển, ngăn xếp, trực tiếp, gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Tức thì, gián tiếp qua con trỏ, thanh ghi, ngăn xếp, dịch chuyển, con trỏ, ngăn nhớ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 425,
+            "text": "Xét lệnh LOAD. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh số học"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh chuyển dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh vào/ra"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 431,
+            "text": "Xét lệnh INTERRUPT. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh số học"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh chuyển dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh vào/ra"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 437,
+            "text": "Xét lệnh ABSOLUTE. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh số học"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh vào/ra"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh điều khiển hệ thống"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh logic"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 443,
+            "text": "Xét lệnh ROTATE. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh điều khiển hệ thống"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh quan hệ"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh logic"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 449,
+            "text": "Xét lệnh JUMP. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh quan hệ"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh vào/ra"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh số học"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-75",
+            "clusterId": null
+          }
+        ]
+      }
+    }
+  }
+}
