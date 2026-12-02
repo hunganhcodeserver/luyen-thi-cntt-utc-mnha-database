@@ -1,7 +1,7 @@
 {
   "type": "quiz",
   "lessonId": "6b0faae5ae3d63df671ef4b3",
-  "title": "(Remake1) Ôn tập C5.Hệ thống vào ra (1)",
+  "title": "(Remake1) Ôn tập C5.Hệ thống vào ra (1) (Phần 1)",
   "slug": "remake1-on-tap-c5-he-thong-vao-ra-1",
   "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
   "duration": 75,
@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T05:21:41.940Z",
-  "updatedAt": "2026-12-02T12:28:24.205Z",
+  "updatedAt": "2026-12-02T12:28:52.911Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
