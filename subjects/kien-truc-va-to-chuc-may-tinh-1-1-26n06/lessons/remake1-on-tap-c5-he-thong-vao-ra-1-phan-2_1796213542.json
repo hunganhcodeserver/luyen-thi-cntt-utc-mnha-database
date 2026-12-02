@@ -1,0 +1,2284 @@
+{
+  "type": "quiz",
+  "lessonId": "6b100b2675ae722b88793f7d",
+  "title": "(Remake1) Ôn tập C5.Hệ thống vào ra (1) (Phần 2)",
+  "slug": "remake1-on-tap-c5-he-thong-vao-ra-1-phan-2",
+  "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
+  "duration": 75,
+  "promptId": null,
+  "analysisAiKeyIds": [],
+  "isPublished": true,
+  "visibility": "public",
+  "allowedUserIds": [],
+  "allowedGroupIds": [],
+  "isDeleted": false,
+  "createdBy": {
+    "id": "6ab3d694415010bf620349e5",
+    "name": "Mai Ngọc Hùng Anh",
+    "email": "hunganh.okokok.0@gmail.com"
+  },
+  "createdAt": "2026-12-02T12:12:22.872Z",
+  "updatedAt": "2026-12-02T12:12:22.872Z",
+  "contentHtml": null,
+  "quiz": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.1333,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "SSD sử dụng công nghệ lưu trữ nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đĩa từ quay và đầu đọc cơ học"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ Flash NAND"
+              },
+              {
+                "key": "C",
+                "text": "DRAM"
+              },
+              {
+                "key": "D",
+                "text": "Băng từ (Magnetic Tape)"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 7,
+            "text": "RAID-0 (Striping) có đặc điểm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dữ liệu được nhân bản trên nhiều ổ đĩa để dự phòng"
+              },
+              {
+                "key": "B",
+                "text": "Dữ liệu được chia nhỏ ghi đồng thời trên nhiều ổ đĩa, tăng tốc độ nhưng không có dự phòng"
+              },
+              {
+                "key": "C",
+                "text": "Kết hợp striping và parity để vừa tăng tốc vừa có dự phòng"
+              },
+              {
+                "key": "D",
+                "text": "Tất cả dữ liệu chỉ lưu trên một ổ đĩa duy nhất"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 13,
+            "text": "RAID-5 sử dụng kỹ thuật nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mirroring (Nhân bản) trên 2 ổ đĩa"
+              },
+              {
+                "key": "B",
+                "text": "Striping không có dự phòng"
+              },
+              {
+                "key": "C",
+                "text": "Striping kết hợp với Parity phân tán - vừa tăng tốc vừa có thể phục hồi khi hỏng 1 ổ"
+              },
+              {
+                "key": "D",
+                "text": "Chỉ lưu Parity, không lưu dữ liệu gốc"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 19,
+            "text": "Mỗi Sector trên đĩa từ (HDD) chứa được khối dữ liệu có kích cỡ là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "512 kilobyte"
+              },
+              {
+                "key": "B",
+                "text": "256 kilobyte"
+              },
+              {
+                "key": "C",
+                "text": "512 byte"
+              },
+              {
+                "key": "D",
+                "text": "1024 byte"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 25,
+            "text": "Cấu tạo của một ô nhớ SRAM như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Gồm hai tụ điện và ba Transistor"
+              },
+              {
+                "key": "B",
+                "text": "Gồm ba tụ điện và hai Transistor"
+              },
+              {
+                "key": "C",
+                "text": "Gồm bốn tụ điện và hai Transistor"
+              },
+              {
+                "key": "D",
+                "text": "Gồm sáu Transistor"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 31,
+            "text": "Tốc độ truy nhập của bộ nhớ SRAM so với bộ nhớ DRAM như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chậm hơn"
+              },
+              {
+                "key": "B",
+                "text": "Nhanh hơn"
+              },
+              {
+                "key": "C",
+                "text": "Bằng nhau"
+              },
+              {
+                "key": "D",
+                "text": "Không xác định được"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 37,
+            "text": "Đối với bộ nhớ truy nhập ngẫu nhiên, điều nào sau đây đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dữ liệu của bộ nhớ được đọc hay ghi tại các thời điểm ngẫu nhiên"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian truy nhập vào bất kỳ ngăn nhớ nào trong bộ nhớ đều bằng nhau"
+              },
+              {
+                "key": "C",
+                "text": "Dữ liệu trong bộ nhớ có giá trị ngẫu nhiên"
+              },
+              {
+                "key": "D",
+                "text": "Dữ liệu trong bộ nhớ không được đọc hay ghi một cách tuần tự"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 43,
+            "text": "Đối với bộ nhớ truy nhập ngẫu nhiên, điều nào sau đây không đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Để truy nhập vào bất kỳ ngăn nhớ nào trong bộ nhớ, ta chỉ cần xác định địa chỉ của nó"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian truy nhập vào bất kỳ ngăn nhớ nào trong bộ nhớ đều bằng nhau"
+              },
+              {
+                "key": "C",
+                "text": "Địa chỉ các ngăn nhớ bao gồm địa chỉ hàng và địa chỉ cột"
+              },
+              {
+                "key": "D",
+                "text": "Dữ liệu trong bộ nhớ không được đọc hay ghi một cách tuần tự theo địa chỉ của bộ nhớ"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 49,
+            "text": "Đối với bộ nhớ SRAM, điều nào sau đây đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Phải được làm tươi theo chu kỳ"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian truy nhập lớn"
+              },
+              {
+                "key": "C",
+                "text": "Thời gian truy nhập nhỏ"
+              },
+              {
+                "key": "D",
+                "text": "Chi phí trên một bit nhớ thấp"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 55,
+            "text": "Đối với bộ nhớ SRAM, điều nào sau đây không đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không phải làm tươi theo chu kỳ"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian truy nhập lớn"
+              },
+              {
+                "key": "C",
+                "text": "Được dùng làm bộ nhớ Cache"
+              },
+              {
+                "key": "D",
+                "text": "Chi phí trên một bit nhớ cao"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 61,
+            "text": "Đối với bộ nhớ ROM, điều nào sau đây đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là bộ nhớ truy nhập ngẫu nhiên"
+              },
+              {
+                "key": "B",
+                "text": "Cho phép ghi dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Luôn có dung lượng lớn hơn bộ nhớ RAM"
+              },
+              {
+                "key": "D",
+                "text": "Có thể được sử dụng làm bộ nhớ Cache"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 67,
+            "text": "Đối với bộ nhớ ROM, điều nào sau đây không đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là bộ nhớ truy nhập ngẫu nhiên"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ cho phép đọc dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Luôn có dung lượng lớn hơn bộ nhớ RAM"
+              },
+              {
+                "key": "D",
+                "text": "Không được sử dụng làm bộ nhớ Cache"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 73,
+            "text": "Trong các phát biểu sau về bộ nhớ, phát biểu nào đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ ROM không phải là bộ nhớ truy nhập ngẫu nhiên"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ trong có dung lượng lớn hơn bộ nhớ ngoài"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ Cache có tốc độ cao hơn bộ nhớ trong"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ RAM luôn có dung lượng nhỏ hơn bộ nhớ Cache"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 79,
+            "text": "Chương trình BIOS được lưu trữ trong bộ nhớ thuộc loại nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "RAM"
+              },
+              {
+                "key": "B",
+                "text": "ROM"
+              },
+              {
+                "key": "C",
+                "text": "Ổ đĩa cứng"
+              },
+              {
+                "key": "D",
+                "text": "Cache"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 85,
+            "text": "Chương trình BIOS trong các máy tính hiện đại thường được lưu trữ trong bộ nhớ loại nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "PROM"
+              },
+              {
+                "key": "B",
+                "text": "EPROM"
+              },
+              {
+                "key": "C",
+                "text": "EEPROM"
+              },
+              {
+                "key": "D",
+                "text": "Flash ROM"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 91,
+            "text": "Chương trình BIOS lưu trong ROM CMOS được gọi là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hệ thống điều hành phần cứng cơ sở"
+              },
+              {
+                "key": "B",
+                "text": "Hệ thống vào ra cơ sở"
+              },
+              {
+                "key": "C",
+                "text": "Hệ thống kiểm tra máy tính khi khởi động"
+              },
+              {
+                "key": "D",
+                "text": "Hệ thống quản lý phối ghép vào ra cơ sở"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 97,
+            "text": "Dung lượng của bộ nhớ được xác định bởi:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Số lượng dây dữ liệu trên Bus dữ liệu truy nhập bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Số lượng bit hoặc từ mà bộ nhớ có thể lưu trữ"
+              },
+              {
+                "key": "C",
+                "text": "Số lượng Module nhớ có trong bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Số lượng bit dữ liệu được bộ nhớ trao đổi trong một đơn vị thời gian"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 103,
+            "text": "Thời gian truy nhập bộ nhớ được tính bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thời gian từ lúc khởi động chương trình tới khi nhận được dữ liệu từ bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian từ khi nhận lệnh tới khi nhận được dữ liệu từ bộ nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Thời gian từ khi có tín hiệu Chip Enable tới khi nhận được dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Thời gian tồn tại của dữ liệu trên Bus hệ thống"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 109,
+            "text": "Bộ nhớ DRAM lưu trữ thông tin bằng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tụ điện"
+              },
+              {
+                "key": "B",
+                "text": "Flip-Flop"
+              },
+              {
+                "key": "C",
+                "text": "Mạch lưỡng cực"
+              },
+              {
+                "key": "D",
+                "text": "Mạch MOS"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 115,
+            "text": "Bộ nhớ SRAM lưu trữ thông tin bằng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tụ điện"
+              },
+              {
+                "key": "B",
+                "text": "Flip-Flop"
+              },
+              {
+                "key": "C",
+                "text": "Mạch lưỡng cực"
+              },
+              {
+                "key": "D",
+                "text": "Mạch MOS"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 121,
+            "text": "Bộ nhớ DRAM cần các mạch bên ngoài để thực hiện chức năng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Giải mã hàng"
+              },
+              {
+                "key": "B",
+                "text": "Giải mã cột"
+              },
+              {
+                "key": "C",
+                "text": "Làm tươi"
+              },
+              {
+                "key": "D",
+                "text": "Giải mã ô nhớ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 127,
+            "text": "Một bộ nhớ 64 Kbit có thể được tổ chức theo kiểu nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "64K × 1"
+              },
+              {
+                "key": "B",
+                "text": "8K × 8"
+              },
+              {
+                "key": "C",
+                "text": "16K × 4"
+              },
+              {
+                "key": "D",
+                "text": "Tất cả các kiểu trên"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 133,
+            "text": "Phát biểu nào sau đây đúng về bộ nhớ DRAM?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ DRAM được sử dụng làm Cache trong máy tính"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ DRAM có giá thành cao hơn SRAM"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ DRAM có giá thành thấp hơn SRAM"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ DRAM chỉ được sử dụng vào thời điểm khởi động máy tính"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 139,
+            "text": "Phát biểu nào sau đây đúng về bộ nhớ SRAM?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ SRAM chỉ được sử dụng làm Cache trong máy tính"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ SRAM có giá thành cao hơn DRAM"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ SRAM có thời gian truy nhập lớn hơn DRAM"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ SRAM chỉ được sử dụng vào thời điểm khởi động máy tính"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 145,
+            "text": "Trong các máy tính hiện đại, thiết bị nhớ nào trong số các loại bộ nhớ sau có tốc độ truy nhập thấp nhất?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "ROM"
+              },
+              {
+                "key": "B",
+                "text": "RAM"
+              },
+              {
+                "key": "C",
+                "text": "Cache"
+              },
+              {
+                "key": "D",
+                "text": "Ổ đĩa cứng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 151,
+            "text": "Khối điều khiển bộ nhớ Cache (Cache Memory Controller) có chức năng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Điều khiển việc truyền dữ liệu giữa bộ nhớ Cache và thiết bị ngoại vi"
+              },
+              {
+                "key": "B",
+                "text": "Điều khiển việc truyền dữ liệu giữa bộ nhớ Cache và bộ nhớ ROM"
+              },
+              {
+                "key": "C",
+                "text": "Điều khiển việc truyền dữ liệu giữa bộ nhớ Cache và bộ nhớ RAM"
+              },
+              {
+                "key": "D",
+                "text": "Điều khiển việc truyền dữ liệu giữa bộ nhớ Cache và khối ALU"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 157,
+            "text": "Cơ chế quản lý bộ nhớ ảo trong máy tính sử dụng các bộ vi xử lý Intel 80x86 cho phép thực hiện các điều sau, loại trừ:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Quản lý không gian nhớ lớn hơn bộ nhớ vật lý"
+              },
+              {
+                "key": "B",
+                "text": "Cho phép nhiều tiến trình cùng chia sẻ bộ nhớ vật lý"
+              },
+              {
+                "key": "C",
+                "text": "Cho phép tăng tốc độ xử lý của bộ vi xử lý"
+              },
+              {
+                "key": "D",
+                "text": "Cho phép bảo vệ các tiến trình thực hiện đồng thời"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 163,
+            "text": "Trong chế độ địa chỉ ảo, bộ vi xử lý Intel 80286 có thể quản lý được không gian nhớ có dung lượng bằng bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "128 Mbyte"
+              },
+              {
+                "key": "B",
+                "text": "256 Mbyte"
+              },
+              {
+                "key": "C",
+                "text": "512 Mbyte"
+              },
+              {
+                "key": "D",
+                "text": "1 Gbyte"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 169,
+            "text": "Trong chế độ địa chỉ ảo của các bộ vi xử lý Intel 80x86, việc truy nhập dữ liệu trên các bộ nhớ ngoài có dung lượng vượt quá bộ nhớ thực của máy tính được thực hiện nhờ:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Việc chuyển dữ liệu từ bộ nhớ ngoài tới bộ vi xử lý qua các cổng vào ra"
+              },
+              {
+                "key": "B",
+                "text": "Việc tráo đổi dữ liệu trên bộ nhớ ngoài với các mảng nhớ của bộ nhớ trong"
+              },
+              {
+                "key": "C",
+                "text": "Sử dụng cơ chế truy nhập DMA"
+              },
+              {
+                "key": "D",
+                "text": "Sử dụng cơ chế ngắt"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 175,
+            "text": "Mạch chọn địa chỉ hàng và mạch chọn địa chỉ cột tạo thành mạch gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mạch tạo địa chỉ bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Mạch giải mã địa chỉ"
+              },
+              {
+                "key": "C",
+                "text": "Mạch đọc/ghi dữ liệu bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Mạch cho phép chốt địa chỉ bộ nhớ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 181,
+            "text": "Cấu trúc một khối Cache gồm các phần:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Số hiệu thẻ – bit cờ F – khối dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Số thứ tự khối cache – bit cờ F – khối dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Vị trí khối trong Cache – bit cờ F – khối dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Khối dữ liệu – số thứ tự khối cache – Vị trí khối trong Cache"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 187,
+            "text": "Khẳng định nào sau đây là đúng về tốc độ truy nhập bộ nhớ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tốc độ truy nhập dữ liệu vào DRAM nhanh hơn so với truy nhập vào Cache"
+              },
+              {
+                "key": "B",
+                "text": "Tốc độ truy nhập dữ liệu vào Cache nhanh hơn so với truy nhập vào các thanh ghi của CPU"
+              },
+              {
+                "key": "C",
+                "text": "Tốc độ truy nhập dữ liệu vào Cache, DRAM là như nhau"
+              },
+              {
+                "key": "D",
+                "text": "Tốc độ truy nhập dữ liệu vào DRAM nhanh hơn so với truy nhập vào bộ nhớ thứ cấp"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 193,
+            "text": "Quá trình đọc thông tin trên đĩa CDROM dựa trên hiện tượng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Sự phản chiếu của các tia laser năng lượng thấp từ lớp lưu trữ dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Sự phản chiếu của các tia laser năng lượng cao từ lớp lưu trữ dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Sự khác nhau về giá trị dòng quang điện"
+              },
+              {
+                "key": "D",
+                "text": "Sự thay đổi từ trường trên bề mặt đĩa"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 199,
+            "text": "Kích thước của mỗi khối dữ liệu trên đĩa CD là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "2352 byte"
+              },
+              {
+                "key": "B",
+                "text": "2212 byte"
+              },
+              {
+                "key": "C",
+                "text": "2132 byte"
+              },
+              {
+                "key": "D",
+                "text": "2048 byte"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 205,
+            "text": "Loại bộ nhớ nào chứa thư viện chương trình và dữ liệu, có dung lượng lớn nhưng tốc độ chậm?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tập thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ cache"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ chính"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ ngoài"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 211,
+            "text": "Loại bộ nhớ nào được dùng làm bộ nhớ chính?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Băng từ"
+              },
+              {
+                "key": "B",
+                "text": "Tập thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Đĩa quang"
+              },
+              {
+                "key": "D",
+                "text": "ROM và RAM"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 217,
+            "text": "Ô nhớ là phần tử nhớ có đặc điểm gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhớ được 1 bit thông tin"
+              },
+              {
+                "key": "B",
+                "text": "Nhớ được 1 byte thông tin"
+              },
+              {
+                "key": "C",
+                "text": "Nhớ được 1 KB thông tin"
+              },
+              {
+                "key": "D",
+                "text": "Nhớ được 1 MB thông tin"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 223,
+            "text": "Loại bộ nhớ ROM nào xoá được bằng tia cực tím?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "EEPROM"
+              },
+              {
+                "key": "B",
+                "text": "PROM"
+              },
+              {
+                "key": "C",
+                "text": "MROM"
+              },
+              {
+                "key": "D",
+                "text": "UV-EPROM"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 229,
+            "text": "Loại bộ nhớ ROM nào xoá được bằng xung điện?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "EEPROM"
+              },
+              {
+                "key": "B",
+                "text": "PROM"
+              },
+              {
+                "key": "C",
+                "text": "MROM"
+              },
+              {
+                "key": "D",
+                "text": "UV-EPROM"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 235,
+            "text": "Loại bộ nhớ ROM nào cho phép lập trình một lần duy nhất để sử dụng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "EEPROM"
+              },
+              {
+                "key": "B",
+                "text": "PROM"
+              },
+              {
+                "key": "C",
+                "text": "MROM"
+              },
+              {
+                "key": "D",
+                "text": "UV-EPROM"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 241,
+            "text": "Tín hiệu RAS là tín hiệu thực hiện chức năng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tín hiệu chọn địa chỉ hàng"
+              },
+              {
+                "key": "B",
+                "text": "Tín hiệu chọn địa chỉ cột"
+              },
+              {
+                "key": "C",
+                "text": "Tín hiệu lựa chọn đọc"
+              },
+              {
+                "key": "D",
+                "text": "Tín hiệu lựa chọn ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 247,
+            "text": "Đặc điểm của ROM mặt nạ (Maskable ROM) là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Được nhà sản xuất nạp sẵn dữ liệu, người dùng không thể thay đổi dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Có thể xóa bằng tia cực tím"
+              },
+              {
+                "key": "C",
+                "text": "Có thể ghi lại nhiều lần bằng xung điện"
+              },
+              {
+                "key": "D",
+                "text": "Chỉ lưu giữ dữ liệu khi có nguồn điện"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 253,
+            "text": "Xét đặc trưng của hệ thống nhớ, loại bộ nhớ nào sử dụng phương pháp truy nhập liên kết?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Băng từ"
+              },
+              {
+                "key": "B",
+                "text": "Đĩa từ, đĩa quang"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ trong"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ cache"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 259,
+            "text": "Loại bộ nhớ nào được dùng để tăng tốc độ trao đổi thông tin giữa CPU và bộ nhớ chính?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tập thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ cache"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ chính"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ ngoài"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 265,
+            "text": "Loại bộ nhớ nào được địa chỉ hoá trực tiếp bởi CPU?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tập thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ cache"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ chính"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ ngoài"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 271,
+            "text": "Khi thiết kế bộ nhớ, có mấy cách để tăng dung lượng bộ nhớ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "3"
+              },
+              {
+                "key": "D",
+                "text": "4"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 277,
+            "text": "Theo phân cấp bộ nhớ thì dung lượng của bộ nhớ tăng dần là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ ngoài, bộ nhớ chính, cache, thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ chính, bộ nhớ ngoài, thanh ghi, cache"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi, cache, bộ nhớ chính, bộ nhớ ngoài"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi, bộ nhớ chính, cache, bộ nhớ ngoài"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 283,
+            "text": "Dung lượng của bộ nhớ đệm (Cache) thường có giá trị là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Từ vài chục KB đến vài chục MB"
+              },
+              {
+                "key": "B",
+                "text": "Từ vài chục MB đến vài GB"
+              },
+              {
+                "key": "C",
+                "text": "Từ vài bit đến vài chục byte"
+              },
+              {
+                "key": "D",
+                "text": "Vài GB"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 289,
+            "text": "Bộ nhớ có dung lượng thấp nhất trong phân cấp bộ nhớ là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cache"
+              },
+              {
+                "key": "B",
+                "text": "RAM"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "ROM"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 295,
+            "text": "Bộ nhớ có tốc độ nhanh nhất trong phân cấp bộ nhớ là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "HDD"
+              },
+              {
+                "key": "B",
+                "text": "RAM"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "SSD"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          },
+          {
+            "startLine": 301,
+            "text": "Trong máy tính số, bộ nhớ DRAM được coi là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ bán dẫn động"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ bán dẫn tĩnh"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ ngoài"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ CACHE của máy tính số"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-51",
+            "clusterId": null
+          },
+          {
+            "startLine": 307,
+            "text": "Một ổ đĩa cứng có 2048 Cylinder, 8 đầu từ, 99 sector/track (mỗi sector 512 byte). Dung lượng của ổ đĩa cứng đó là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "700 MB"
+              },
+              {
+                "key": "B",
+                "text": "792 MB"
+              },
+              {
+                "key": "C",
+                "text": "800 MB"
+              },
+              {
+                "key": "D",
+                "text": "972 MB"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-52",
+            "clusterId": null
+          },
+          {
+            "startLine": 313,
+            "text": "Ưu điểm của Write-Back so với Write-Through là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Luôn đảm bảo dữ liệu trong RAM là chính xác nhất"
+              },
+              {
+                "key": "B",
+                "text": "Thiết kế đơn giản hơn"
+              },
+              {
+                "key": "C",
+                "text": "Tốc độ nhanh hơn vì không phải chờ RAM hoàn tất mỗi lần ghi"
+              },
+              {
+                "key": "D",
+                "text": "Không cần dirty bit"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-53",
+            "clusterId": null
+          },
+          {
+            "startLine": 319,
+            "text": "Trong tổ chức DRAM, địa chỉ bộ nhớ được chia thành:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Địa chỉ Tag và Địa chỉ Index"
+              },
+              {
+                "key": "B",
+                "text": "Địa chỉ Hàng (Row Address) và Địa chỉ Cột (Column Address)"
+              },
+              {
+                "key": "C",
+                "text": "Địa chỉ Vật lý và Địa chỉ Logic"
+              },
+              {
+                "key": "D",
+                "text": "Địa chỉ Cache và Địa chỉ RAM"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-54",
+            "clusterId": null
+          },
+          {
+            "startLine": 325,
+            "text": "Cache được tổ chức thành các đơn vị gọi là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Page (Trang)"
+              },
+              {
+                "key": "B",
+                "text": "Segment (Đoạn)"
+              },
+              {
+                "key": "C",
+                "text": "Cache Line (Dòng Cache)"
+              },
+              {
+                "key": "D",
+                "text": "Block (Khối vật lý)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 331,
+            "text": "DRAM chậm hơn SRAM vì:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "DRAM dùng nhiều transistor hơn cho mỗi bit"
+              },
+              {
+                "key": "B",
+                "text": "DRAM cần chu kỳ refresh, trong khi SRAM không cần"
+              },
+              {
+                "key": "C",
+                "text": "DRAM đặt xa CPU hơn"
+              },
+              {
+                "key": "D",
+                "text": "DRAM có điện áp hoạt động thấp hơn"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 337,
+            "text": "Mục đích chính của bộ nhớ Cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tăng dung lượng RAM"
+              },
+              {
+                "key": "B",
+                "text": "Giảm khoảng cách tốc độ giữa CPU tốc độ cao và RAM tốc độ chậm"
+              },
+              {
+                "key": "C",
+                "text": "Thay thế ổ cứng"
+              },
+              {
+                "key": "D",
+                "text": "Lưu trữ dữ liệu khi mất điện"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 343,
+            "text": "Đơn vị nhỏ nhất để đọc/ghi dữ liệu trên đĩa cứng HDD là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Track (Vòng từ)"
+              },
+              {
+                "key": "B",
+                "text": "Cylinder (Trụ từ)"
+              },
+              {
+                "key": "C",
+                "text": "Sector (Cung từ)"
+              },
+              {
+                "key": "D",
+                "text": "Platter (Đĩa từ)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-58",
+            "clusterId": null
+          },
+          {
+            "startLine": 349,
+            "text": "Thời gian Seek Time (Tìm kiếm) trong HDD là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thời gian đĩa quay đến sector cần đọc"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian đầu đọc/ghi di chuyển đến đúng Track"
+              },
+              {
+                "key": "C",
+                "text": "Thời gian truyền dữ liệu từ đĩa vào RAM"
+              },
+              {
+                "key": "D",
+                "text": "Thời gian CPU xử lý yêu cầu đọc/ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-59",
+            "clusterId": null
+          },
+          {
+            "startLine": 355,
+            "text": "Trong máy tính, bộ nhớ SRAM được coi là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ bán dẫn tĩnh"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ ngoài"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ chỉ đọc"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ bán dẫn động"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 361,
+            "text": "Bộ nhớ đệm Cache L1, Cache L2 và Cache L3 cùng được chế tạo bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "SDRAM"
+              },
+              {
+                "key": "B",
+                "text": "SRAM"
+              },
+              {
+                "key": "C",
+                "text": "DRAM"
+              },
+              {
+                "key": "D",
+                "text": "DDRAM"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 367,
+            "text": "Trong các bộ nhớ SRAM và DRAM, loại nào tiêu thụ điện lớn hơn?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "SRAM"
+              },
+              {
+                "key": "B",
+                "text": "DRAM"
+              },
+              {
+                "key": "C",
+                "text": "Bằng nhau"
+              },
+              {
+                "key": "D",
+                "text": "Không so sánh được"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-62",
+            "clusterId": null
+          },
+          {
+            "startLine": 373,
+            "text": "'Cylinder' (Trụ từ) trong HDD được định nghĩa là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một phần của vòng từ trên một mặt đĩa"
+              },
+              {
+                "key": "B",
+                "text": "Tập hợp tất cả các Track có cùng bán kính trên tất cả các đĩa từ"
+              },
+              {
+                "key": "C",
+                "text": "Một đĩa từ (platter) đơn lẻ"
+              },
+              {
+                "key": "D",
+                "text": "Đơn vị nhỏ nhất để đọc/ghi dữ liệu"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-63",
+            "clusterId": null
+          },
+          {
+            "startLine": 379,
+            "text": "Thời gian Transfer Time (Truyền dữ liệu) của HDD phụ thuộc vào:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tốc độ CPU"
+              },
+              {
+                "key": "B",
+                "text": "Dung lượng cache của ổ đĩa"
+              },
+              {
+                "key": "C",
+                "text": "Mật độ dữ liệu trên đĩa và tốc độ giao diện (SATA)"
+              },
+              {
+                "key": "D",
+                "text": "Số lượng đĩa từ (platter)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 385,
+            "text": "RAID được sử dụng chủ yếu trong môi trường nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy tính cá nhân thông thường"
+              },
+              {
+                "key": "B",
+                "text": "Điện thoại di động"
+              },
+              {
+                "key": "C",
+                "text": "Máy chủ và hệ thống lưu trữ cần hiệu suất và độ tin cậy cao"
+              },
+              {
+                "key": "D",
+                "text": "Máy tính nhúng (Embedded Systems)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 391,
+            "text": "RAID viết tắt của cụm từ:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Redundant Array of Inexpensive Disks"
+              },
+              {
+                "key": "B",
+                "text": "Reduce Array of Inexpensive Disks"
+              },
+              {
+                "key": "C",
+                "text": "Redundant Array of Independent Disks"
+              },
+              {
+                "key": "D",
+                "text": "Round Array of Independent Disks"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 397,
+            "text": "Việc phân biệt các vị trí được khắc trên đĩa CDROM được thực hiện như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đầu đọc có thiết bị dò tìm các vị trí bị khắc hay không bị khắc trên đĩa"
+              },
+              {
+                "key": "B",
+                "text": "Bộ phận tiếp nhận ánh sáng của thiết bị đọc sẽ nhận biết được những điểm tại đó tia laser bị phản xạ mạnh hay biến mất"
+              },
+              {
+                "key": "C",
+                "text": "Đầu đọc có thiết bị cảm nhận sự thay đổi dòng quang điện do tia laser tạo ra"
+              },
+              {
+                "key": "D",
+                "text": "Bộ phận tiếp nhận ánh sáng của thiết bị đọc có khả năng phân biệt các vị trí có vết khắc"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 403,
+            "text": "Khi bộ nhận biết ánh sáng của thiết bị đọc CDROM nhận biết các điểm có vết khắc trên đĩa, các tia phản xạ mạnh tương ứng với:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Điểm khắc lỗ"
+              },
+              {
+                "key": "B",
+                "text": "Điểm không khắc lỗ"
+              },
+              {
+                "key": "C",
+                "text": "Điểm không ghi dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Điểm vành ngoài đĩa"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 409,
+            "text": "Dữ liệu trên CDROM được sắp xếp dạng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Theo từng bit"
+              },
+              {
+                "key": "B",
+                "text": "Theo từng byte"
+              },
+              {
+                "key": "C",
+                "text": "Theo từng khối"
+              },
+              {
+                "key": "D",
+                "text": "Theo từng từ 16 bit"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 415,
+            "text": "Tốc độ chuẩn 1x của đĩa CDROM tương ứng với:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "15 KB/s"
+              },
+              {
+                "key": "B",
+                "text": "150 KB/s"
+              },
+              {
+                "key": "C",
+                "text": "1.5 MB/s"
+              },
+              {
+                "key": "D",
+                "text": "15 MB/s"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 421,
+            "text": "Rãnh trên đĩa CDROM được khắc như thế nào:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Theo một đường xoắn ốc"
+              },
+              {
+                "key": "B",
+                "text": "Theo các đường tròn đồng tâm"
+              },
+              {
+                "key": "C",
+                "text": "Theo các hình vuông cùng trọng tâm"
+              },
+              {
+                "key": "D",
+                "text": "Không theo hình nào trong các hình trên"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 427,
+            "text": "Dữ liệu ghi trên rãnh trong đĩa CDROM được bắt đầu từ đâu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Từ ngoài vào trong"
+              },
+              {
+                "key": "B",
+                "text": "Từ trong ra ngoài"
+              },
+              {
+                "key": "C",
+                "text": "Từ giữa"
+              },
+              {
+                "key": "D",
+                "text": "Từ một vị trí ngẫu nhiên"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 433,
+            "text": "Hãy chỉ ra khẳng định đúng về cách ghi dữ liệu trên đĩa CD:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dữ liệu được ghi trên đĩa CD theo từng rãnh (track)"
+              },
+              {
+                "key": "B",
+                "text": "Dữ liệu được ghi trên đĩa CD theo từng cung (sector)"
+              },
+              {
+                "key": "C",
+                "text": "Dữ liệu được ghi trên đĩa CD theo từng khối có kích thước bất kỳ"
+              },
+              {
+                "key": "D",
+                "text": "Dữ liệu được ghi trên đĩa CD theo từng khối có kích thước đồng nhất"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 439,
+            "text": "Đặc điểm của đĩa CD-R là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cho phép ghi dữ liệu nhiều lần"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ đọc không ghi được"
+              },
+              {
+                "key": "C",
+                "text": "Cho phép ghi dữ liệu một lần"
+              },
+              {
+                "key": "D",
+                "text": "Dung lượng nhỏ hơn đĩa CDROM"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 445,
+            "text": "Đặc điểm của đĩa CD-RW là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cho phép ghi và xóa dữ liệu nhiều lần"
+              },
+              {
+                "key": "B",
+                "text": "Dung lượng lớn gấp đôi đĩa CD-R"
+              },
+              {
+                "key": "C",
+                "text": "Cho phép ghi và xóa dữ liệu đồng thời"
+              },
+              {
+                "key": "D",
+                "text": "Dữ liệu không thể bị xóa"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-75",
+            "clusterId": null
+          }
+        ]
+      }
+    }
+  }
+}
