@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T03:56:25.243Z",
-  "updatedAt": "2026-12-02T03:56:26.475Z",
+  "updatedAt": "2026-12-02T11:51:28.158Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -985,66 +985,6 @@
           },
           {
             "startLine": 193,
-            "text": "Chức năng của CPU gồm: (1) điều khiển hoạt động máy tính, (2) xử lý dữ liệu, (3) hoạt động theo chương trình trong bộ nhớ chính.",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "Chỉ 1 đúng"
-              },
-              {
-                "key": "B",
-                "text": "Chỉ 1, 2 đúng"
-              },
-              {
-                "key": "C",
-                "text": "Cả ba đều đúng"
-              },
-              {
-                "key": "D",
-                "text": "Chỉ 2, 3 đúng"
-              }
-            ],
-            "correct": [
-              "C"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-33",
-            "clusterId": null
-          },
-          {
-            "startLine": 199,
-            "text": "Cấu trúc cơ bản của CPU:",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "Đơn vị điều khiển, Đơn vị xử lý dữ liệu, Đơn vị số học và logic, Tập thanh ghi"
-              },
-              {
-                "key": "B",
-                "text": "Đơn vị xử lý dữ liệu, Đơn vị số học và logic, Tập thanh ghi"
-              },
-              {
-                "key": "C",
-                "text": "Đơn vị điều khiển, Đơn vị số học và logic, Tập thanh ghi"
-              },
-              {
-                "key": "D",
-                "text": "Đơn vị điều khiển, Đơn vị xử lý dữ liệu, Đơn vị số học và logic"
-              }
-            ],
-            "correct": [
-              "C"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-34",
-            "clusterId": null
-          },
-          {
-            "startLine": 205,
             "text": "ALU là viết tắt của:",
             "image": null,
             "options": [
@@ -1070,11 +1010,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-35",
+            "id": "mcq-33",
             "clusterId": null
           },
           {
-            "startLine": 211,
+            "startLine": 199,
             "text": "Vai trò chính của Program Counter (PC) là gì?",
             "image": null,
             "options": [
@@ -1100,11 +1040,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-36",
+            "id": "mcq-34",
             "clusterId": null
           },
           {
-            "startLine": 217,
+            "startLine": 205,
             "text": "Control Unit trong CPU làm nhiệm vụ gì?",
             "image": null,
             "options": [
@@ -1130,11 +1070,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-37",
+            "id": "mcq-35",
             "clusterId": null
           },
           {
-            "startLine": 223,
+            "startLine": 211,
             "text": "Cái nào KHÔNG phải là loại thanh ghi trong CPU?",
             "image": null,
             "options": [
@@ -1160,11 +1100,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-38",
+            "id": "mcq-36",
             "clusterId": null
           },
           {
-            "startLine": 229,
+            "startLine": 217,
             "text": "Bus nào truyền dữ liệu giữa CPU và bộ nhớ?",
             "image": null,
             "options": [
@@ -1190,11 +1130,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-39",
+            "id": "mcq-37",
             "clusterId": null
           },
           {
-            "startLine": 235,
+            "startLine": 223,
             "text": "Chức năng chính của CPU là:",
             "image": null,
             "options": [
@@ -1220,11 +1160,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-40",
+            "id": "mcq-38",
             "clusterId": null
           },
           {
-            "startLine": 241,
+            "startLine": 229,
             "text": "Thanh ghi BX trong Intel 8086 là:",
             "image": null,
             "options": [
@@ -1250,11 +1190,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-41",
+            "id": "mcq-39",
             "clusterId": null
           },
           {
-            "startLine": 247,
+            "startLine": 235,
             "text": "Thanh ghi CX trong Intel 8086 là:",
             "image": null,
             "options": [
@@ -1280,11 +1220,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-42",
+            "id": "mcq-40",
             "clusterId": null
           },
           {
-            "startLine": 253,
+            "startLine": 241,
             "text": "Thanh ghi BP trong Intel 8086 là:",
             "image": null,
             "options": [
@@ -1310,11 +1250,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-43",
+            "id": "mcq-41",
             "clusterId": null
           },
           {
-            "startLine": 259,
+            "startLine": 247,
             "text": "Chức năng chính của tập thanh ghi trong CPU là:",
             "image": null,
             "options": [
@@ -1340,11 +1280,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-44",
+            "id": "mcq-42",
             "clusterId": null
           },
           {
-            "startLine": 265,
+            "startLine": 253,
             "text": "Độ dài từ của vi xử lý Intel 8086 là:",
             "image": null,
             "options": [
@@ -1370,11 +1310,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-45",
+            "id": "mcq-43",
             "clusterId": null
           },
           {
-            "startLine": 271,
+            "startLine": 259,
             "text": "Các thành phần của CPU gồm:",
             "image": null,
             "options": [
@@ -1400,11 +1340,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-46",
+            "id": "mcq-44",
             "clusterId": null
           },
           {
-            "startLine": 277,
+            "startLine": 265,
             "text": "Để hoạt động, đơn vị điều khiển (CU) sử dụng các tín hiệu:",
             "image": null,
             "options": [
@@ -1430,11 +1370,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-47",
+            "id": "mcq-45",
             "clusterId": null
           },
           {
-            "startLine": 283,
+            "startLine": 271,
             "text": "Các thanh ghi của CPU dùng để lưu trữ:",
             "image": null,
             "options": [
@@ -1460,11 +1400,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-48",
+            "id": "mcq-46",
             "clusterId": null
           },
           {
-            "startLine": 289,
+            "startLine": 277,
             "text": "Thanh ghi AX dùng để lưu:",
             "image": null,
             "options": [
@@ -1490,11 +1430,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-49",
+            "id": "mcq-47",
             "clusterId": null
           },
           {
-            "startLine": 295,
+            "startLine": 283,
             "text": "Con trỏ lệnh IP (Instruction Pointer) dùng để lưu:",
             "image": null,
             "options": [
@@ -1520,11 +1460,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-50",
+            "id": "mcq-48",
             "clusterId": null
           },
           {
-            "startLine": 301,
+            "startLine": 289,
             "text": "Thanh ghi lệnh IR (Instruction Register):",
             "image": null,
             "options": [
@@ -1550,11 +1490,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-51",
+            "id": "mcq-49",
             "clusterId": null
           },
           {
-            "startLine": 307,
+            "startLine": 295,
             "text": "Thanh ghi địa chỉ bộ nhớ MAR (Memory Address Register):",
             "image": null,
             "options": [
@@ -1580,11 +1520,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-52",
+            "id": "mcq-50",
             "clusterId": null
           },
           {
-            "startLine": 313,
+            "startLine": 301,
             "text": "Thanh ghi đệm dữ liệu bộ nhớ MBR (Memory Buffer Register):",
             "image": null,
             "options": [
@@ -1610,11 +1550,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-53",
+            "id": "mcq-51",
             "clusterId": null
           },
           {
-            "startLine": 319,
+            "startLine": 307,
             "text": "Con trỏ ngăn xếp SP (Stack Pointer) chứa:",
             "image": null,
             "options": [
@@ -1640,11 +1580,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-54",
+            "id": "mcq-52",
             "clusterId": null
           },
           {
-            "startLine": 325,
+            "startLine": 313,
             "text": "Các bit cờ trong thanh ghi trạng thái (FR) được chia thành:",
             "image": null,
             "options": [
@@ -1670,11 +1610,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-55",
+            "id": "mcq-53",
             "clusterId": null
           },
           {
-            "startLine": 331,
+            "startLine": 319,
             "text": "Bus trong của CPU được nối với bus hệ thống thông qua:",
             "image": null,
             "options": [
@@ -1700,41 +1640,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-56",
+            "id": "mcq-54",
             "clusterId": null
           },
           {
-            "startLine": 337,
-            "text": "Ba loại bus liên kết các thành phần của hệ thống là:",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "Bus chỉ dẫn, bus chức năng, bus điều khiển"
-              },
-              {
-                "key": "B",
-                "text": "Bus điều khiển, bus dữ liệu, bus địa chỉ"
-              },
-              {
-                "key": "C",
-                "text": "Bus dữ liệu, bus phụ thuộc, bus điều khiển"
-              },
-              {
-                "key": "D",
-                "text": "Bus dữ liệu, bus điều khiển, bus phụ trợ"
-              }
-            ],
-            "correct": [
-              "B"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-57",
-            "clusterId": null
-          },
-          {
-            "startLine": 343,
+            "startLine": 325,
             "text": "Nhóm thanh ghi đoạn của 8086 gồm:",
             "image": null,
             "options": [
@@ -1760,33 +1670,123 @@
             ],
             "explanationHtml": null,
             "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 331,
+            "text": "Trong các bộ phận sau, bộ phận nào thuộc bộ xử lý trung tâm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ trong"
+              },
+              {
+                "key": "B",
+                "text": "Đơn vị phối ghép vào ra"
+              },
+              {
+                "key": "C",
+                "text": "Tập các thanh ghi đa năng"
+              },
+              {
+                "key": "D",
+                "text": "Khối điều khiển Bus hệ thống"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 337,
+            "text": "Sự khác biệt chính về thanh ghi giữa x86-64bit và x86-32bit là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "x86-64bit ít thanh ghi hơn"
+              },
+              {
+                "key": "B",
+                "text": "x86-64bit có 16 thanh ghi đa dụng (thêm R8-R15), kích thước 64-bit"
+              },
+              {
+                "key": "C",
+                "text": "x86-64bit chỉ hỗ trợ 4 thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "x86-64bit không có thanh ghi Stack Pointer"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 343,
+            "text": "Thanh ghi EIP (trong x86-32bit) hay RIP (trong x86-64bit) có chức năng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lưu kết quả phép toán số học"
+              },
+              {
+                "key": "B",
+                "text": "Trỏ đến đỉnh Stack"
+              },
+              {
+                "key": "C",
+                "text": "Trỏ đến lệnh tiếp theo sẽ được thực thi (Instruction Pointer)"
+              },
+              {
+                "key": "D",
+                "text": "Lưu địa chỉ cơ sở của đoạn Stack Frame"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
             "id": "mcq-58",
             "clusterId": null
           },
           {
             "startLine": 349,
-            "text": "Các loại ngắt gồm:",
+            "text": "Flags Register (Thanh ghi cờ) lưu trữ thông tin gì?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt cứng, ngắt mềm, ngắt trung gian"
+                "text": "Địa chỉ của lệnh tiếp theo"
               },
               {
                 "key": "B",
-                "text": "Ngắt ngoại lệ, ngắt cứng, INTR"
+                "text": "Các cờ trạng thái kết quả phép toán (ZF, CF, OF, SF...)"
               },
               {
                 "key": "C",
-                "text": "Ngắt mềm, NMI, ngắt cứng"
+                "text": "Số lần lặp còn lại trong vòng lặp"
               },
               {
                 "key": "D",
-                "text": "Ngắt cứng, ngắt mềm, ngắt ngoại lệ"
+                "text": "Địa chỉ cơ sở của đoạn bộ nhớ"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1795,28 +1795,28 @@
           },
           {
             "startLine": 355,
-            "text": "Ngắt NMI là:",
+            "text": "Thanh ghi ECX trong x86-32bit thường được dùng cho:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt ngoại lệ không che được"
+                "text": "Lưu kết quả phép toán"
               },
               {
                 "key": "B",
-                "text": "Ngắt mềm không che được"
+                "text": "Bộ đếm (Counter) trong các vòng lặp"
               },
               {
                 "key": "C",
-                "text": "Ngắt cứng không che được"
+                "text": "Stack Pointer"
               },
               {
                 "key": "D",
-                "text": "Ngắt mềm che được"
+                "text": "Base Pointer"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1825,28 +1825,28 @@
           },
           {
             "startLine": 361,
-            "text": "Khi CPU đang thực hiện chương trình và có ngắt được phép gửi tới, CPU sẽ:",
+            "text": "Trong kiến trúc x86-32bit, thanh ghi EAX có công dụng chính là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Chạy xong chương trình rồi mới xử lý ngắt"
+                "text": "Trỏ đến đỉnh Stack"
               },
               {
                 "key": "B",
-                "text": "Từ chối ngắt"
+                "text": "Đếm số lần lặp trong vòng lặp"
               },
               {
                 "key": "C",
-                "text": "Xử lý ngắt ngay rồi mới chạy tiếp chương trình"
+                "text": "Accumulator - dùng cho các phép toán số học"
               },
               {
                 "key": "D",
-                "text": "Hoàn thành lệnh hiện tại, xử lý ngắt, rồi quay lại chương trình"
+                "text": "Trỏ đến cơ sở của Stack Frame"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1855,24 +1855,24 @@
           },
           {
             "startLine": 367,
-            "text": "Phát biểu nào sau đây là sai về các tín hiệu điều khiển:",
+            "text": "Số lượng thanh ghi đa dụng (GPR) trong x86-32bit là bao nhiêu?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "MEMR đọc từ bộ nhớ"
+                "text": "4 (EAX, EBX, ECX, EDX)"
               },
               {
                 "key": "B",
-                "text": "MEMW đọc lệnh từ bộ nhớ"
+                "text": "8 (EAX, EBX, ECX, EDX, EBP, ESP, ESI, EDI)"
               },
               {
                 "key": "C",
-                "text": "IOR đọc từ cổng vào/ra"
+                "text": "16 (RAX đến R15)"
               },
               {
                 "key": "D",
-                "text": "IOW ghi ra cổng vào/ra"
+                "text": "32"
               }
             ],
             "correct": [
@@ -1885,28 +1885,28 @@
           },
           {
             "startLine": 373,
-            "text": "Phát biểu nào sau đây là đúng về tín hiệu INTR:",
+            "text": "Bộ vi xử lý 8086 có bao nhiêu thanh ghi 8 bit?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Là ngắt cứng, che được"
+                "text": "2"
               },
               {
                 "key": "B",
-                "text": "Là ngắt mềm"
+                "text": "4"
               },
               {
                 "key": "C",
-                "text": "Là ngắt cứng, không che được"
+                "text": "6"
               },
               {
                 "key": "D",
-                "text": "Là ngắt ngoại lệ"
+                "text": "8"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1915,28 +1915,28 @@
           },
           {
             "startLine": 379,
-            "text": "Phát biểu nào sau đây là sai về tín hiệu INTA:",
+            "text": "Tốc độ truy nhập của các thanh ghi so với bộ nhớ RAM thì:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU đồng ý nhận ngắt"
+                "text": "Nhanh hơn"
               },
               {
                 "key": "B",
-                "text": "Gửi từ CPU ra bên ngoài"
+                "text": "Chậm hơn"
               },
               {
                 "key": "C",
-                "text": "Từ bên ngoài gửi vào yêu cầu ngắt CPU"
+                "text": "Bằng nhau"
               },
               {
                 "key": "D",
-                "text": "Cả a và b đều đúng"
+                "text": "Không xác định được"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1945,28 +1945,28 @@
           },
           {
             "startLine": 385,
-            "text": "Phát biểu nào sau đây là đúng về tín hiệu HOLD:",
+            "text": "Thanh ghi quản lý mảng nhớ trong bộ vi xử lý Intel 8086 có độ rộng bằng bao nhiêu?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU trả lời ra bên ngoài"
+                "text": "8 bit"
               },
               {
                 "key": "B",
-                "text": "Không phải là tín hiệu điều khiển"
+                "text": "16 bit"
               },
               {
                 "key": "C",
-                "text": "Tín hiệu CPU xin ngắt"
+                "text": "24 bit"
               },
               {
                 "key": "D",
-                "text": "Tín hiệu từ bên ngoài yêu cầu CPU nhường bus"
+                "text": "32 bit"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1975,28 +1975,28 @@
           },
           {
             "startLine": 391,
-            "text": "Phát biểu nào sau đây là đúng về tín hiệu HLDA:",
+            "text": "Địa chỉ OFFSET của bộ vi xử lý Intel 8086 có độ rộng gồm bao nhiêu bit?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU chấp nhận nhường bus"
+                "text": "8 bit"
               },
               {
                 "key": "B",
-                "text": "CPU không chấp nhận nhường bus"
+                "text": "16 bit"
               },
               {
                 "key": "C",
-                "text": "Yêu cầu CPU nhường bus"
+                "text": "24 bit"
               },
               {
                 "key": "D",
-                "text": "Ngắt mềm"
+                "text": "32 bit"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2005,28 +2005,28 @@
           },
           {
             "startLine": 397,
-            "text": "Tín hiệu MEMR là tín hiệu:",
+            "text": "Chức năng của bộ vi xử lý trong máy tính là gì?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Đọc lệnh/dữ liệu từ bộ nhớ"
+                "text": "Điều khiển hoạt động của các thiết bị ngoại vi"
               },
               {
                 "key": "B",
-                "text": "Ghi ra bộ nhớ"
+                "text": "Đọc dữ liệu từ bộ nhớ, xử lý theo từng câu lệnh và ghi kết quả vào bộ nhớ hay thiết bị ngoại vi"
               },
               {
                 "key": "C",
-                "text": "Đọc lệnh từ thiết bị ngoại vi"
+                "text": "Chỉ đọc dữ liệu từ các thiết bị ngoại vi và ghi vào bộ nhớ"
               },
               {
                 "key": "D",
-                "text": "Ghi lệnh ra thiết bị ngoại vi"
+                "text": "Chỉ lưu trữ lâu dài chương trình của người dùng"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2035,28 +2035,28 @@
           },
           {
             "startLine": 403,
-            "text": "Tín hiệu IOR là tín hiệu:",
+            "text": "CPU được cấu tạo bởi ba khối cơ bản nào dưới đây?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Đọc từ bộ nhớ"
+                "text": "EU, AU, tập các thanh ghi"
               },
               {
                 "key": "B",
-                "text": "Ghi ra bộ nhớ"
+                "text": "CU, ALU, tập các thanh ghi"
               },
               {
                 "key": "C",
-                "text": "Đọc dữ liệu từ thiết bị ngoại vi"
+                "text": "CU, AUL, tập các thanh ghi"
               },
               {
                 "key": "D",
-                "text": "Ghi dữ liệu ra thiết bị ngoại vi"
+                "text": "CU, ALU, EU"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2065,28 +2065,28 @@
           },
           {
             "startLine": 409,
-            "text": "Tín hiệu INTR là tín hiệu:",
+            "text": "Giả sử CPU có Socket 2066, con số 2066 ở đây có nghĩa là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Từ bên ngoài gửi CPU yêu cầu ngắt"
+                "text": "Xung nhịp của CPU"
               },
               {
                 "key": "B",
-                "text": "Từ CPU gửi ra bên ngoài yêu cầu ngắt"
+                "text": "Số lượng Transistor trên CPU"
               },
               {
                 "key": "C",
-                "text": "Từ bộ nhớ chính gửi CPU yêu cầu ngắt"
+                "text": "Số lượng chân CPU"
               },
               {
                 "key": "D",
-                "text": "Từ CPU gửi bộ nhớ yêu cầu ngắt"
+                "text": "Thế hệ của CPU"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2095,28 +2095,28 @@
           },
           {
             "startLine": 415,
-            "text": "Tín hiệu INTA là tín hiệu:",
+            "text": "CPU là viết tắt của cụm từ nào?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU từ chối ngắt"
+                "text": "Central Processing Unit"
               },
               {
                 "key": "B",
-                "text": "CPU chấp nhận ngắt"
+                "text": "Central Programming Unit"
               },
               {
                 "key": "C",
-                "text": "Từ bên ngoài gửi CPU yêu cầu ngắt"
+                "text": "Control Processing Unit"
               },
               {
                 "key": "D",
-                "text": "Ngắt ngoại lệ"
+                "text": "Central Performance Unit"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2125,28 +2125,28 @@
           },
           {
             "startLine": 421,
-            "text": "Tín hiệu HOLD là tín hiệu:",
+            "text": "Đơn vị nào chịu trách nhiệm thực hiện các phép toán số học và logic trong CPU?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU chấp nhận ngắt"
+                "text": "CU"
               },
               {
                 "key": "B",
-                "text": "CPU gửi ra bên ngoài xin dùng bus"
+                "text": "ALU"
               },
               {
                 "key": "C",
-                "text": "Từ bên ngoài gửi CPU xin dùng bus"
+                "text": "RAM"
               },
               {
                 "key": "D",
-                "text": "Từ bên ngoài gửi CPU từ chối dùng bus"
+                "text": "ROM"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2155,28 +2155,28 @@
           },
           {
             "startLine": 427,
-            "text": "Tín hiệu HLDA là tín hiệu:",
+            "text": "Pipeline trong kiến trúc máy tính giúp:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU từ chối ngắt"
+                "text": "Tăng kích thước bộ nhớ"
               },
               {
                 "key": "B",
-                "text": "CPU chấp nhận ngắt"
+                "text": "Giảm số lệnh"
               },
               {
                 "key": "C",
-                "text": "Từ bên ngoài gửi CPU yêu cầu ngắt"
+                "text": "Thực hiện nhiều lệnh cùng lúc"
               },
               {
                 "key": "D",
-                "text": "CPU đồng ý nhường bus"
+                "text": "Tăng điện năng tiêu thụ"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2185,24 +2185,24 @@
           },
           {
             "startLine": 433,
-            "text": "Phát biểu nào sau đây là sai về tín hiệu MEMR:",
+            "text": "Bộ điều khiển (Control Unit - CU) có chức năng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Do CPU phát ra"
+                "text": "Thực hiện tính toán logic"
               },
               {
                 "key": "B",
-                "text": "Điều khiển truy cập bộ nhớ"
+                "text": "Lưu trữ dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Là tín hiệu ghi"
+                "text": "Điều phối hoạt động của CPU"
               },
               {
                 "key": "D",
-                "text": "Là tín hiệu đọc"
+                "text": "Điều chỉnh âm lượng"
               }
             ],
             "correct": [
@@ -2215,24 +2215,24 @@
           },
           {
             "startLine": 439,
-            "text": "Phát biểu nào sau đây là sai về tín hiệu MEMW:",
+            "text": "Các bộ vi xử lý 80x86 được cấu thành từ các khối cơ bản nào?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Do CPU phát ra"
+                "text": "EU, BIU, AU và CU"
               },
               {
                 "key": "B",
-                "text": "Do bên ngoài gửi tới CPU"
+                "text": "EU, BIU, AU và IU"
               },
               {
                 "key": "C",
-                "text": "Không phải tín hiệu truy cập cổng vào/ra"
+                "text": "ALU, AU, IU và CU"
               },
               {
                 "key": "D",
-                "text": "Là tín hiệu ghi"
+                "text": "ALU, IU, CU và EU"
               }
             ],
             "correct": [
@@ -2245,28 +2245,28 @@
           },
           {
             "startLine": 445,
-            "text": "Phát biểu nào sau đây là sai về ngắt NMI:",
+            "text": "Sau khi Reset bộ vi xử lý 8086, cặp thanh ghi CS:IP nhận giá trị nào trong các giá trị sau đây?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Từ bên ngoài gửi tới CPU"
+                "text": "F000H:FFF0H"
               },
               {
                 "key": "B",
-                "text": "Là ngắt che được"
+                "text": "0F00H:F0F0H"
               },
               {
                 "key": "C",
-                "text": "Là ngắt không che được"
+                "text": "FFF0H:FFF0H"
               },
               {
                 "key": "D",
-                "text": "CPU không thể từ chối"
+                "text": "0000H:0000H"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
