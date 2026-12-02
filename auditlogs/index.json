@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T03:56:28.161Z",
-  "total": 79,
+  "updatedAt": "2026-12-02T04:11:39.026Z",
+  "total": 80,
   "logs": [
     {
       "id": "6ac45a48c3fe67bf29ff941c",
@@ -1594,6 +1594,26 @@
       "ipAddress": "116.96.47.185",
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "createdAt": "2026-12-02T03:56:28.014Z"
+    },
+    {
+      "id": "6b0f9a7ad8cd773540fe6ac6",
+      "actor": "6ab3d694415010bf620349e5",
+      "action": "update_quiz",
+      "entity": "Lesson",
+      "entityId": "6b0f907b7128d2792bbf314f",
+      "description": "",
+      "metadata": {
+        "title": "(Remake1) Ôn tập C1. Gioithieu",
+        "duration": 75,
+        "counts": {
+          "mcq": 75,
+          "tf": 0,
+          "fill": 0
+        }
+      },
+      "ipAddress": "116.96.47.185",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-02T04:11:38.872Z"
     }
   ]
 }
