@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T03:28:59.028Z",
-  "updatedAt": "2026-12-02T04:11:37.998Z",
+  "updatedAt": "2026-12-02T04:16:34.493Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -745,28 +745,28 @@
           },
           {
             "startLine": 145,
-            "text": "Có các loại ngắt sau trong máy tính:",
+            "text": "Cấu trúc máy tính Von Neumann có đặc điểm:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt cứng, ngắt mềm, ngắt trung gian"
+                "text": "Các lệnh thực hiện tuần tự"
               },
               {
                 "key": "B",
-                "text": "Ngắt ngoại lệ, ngắt cứng, ngắt INTR"
+                "text": "Bộ nhớ riêng cho chương trình và dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Ngắt mềm, ngắt NMI, ngắt cứng"
+                "text": "Bus riêng cho chương trình và dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Ngắt cứng, ngắt mềm, ngắt ngoại lệ"
+                "text": "Tất cả đều sai"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -775,28 +775,28 @@
           },
           {
             "startLine": 151,
-            "text": "Trong máy tính, ngắt NMI là:",
+            "text": "Bộ đếm chương trình PC (Program Counter) có giá trị bằng 152 nghĩa là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt ngoại lệ không chắn được"
+                "text": "Lần đọc lệnh tiếp theo ở ô nhớ có địa chỉ 152"
               },
               {
                 "key": "B",
-                "text": "Ngắt mềm không chắn được"
+                "text": "Vị trí hiện tại là 152"
               },
               {
                 "key": "C",
-                "text": "Ngắt cứng không chắn được"
+                "text": "Lần đọc tiếp theo sẽ đọc 152 lệnh"
               },
               {
                 "key": "D",
-                "text": "Ngắt mềm chắn được"
+                "text": "Không có ý nghĩa gì"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -805,28 +805,28 @@
           },
           {
             "startLine": 157,
-            "text": "Khi Bộ xử lý đang thực hiện chương trình, nếu có ngắt (không bị cấm) gửi đến, thì nó:",
+            "text": "Thành phần nào sau đây không thuộc bộ xử lý trung tâm (CPU):",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Thực hiện xong chương trình rồi thực hiện ngắt"
+                "text": "Tập thanh ghi đa năng"
               },
               {
                 "key": "B",
-                "text": "Từ chối ngắt, không phục vụ"
+                "text": "Bus kết nối hệ thống (system bus)"
               },
               {
                 "key": "C",
-                "text": "Phục vụ ngắt ngay, sau đó thực hiện chương trình"
+                "text": "Khối số học và logic"
               },
               {
                 "key": "D",
-                "text": "Thực hiện xong lệnh hiện tại, rồi phục vụ ngắt, cuối cùng quay lại thực hiện tiếp chương trình"
+                "text": "Khối điều khiển"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -835,28 +835,28 @@
           },
           {
             "startLine": 163,
-            "text": "Đối với các tín hiệu điều khiển, phát biểu nào sau đây là sai:",
+            "text": "Để thực hiện việc đọc/ghi dữ liệu giữa CPU và bộ nhớ cần sử dụng đến:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "MEMR là tín hiệu đọc lệnh (dữ liệu) từ bộ nhớ"
+                "text": "Bus dữ liệu để truyền dữ liệu và bus điều khiển để điều khiển việc truyền"
               },
               {
                 "key": "B",
-                "text": "MEMW là tín hiệu đọc lệnh từ bộ nhớ"
+                "text": "Chỉ cần bus dữ liệu là đủ"
               },
               {
                 "key": "C",
-                "text": "IOR là tín hiệu đọc dữ liệu từ cổng vào ra"
+                "text": "Bus dữ liệu và bus địa chỉ"
               },
               {
                 "key": "D",
-                "text": "IOW là tín hiệu ghi dữ liệu ra cổng vào ra"
+                "text": "Bus dữ liệu, bus điều khiển và bus địa chỉ"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -865,24 +865,24 @@
           },
           {
             "startLine": 169,
-            "text": "Phát biểu nào sau đây là đúng:",
+            "text": "Một bộ vi xử lý cần trung bình 4 chu kỳ xung nhịp để thực hiện mỗi thao tác. Biết bộ xử lý có tốc độ xung nhịp 2 GHz, mỗi thao tác máy sẽ mất thời gian là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "INTR là tín hiệu cứng chắn được"
+                "text": "2.0 ns"
               },
               {
                 "key": "B",
-                "text": "INTR là tín hiệu ngắt mềm"
+                "text": "4.0 ns"
               },
               {
                 "key": "C",
-                "text": "INTR là tín hiệu ngắt cứng không chắn được"
+                "text": "0.5 ns"
               },
               {
                 "key": "D",
-                "text": "INTR là một tín hiệu ngắt ngoại lệ"
+                "text": "1.0 μs"
               }
             ],
             "correct": [
