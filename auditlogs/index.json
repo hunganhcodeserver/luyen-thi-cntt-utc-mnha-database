@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T12:28:25.354Z",
-  "total": 95,
+  "updatedAt": "2026-12-02T12:28:54.325Z",
+  "total": 96,
   "logs": [
     {
       "id": "6ac45a48c3fe67bf29ff941c",
@@ -1914,6 +1914,26 @@
       "ipAddress": "116.96.47.185",
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "createdAt": "2026-12-02T12:28:25.210Z"
+    },
+    {
+      "id": "6b100f06b0d387485d237c2e",
+      "actor": "6ab3d694415010bf620349e5",
+      "action": "update_quiz",
+      "entity": "Lesson",
+      "entityId": "6b0faae5ae3d63df671ef4b3",
+      "description": "",
+      "metadata": {
+        "title": "(Remake1) Ôn tập C5.Hệ thống vào ra (1) (Phần 1)",
+        "duration": 75,
+        "counts": {
+          "mcq": 75,
+          "tf": 0,
+          "fill": 0
+        }
+      },
+      "ipAddress": "116.96.47.185",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-02T12:28:54.166Z"
     }
   ]
 }
