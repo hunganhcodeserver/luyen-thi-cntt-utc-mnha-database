@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T03:45:10.933Z",
-  "updatedAt": "2026-12-02T03:45:12.158Z",
+  "updatedAt": "2026-12-02T04:17:51.511Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -1941,6 +1941,336 @@
             "explanationHtml": null,
             "multi": false,
             "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 416,
+            "text": "Bộ mã ASCII chuẩn mã hoá các ký tự bằng bao nhiêu bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "8 bit"
+              },
+              {
+                "key": "B",
+                "text": "6 bit"
+              },
+              {
+                "key": "C",
+                "text": "9 bit"
+              },
+              {
+                "key": "D",
+                "text": "7 bit"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 422,
+            "text": "Bộ mã ASCII mở rộng mã hoá các ký tự bằng bao nhiêu bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "8 bit"
+              },
+              {
+                "key": "B",
+                "text": "9 bit"
+              },
+              {
+                "key": "C",
+                "text": "6 bit"
+              },
+              {
+                "key": "D",
+                "text": "7 bit"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 428,
+            "text": "Trong số thực biểu diễn dạng 32 bit của máy tính, thành phần số mũ có độ dài là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "7 bit"
+              },
+              {
+                "key": "B",
+                "text": "9 bit"
+              },
+              {
+                "key": "C",
+                "text": "6 bit"
+              },
+              {
+                "key": "D",
+                "text": "8 bit"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 434,
+            "text": "Trong số thực biểu diễn dạng 80 bit của máy tính, thành phần phần định trị (mantissa) có độ dài là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "62 bit"
+              },
+              {
+                "key": "B",
+                "text": "65 bit"
+              },
+              {
+                "key": "C",
+                "text": "64 bit"
+              },
+              {
+                "key": "D",
+                "text": "63 bit"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 440,
+            "text": "Trong hệ nhị phân, giá trị của mỗi chữ số phụ thuộc vào:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bản thân chữ số đó và vị trí của nó"
+              },
+              {
+                "key": "B",
+                "text": "Bản thân chữ số đó"
+              },
+              {
+                "key": "C",
+                "text": "Vị trí của nó"
+              },
+              {
+                "key": "D",
+                "text": "Mối quan hệ với các chữ số đứng trước và sau nó"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 446,
+            "text": "Trong máy tính, nguyên tắc thực hiện phép trừ đối với số nguyên có dấu là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đổi số bị trừ và số trừ thành số dương, trừ hai số dương, lấy dấu của kết quả theo dấu của số bị trừ"
+              },
+              {
+                "key": "B",
+                "text": "Đổi số bị trừ và số trừ thành số dương, trừ hai số dương, lấy dấu của kết quả theo dấu của số trừ"
+              },
+              {
+                "key": "C",
+                "text": "Đổi số bị trừ và số trừ thành số dương, trừ hai số dương, lấy dấu của kết quả theo dấu của số bị trừ hoặc số trừ tuỳ theo độ lớn của chúng"
+              },
+              {
+                "key": "D",
+                "text": "Đổi dấu số trừ rồi thực hiện phép cộng giữa hai số nguyên có dấu"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 452,
+            "text": "Dải biểu diễn số nguyên có dấu, 8 bit, dùng mã bù 2 là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "-128 → 127"
+              },
+              {
+                "key": "B",
+                "text": "0 → 255"
+              },
+              {
+                "key": "C",
+                "text": "-127 → 127"
+              },
+              {
+                "key": "D",
+                "text": "-256 → 255"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 458,
+            "text": "Chuẩn nào sau đây dùng để số hoá (mã hoá nhị phân) thông tin dạng ký tự (text)?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chuẩn ASCII (American Standard Code for Information Interchange)"
+              },
+              {
+                "key": "B",
+                "text": "Chuẩn BMP (bitmap)"
+              },
+              {
+                "key": "C",
+                "text": "Chuẩn Waveform audio format"
+              },
+              {
+                "key": "D",
+                "text": "Chuẩn Windows Media Video"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 464,
+            "text": "Chuẩn nào sau đây dùng để số hoá (mã hoá nhị phân) thông tin dạng hình ảnh (picture)?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chuẩn ASCII (American Standard Code for Information Interchange)"
+              },
+              {
+                "key": "B",
+                "text": "Chuẩn BMP (bitmap)"
+              },
+              {
+                "key": "C",
+                "text": "Chuẩn Waveform audio format"
+              },
+              {
+                "key": "D",
+                "text": "Chuẩn Windows Media Video"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 470,
+            "text": "Kích thước 1 byte gồm bao nhiêu bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4 bit"
+              },
+              {
+                "key": "B",
+                "text": "8 bit"
+              },
+              {
+                "key": "C",
+                "text": "16 bit"
+              },
+              {
+                "key": "D",
+                "text": "32 bit"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 476,
+            "text": "Hệ thống nào sau đây biểu diễn đơn vị thông tin sai?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1 Byte (B) = 8 bit"
+              },
+              {
+                "key": "B",
+                "text": "1 Gigabyte (GB) = 2^30 Bytes (tương đương 1 tỷ Bytes)"
+              },
+              {
+                "key": "C",
+                "text": "1 Terabyte (TB) = 2^40 Bytes (tương đương 1000 tỷ Bytes)"
+              },
+              {
+                "key": "D",
+                "text": "1 Megabyte (MB) = 2^10 Bytes (tương đương 1000 Bytes)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-75",
             "clusterId": null
           }
         ]
