@@ -1,0 +1,2284 @@
+{
+  "type": "quiz",
+  "lessonId": "6b0fae9b464c4a6ca3b241d6",
+  "title": "(Remake1) Ôn tập C6-Hop ngu 8086",
+  "slug": "remake1-on-tap-c6-hop-ngu-8086",
+  "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
+  "duration": 75,
+  "promptId": null,
+  "analysisAiKeyIds": [],
+  "isPublished": true,
+  "visibility": "public",
+  "allowedUserIds": [],
+  "allowedGroupIds": [],
+  "isDeleted": false,
+  "createdBy": {
+    "id": "6ab3d694415010bf620349e5",
+    "name": "Mai Ngọc Hùng Anh",
+    "email": "hunganh.okokok.0@gmail.com"
+  },
+  "createdAt": "2026-12-02T05:37:31.012Z",
+  "updatedAt": "2026-12-02T05:37:31.012Z",
+  "contentHtml": null,
+  "quiz": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.1333,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Ở 8086, một ô nhớ có nhiều nhất bao nhiêu địa chỉ luận lý (cặp đoạn:offset)?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "512"
+              },
+              {
+                "key": "B",
+                "text": "4096"
+              },
+              {
+                "key": "C",
+                "text": "1024"
+              },
+              {
+                "key": "D",
+                "text": "2048"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 7,
+            "text": "Địa chỉ luận lý 0A20H:1D36H có địa chỉ vật lý là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0BF36H"
+              },
+              {
+                "key": "B",
+                "text": "0A206H"
+              },
+              {
+                "key": "C",
+                "text": "1D360H"
+              },
+              {
+                "key": "D",
+                "text": "27560H"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 13,
+            "text": "Thanh ghi nào sau đây KHÔNG phải là thanh ghi đoạn?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "SS"
+              },
+              {
+                "key": "B",
+                "text": "CS"
+              },
+              {
+                "key": "C",
+                "text": "DS"
+              },
+              {
+                "key": "D",
+                "text": "SP"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 19,
+            "text": "Lệnh nhảy JE phụ thuộc vào cờ nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CF"
+              },
+              {
+                "key": "B",
+                "text": "SF"
+              },
+              {
+                "key": "C",
+                "text": "ZF"
+              },
+              {
+                "key": "D",
+                "text": "OF"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 25,
+            "text": "Lệnh nhảy JNLE phụ thuộc vào các cờ nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CF, ZF, AF"
+              },
+              {
+                "key": "B",
+                "text": "ZF, OF, SF"
+              },
+              {
+                "key": "C",
+                "text": "PF, SF, DF"
+              },
+              {
+                "key": "D",
+                "text": "ZF, IF, OF"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 31,
+            "text": "Biết BYTE1 là biến kiểu byte, WORD1 là biến kiểu từ. Lệnh nào sau đây SAI?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "MOV WORD1, WORD1"
+              },
+              {
+                "key": "B",
+                "text": "MOV AX, AX"
+              },
+              {
+                "key": "C",
+                "text": "MOV WORD1, AX"
+              },
+              {
+                "key": "D",
+                "text": "MOV AL, BYTE1"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 37,
+            "text": "Nhận định nào sau đây là ĐÚNG đối với lệnh nhảy JMP?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Luôn đi kèm với lệnh CMP"
+              },
+              {
+                "key": "B",
+                "text": "Không thể nhảy tới nhãn nằm phía trước lệnh nhảy"
+              },
+              {
+                "key": "C",
+                "text": "Chỉ nhảy được tới nhãn nằm trong đoạn khác"
+              },
+              {
+                "key": "D",
+                "text": "Có thể nhảy tới một nhãn nằm trong cùng đoạn với lệnh nhảy"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 43,
+            "text": "Trong hợp ngữ, tên nào sau đây là SAI?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thanh_Cong"
+              },
+              {
+                "key": "B",
+                "text": "Lachong01"
+              },
+              {
+                "key": "C",
+                "text": "tailieu.doc"
+              },
+              {
+                "key": "D",
+                "text": "Hello_2_ABC"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 49,
+            "text": "Lệnh nào sau đây KHÔNG dùng để xoá thanh ghi AX?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "XOR AX, AX"
+              },
+              {
+                "key": "B",
+                "text": "OR AX, 0"
+              },
+              {
+                "key": "C",
+                "text": "AND AX, 0"
+              },
+              {
+                "key": "D",
+                "text": "SUB AX, AX"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 55,
+            "text": "Trong một mệnh đề hợp ngữ, trường nào KHÔNG được dịch ra mã máy?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trường ghi chú (COMMENT)"
+              },
+              {
+                "key": "B",
+                "text": "Trường tên (NAME)"
+              },
+              {
+                "key": "C",
+                "text": "Trường lệnh (OPERATION)"
+              },
+              {
+                "key": "D",
+                "text": "Trường toán hạng (OPERAND)"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 61,
+            "text": "Nhận định nào sau đây là SAI trong hợp ngữ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một lệnh có thể không có toán hạng"
+              },
+              {
+                "key": "B",
+                "text": "Một lệnh có thể có một toán hạng"
+              },
+              {
+                "key": "C",
+                "text": "Một lệnh có thể có nhiều hơn một toán hạng"
+              },
+              {
+                "key": "D",
+                "text": "Mỗi lệnh chỉ có đúng một toán hạng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 67,
+            "text": "Số nhị phân 01010110B có giá trị hexa là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "55H"
+              },
+              {
+                "key": "B",
+                "text": "57H"
+              },
+              {
+                "key": "C",
+                "text": "56H"
+              },
+              {
+                "key": "D",
+                "text": "58H"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 73,
+            "text": "Số nhị phân 01001110B có giá trị thập phân là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "75"
+              },
+              {
+                "key": "B",
+                "text": "78"
+              },
+              {
+                "key": "C",
+                "text": "76"
+              },
+              {
+                "key": "D",
+                "text": "77"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 79,
+            "text": "Giả sử AL = 80H. Sau lệnh ADD AL, AL thì cờ CF và OF là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CF = 1 và OF = 1"
+              },
+              {
+                "key": "B",
+                "text": "CF = 0 và OF = 0"
+              },
+              {
+                "key": "C",
+                "text": "CF = 1 và OF = 0"
+              },
+              {
+                "key": "D",
+                "text": "CF = 0 và OF = 1"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 85,
+            "text": "Lệnh nào sau đây làm CX tự động giảm đi 1?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CMP AX, 5"
+              },
+              {
+                "key": "B",
+                "text": "JMP REPEAT_"
+              },
+              {
+                "key": "C",
+                "text": "INC CX"
+              },
+              {
+                "key": "D",
+                "text": "LOOP"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 91,
+            "text": "Phát biểu nào sau đây là SAI?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cấu trúc REPEAT luôn thực hiện thân vòng lặp ít nhất một lần"
+              },
+              {
+                "key": "B",
+                "text": "Cấu trúc FOR trong hợp ngữ thường dùng CX làm biến đếm"
+              },
+              {
+                "key": "C",
+                "text": "Cấu trúc WHILE luôn thực hiện thân vòng lặp ít nhất một lần"
+              },
+              {
+                "key": "D",
+                "text": "IF là cấu trúc lựa chọn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 97,
+            "text": "Giả sử AL = 9. Sau khi dịch trái AL 3 bit thì AL bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "27"
+              },
+              {
+                "key": "B",
+                "text": "72"
+              },
+              {
+                "key": "C",
+                "text": "32"
+              },
+              {
+                "key": "D",
+                "text": "54"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 103,
+            "text": "Giả sử AL = 44H. Sau khi quay phải AL 4 bit thì AL bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "44H"
+              },
+              {
+                "key": "B",
+                "text": "33H"
+              },
+              {
+                "key": "C",
+                "text": "22H"
+              },
+              {
+                "key": "D",
+                "text": "11H"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 109,
+            "text": "Ngăn xếp (stack) là cấu trúc dữ liệu hoạt động theo kiểu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhập trước xuất trước"
+              },
+              {
+                "key": "B",
+                "text": "Nhập xuất ngẫu nhiên"
+              },
+              {
+                "key": "C",
+                "text": "Nhập xuất tuần tự"
+              },
+              {
+                "key": "D",
+                "text": "Nhập sau xuất trước"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 115,
+            "text": "Khai báo .STACK 300H cấp phát cho ngăn xếp bao nhiêu byte?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "256"
+              },
+              {
+                "key": "B",
+                "text": "512"
+              },
+              {
+                "key": "C",
+                "text": "768"
+              },
+              {
+                "key": "D",
+                "text": "1024"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 121,
+            "text": "Sau khi chương trình con thực hiện lệnh RET, con trỏ lệnh chỉ tới:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lệnh ngay sau lệnh RET"
+              },
+              {
+                "key": "B",
+                "text": "Lệnh ngay sau lệnh gọi chương trình con đó"
+              },
+              {
+                "key": "C",
+                "text": "Lệnh đầu tiên của thủ tục kế tiếp"
+              },
+              {
+                "key": "D",
+                "text": "Thủ tục chính của chương trình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 127,
+            "text": "Giả sử AL = 70H. BL phải bằng bao nhiêu để MUL BL và IMUL BL cho kết quả giống nhau?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0AH"
+              },
+              {
+                "key": "B",
+                "text": "80H"
+              },
+              {
+                "key": "C",
+                "text": "92H"
+              },
+              {
+                "key": "D",
+                "text": "84H"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 133,
+            "text": "Lệnh MOV Word1, 1234H gán giá trị cho biến từ Word1. Byte tại địa chỉ Word1+1 có giá trị:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "34H"
+              },
+              {
+                "key": "B",
+                "text": "1234H"
+              },
+              {
+                "key": "C",
+                "text": "3412H"
+              },
+              {
+                "key": "D",
+                "text": "12H"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 139,
+            "text": "Khai báo .STACK 100H. Khi PUSH một từ vào ngăn xếp còn rỗng thì SP bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0000H"
+              },
+              {
+                "key": "B",
+                "text": "0001H"
+              },
+              {
+                "key": "C",
+                "text": "00FEH"
+              },
+              {
+                "key": "D",
+                "text": "0100H"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 145,
+            "text": "Kết quả của lệnh XCHG AX, BX tương đương với chuỗi lệnh nào sau đây?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "PUSH AX → PUSH BX → POP BX → POP AX"
+              },
+              {
+                "key": "B",
+                "text": "PUSH AX → PUSH BX → POP AX → POP BX"
+              },
+              {
+                "key": "C",
+                "text": "PUSH BX → PUSH AX → POP AX → POP BX"
+              },
+              {
+                "key": "D",
+                "text": "MOV BX, AX → MOV AX, BX"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 151,
+            "text": "Khi gọi INT 21H để nhập một ký tự mà KHÔNG hiển thị lên màn hình thì AH phải bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "8"
+              },
+              {
+                "key": "B",
+                "text": "1"
+              },
+              {
+                "key": "C",
+                "text": "2"
+              },
+              {
+                "key": "D",
+                "text": "9"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 157,
+            "text": "Chương trình con lưu địa chỉ trả về của chương trình gọi nó ở đâu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trong thanh ghi CS"
+              },
+              {
+                "key": "B",
+                "text": "Trong thanh ghi IP"
+              },
+              {
+                "key": "C",
+                "text": "Trong thanh ghi DS"
+              },
+              {
+                "key": "D",
+                "text": "Trong ngăn xếp"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 163,
+            "text": "Cặp hàm nào sau đây KHÔNG dùng để làm việc với tệp?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "AH = 3Ch và INT 21H"
+              },
+              {
+                "key": "B",
+                "text": "AH = 5Bh và INT 21H"
+              },
+              {
+                "key": "C",
+                "text": "AH = 4Ch và INT 21H"
+              },
+              {
+                "key": "D",
+                "text": "AH = 3Dh và INT 21H"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 169,
+            "text": "Tên nào sau đây là hợp lệ trong hợp ngữ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "AB.C"
+              },
+              {
+                "key": "B",
+                "text": "Hello_2_ABC"
+              },
+              {
+                "key": "C",
+                "text": "IT'S"
+              },
+              {
+                "key": "D",
+                "text": "T+"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 175,
+            "text": "Từ khoá lệnh nào sau đây là đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "MOV"
+              },
+              {
+                "key": "B",
+                "text": "MOVE"
+              },
+              {
+                "key": "C",
+                "text": "MOE"
+              },
+              {
+                "key": "D",
+                "text": "MOVV"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 181,
+            "text": "Câu lệnh nào sau đây là ĐÚNG?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "MOV DS, 40h"
+              },
+              {
+                "key": "B",
+                "text": "INC AX, 30"
+              },
+              {
+                "key": "C",
+                "text": "MOVE AX, BX"
+              },
+              {
+                "key": "D",
+                "text": "DEC BX"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 187,
+            "text": "Trong đoạn lệnh MOV AX, @DATA / MOV DS, AX thì @DATA là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một biến"
+              },
+              {
+                "key": "B",
+                "text": "Một từ khoá lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Hằng chứa địa chỉ đoạn dữ liệu của chương trình"
+              },
+              {
+                "key": "D",
+                "text": "Một nhãn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 193,
+            "text": "Sau đoạn lệnh MOV AX,4 / MOV BX,5 / DEC BX / ADD AX,BX / INC AX thì AX bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4"
+              },
+              {
+                "key": "B",
+                "text": "9"
+              },
+              {
+                "key": "C",
+                "text": "5"
+              },
+              {
+                "key": "D",
+                "text": "12"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 199,
+            "text": "Với đoạn lệnh MOV AH,1 / INT 21h, nếu nhấn phím số 1 thì mã nhận được chứa trong:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thanh ghi AL"
+              },
+              {
+                "key": "B",
+                "text": "Thanh ghi DX"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi BL"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi CL"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 205,
+            "text": "Hàm 02h của ngắt 21h có chức năng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhận một ký tự từ bàn phím"
+              },
+              {
+                "key": "B",
+                "text": "Hiển thị chuỗi ký tự chứa trong DX"
+              },
+              {
+                "key": "C",
+                "text": "Thoát khỏi chương trình về hệ điều hành"
+              },
+              {
+                "key": "D",
+                "text": "Hiển thị một ký tự có mã ASCII chứa trong DL"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 211,
+            "text": "Hàm 09h của ngắt 21h thực hiện chức năng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhập ký tự từ bàn phím và hiển thị lên màn hình"
+              },
+              {
+                "key": "B",
+                "text": "Nhập ký tự từ bàn phím nhưng không hiển thị"
+              },
+              {
+                "key": "C",
+                "text": "Hiển thị chuỗi ký tự có địa chỉ offset trong DX (kết thúc bằng ký tự $)"
+              },
+              {
+                "key": "D",
+                "text": "Hiển thị một ký tự chứa trong DL"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 217,
+            "text": "Khi dùng hàm 02h của ngắt 21h để hiển thị một ký tự, mã ký tự phải đặt trong thanh ghi:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "DX"
+              },
+              {
+                "key": "B",
+                "text": "DL"
+              },
+              {
+                "key": "C",
+                "text": "AX"
+              },
+              {
+                "key": "D",
+                "text": "AL"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 223,
+            "text": "Đoạn lệnh MOV DL, 65 / MOV AH, 2 / INT 21h hiện ra màn hình:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chữ cái in hoa A"
+              },
+              {
+                "key": "B",
+                "text": "Chữ cái thường a"
+              },
+              {
+                "key": "C",
+                "text": "Không hiện gì"
+              },
+              {
+                "key": "D",
+                "text": "Giá trị số 2"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 229,
+            "text": "Đoạn lệnh MOV AX, 4C00h / INT 21h thực hiện công việc gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hiển thị một ký tự"
+              },
+              {
+                "key": "B",
+                "text": "Nhập một ký tự từ bàn phím"
+              },
+              {
+                "key": "C",
+                "text": "Không làm gì cả"
+              },
+              {
+                "key": "D",
+                "text": "Kết thúc chương trình, trở về DOS"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 235,
+            "text": "Cho VAR1 và VAR2 là các biến kiểu DW. Lệnh nào sau đây là ĐÚNG?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "MOV VAR1, VAR2"
+              },
+              {
+                "key": "B",
+                "text": "ADD 30h, AX"
+              },
+              {
+                "key": "C",
+                "text": "SUB VAR1, AX"
+              },
+              {
+                "key": "D",
+                "text": "MUL AX, BX"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 241,
+            "text": "Sau đoạn lệnh MOV AL,212 / MOV BL,45 / MUL BL, kết quả nằm trong thanh ghi nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "DX"
+              },
+              {
+                "key": "B",
+                "text": "AX"
+              },
+              {
+                "key": "C",
+                "text": "AL"
+              },
+              {
+                "key": "D",
+                "text": "CX"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 247,
+            "text": "Lệnh DIV với số chia 16 bit đặt thương số và số dư ở đâu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thương số trong AX, số dư trong DX"
+              },
+              {
+                "key": "B",
+                "text": "Thương số trong AL, số dư trong AH"
+              },
+              {
+                "key": "C",
+                "text": "Thương số trong AX, số dư trong BX"
+              },
+              {
+                "key": "D",
+                "text": "Thương số trong CX, số dư trong BX"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 253,
+            "text": "Lệnh XOR CX, CX có tác dụng gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trừ hai toán hạng cho nhau"
+              },
+              {
+                "key": "B",
+                "text": "Thực hiện phép OR giữa hai thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Tăng CX lên 1"
+              },
+              {
+                "key": "D",
+                "text": "Xoá thanh ghi CX"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 259,
+            "text": "Đoạn lệnh CMP AX,0 / JNL END_C / NEG AX / END_C: mô phỏng cấu trúc nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cấu trúc CASE"
+              },
+              {
+                "key": "B",
+                "text": "Cấu trúc WHILE-DO"
+              },
+              {
+                "key": "C",
+                "text": "Cấu trúc IF-THEN"
+              },
+              {
+                "key": "D",
+                "text": "Cấu trúc REPEAT-UNTIL"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 265,
+            "text": "CPU 8086 của Intel có bao nhiêu thanh ghi 16 bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "24"
+              },
+              {
+                "key": "B",
+                "text": "14"
+              },
+              {
+                "key": "C",
+                "text": "32"
+              },
+              {
+                "key": "D",
+                "text": "8"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 271,
+            "text": "Trong 8086, nhóm thanh ghi đa dụng gồm bao nhiêu thanh ghi 16 bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4"
+              },
+              {
+                "key": "B",
+                "text": "16"
+              },
+              {
+                "key": "C",
+                "text": "14"
+              },
+              {
+                "key": "D",
+                "text": "8"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 277,
+            "text": "So với địa chỉ đáy ngăn xếp, địa chỉ đỉnh ngăn xếp nằm ở đâu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ở địa chỉ cao hơn địa chỉ đáy"
+              },
+              {
+                "key": "B",
+                "text": "Luôn bằng địa chỉ đáy"
+              },
+              {
+                "key": "C",
+                "text": "Luôn bằng 0"
+              },
+              {
+                "key": "D",
+                "text": "Ở địa chỉ thấp hơn địa chỉ đáy"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 283,
+            "text": "Nhóm thanh ghi đa dụng của 8086 là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "SI, DI"
+              },
+              {
+                "key": "B",
+                "text": "CS, DS, ES, SS"
+              },
+              {
+                "key": "C",
+                "text": "AX, BX, CX, DX"
+              },
+              {
+                "key": "D",
+                "text": "Các thanh ghi cờ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 289,
+            "text": "Nhóm thanh ghi đoạn của 8086 là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "AX, BX, CX, DX"
+              },
+              {
+                "key": "B",
+                "text": "CS, DS, ES, SS"
+              },
+              {
+                "key": "C",
+                "text": "SI, DI"
+              },
+              {
+                "key": "D",
+                "text": "Các thanh ghi cờ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 295,
+            "text": "Cờ CF được bật lên khi:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Phép toán có nhớ hoặc mượn ra khỏi bit cao nhất"
+              },
+              {
+                "key": "B",
+                "text": "Phép toán có nhớ hoặc mượn ở bit 3"
+              },
+              {
+                "key": "C",
+                "text": "Kết quả có bit cao nhất là 1"
+              },
+              {
+                "key": "D",
+                "text": "Kết quả của phép toán có dấu bị sai"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          },
+          {
+            "startLine": 301,
+            "text": "Cờ SF được bật lên khi:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có nhớ hoặc mượn ra khỏi bit cao nhất"
+              },
+              {
+                "key": "B",
+                "text": "Có nhớ hoặc mượn ở bit 3"
+              },
+              {
+                "key": "C",
+                "text": "Kết quả của phép toán có dấu bị sai"
+              },
+              {
+                "key": "D",
+                "text": "Bit cao nhất của kết quả bằng 1 (kết quả âm)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-51",
+            "clusterId": null
+          },
+          {
+            "startLine": 307,
+            "text": "Giả sử AX = FFFFh, BX = FFFFh, kết quả AX + BX = 1FFFEh. Cờ CF bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "1"
+              },
+              {
+                "key": "D",
+                "text": "3"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-52",
+            "clusterId": null
+          },
+          {
+            "startLine": 313,
+            "text": "Giả sử AX = FFFFh, BX = FFFFh, kết quả AX + BX = 1FFFEh. Cờ SF bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0"
+              },
+              {
+                "key": "B",
+                "text": "1"
+              },
+              {
+                "key": "C",
+                "text": "2"
+              },
+              {
+                "key": "D",
+                "text": "F"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-53",
+            "clusterId": null
+          },
+          {
+            "startLine": 319,
+            "text": "Giả sử AX = FFFFh, BX = FFFFh, kết quả AX + BX = 1FFFEh. Cờ OF bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0"
+              },
+              {
+                "key": "B",
+                "text": "1"
+              },
+              {
+                "key": "C",
+                "text": "2"
+              },
+              {
+                "key": "D",
+                "text": "F"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-54",
+            "clusterId": null
+          },
+          {
+            "startLine": 325,
+            "text": "Ngắt 21h của DOS là loại ngắt nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ngắt cứng"
+              },
+              {
+                "key": "B",
+                "text": "Cả ngắt mềm và ngắt cứng"
+              },
+              {
+                "key": "C",
+                "text": "Không phải ngắt nào"
+              },
+              {
+                "key": "D",
+                "text": "Ngắt mềm"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 331,
+            "text": "Phát biểu nào sau đây về các thanh ghi của 8086 là SAI?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thanh ghi SS chứa vị trí cơ sở của ngăn xếp"
+              },
+              {
+                "key": "B",
+                "text": "Thanh ghi ES dùng làm vị trí cơ sở bổ sung cho các biến nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi CS lưu địa chỉ offset của các biến bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi DS lưu đoạn dữ liệu mặc định"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 337,
+            "text": "Biến trong hợp ngữ là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một tên xuất hiện trong vùng mã của chương trình"
+              },
+              {
+                "key": "B",
+                "text": "Một vị trí trong vùng dữ liệu của chương trình đã được gán một tên"
+              },
+              {
+                "key": "C",
+                "text": "Một từ có ý nghĩa được định nghĩa sẵn đối với trình hợp dịch"
+              },
+              {
+                "key": "D",
+                "text": "Một thanh ghi trong CPU"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 343,
+            "text": "Nhãn trong hợp ngữ là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một tên xuất hiện trong vùng mã của chương trình"
+              },
+              {
+                "key": "B",
+                "text": "Một vị trí trong vùng dữ liệu đã được gán một tên"
+              },
+              {
+                "key": "C",
+                "text": "Một từ có ý nghĩa được định nghĩa sẵn đối với trình hợp dịch"
+              },
+              {
+                "key": "D",
+                "text": "Một thanh ghi trong CPU"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-58",
+            "clusterId": null
+          },
+          {
+            "startLine": 349,
+            "text": "Từ khoá trong hợp ngữ là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một vị trí trong vùng dữ liệu đã được gán một tên"
+              },
+              {
+                "key": "B",
+                "text": "Một tên xuất hiện trong vùng mã của chương trình"
+              },
+              {
+                "key": "C",
+                "text": "Một thanh ghi trong CPU"
+              },
+              {
+                "key": "D",
+                "text": "Một từ có ý nghĩa được định nghĩa sẵn đối với trình hợp dịch"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-59",
+            "clusterId": null
+          },
+          {
+            "startLine": 355,
+            "text": "Với khai báo intArray1 db 16 dup(0), toán tử SIZE của intArray1 cho kết quả:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "64"
+              },
+              {
+                "key": "B",
+                "text": "48"
+              },
+              {
+                "key": "C",
+                "text": "16"
+              },
+              {
+                "key": "D",
+                "text": "128"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 361,
+            "text": "Giả sử AL = 0CBh và CF = 1. Sau lệnh SHR AL, 1 thì AL bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0CBh"
+              },
+              {
+                "key": "B",
+                "text": "65h"
+              },
+              {
+                "key": "C",
+                "text": "33h"
+              },
+              {
+                "key": "D",
+                "text": "0BFh"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 367,
+            "text": "Đoạn lệnh MOV CL,4 / MOV AL,1 / SHL AL,CL cho AL bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "16"
+              },
+              {
+                "key": "B",
+                "text": "10"
+              },
+              {
+                "key": "C",
+                "text": "4"
+              },
+              {
+                "key": "D",
+                "text": "0FCh"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-62",
+            "clusterId": null
+          },
+          {
+            "startLine": 373,
+            "text": "Đoạn lệnh MOV CL,3 / MOV AL,10h / SHL AL,CL cho AL bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "10h"
+              },
+              {
+                "key": "B",
+                "text": "0"
+              },
+              {
+                "key": "C",
+                "text": "4h"
+              },
+              {
+                "key": "D",
+                "text": "128"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-63",
+            "clusterId": null
+          },
+          {
+            "startLine": 379,
+            "text": "Các địa chỉ đoạn liên tiếp nhau trong bộ nhớ cách nhau bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "20h"
+              },
+              {
+                "key": "B",
+                "text": "0"
+              },
+              {
+                "key": "C",
+                "text": "10h"
+              },
+              {
+                "key": "D",
+                "text": "64KB"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 385,
+            "text": "Kích thước của mỗi đoạn bộ nhớ trong 8086 là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "32KB"
+              },
+              {
+                "key": "B",
+                "text": "64KB"
+              },
+              {
+                "key": "C",
+                "text": "16KB"
+              },
+              {
+                "key": "D",
+                "text": "1MB"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 391,
+            "text": "Cặp thanh ghi DS:SI trong kiến trúc 16 bit trỏ tới:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ô nhớ trong đoạn dữ liệu nguồn"
+              },
+              {
+                "key": "B",
+                "text": "Ô nhớ trong đoạn dữ liệu đích"
+              },
+              {
+                "key": "C",
+                "text": "Lệnh tiếp theo cần thực hiện"
+              },
+              {
+                "key": "D",
+                "text": "Đỉnh của ngăn xếp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 397,
+            "text": "Chức năng của khối ALU trong vi xử lý 16 bit là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Giải mã lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Đếm lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Làm bộ nhớ đệm lệnh trong quá trình giải mã"
+              },
+              {
+                "key": "D",
+                "text": "Thực hiện các phép tính logic và số học"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 403,
+            "text": "Chức năng của khối giải mã lệnh (ID) trong vi xử lý 16 bit là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đếm lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Thực hiện các phép tính logic và số học"
+              },
+              {
+                "key": "C",
+                "text": "Giải mã lệnh"
+              },
+              {
+                "key": "D",
+                "text": "Làm bộ nhớ đệm lệnh"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 409,
+            "text": "Chức năng của khối EU trong vi xử lý 16 bit là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Giải mã các lệnh đọc từ bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Thực hiện các lệnh đã được giải mã"
+              },
+              {
+                "key": "C",
+                "text": "Chỉ thực hiện các phép tính logic"
+              },
+              {
+                "key": "D",
+                "text": "Chỉ thực hiện các phép tính số học"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 415,
+            "text": "Chức năng của khối CU trong vi xử lý 16 bit là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Điều khiển việc đọc lệnh và dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Thực hiện các phép tính số học"
+              },
+              {
+                "key": "C",
+                "text": "Thực hiện các phép tính logic"
+              },
+              {
+                "key": "D",
+                "text": "Giải mã các lệnh đã đọc vào"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 421,
+            "text": "Tín hiệu RD/WR trên bus điều khiển của CPU có chức năng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Điều khiển việc giải mã dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Điều khiển việc đếm lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Điều khiển việc treo CPU"
+              },
+              {
+                "key": "D",
+                "text": "Điều khiển việc đọc/ghi dữ liệu"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 427,
+            "text": "Trong quá trình xử lý dữ liệu, một ô nhớ được coi là có kích cỡ:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "16 bit"
+              },
+              {
+                "key": "B",
+                "text": "20 bit"
+              },
+              {
+                "key": "C",
+                "text": "8 bit"
+              },
+              {
+                "key": "D",
+                "text": "24 bit"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 433,
+            "text": "Lệnh nào nạp địa chỉ offset của toán hạng bộ nhớ vào thanh ghi 16 bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "XCHG"
+              },
+              {
+                "key": "B",
+                "text": "LEA"
+              },
+              {
+                "key": "C",
+                "text": "PUSH"
+              },
+              {
+                "key": "D",
+                "text": "NEG"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 439,
+            "text": "Giả sử AH = 02 và AL = 03. Sau lệnh MUL AH thì AX bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0006H"
+              },
+              {
+                "key": "B",
+                "text": "0203H"
+              },
+              {
+                "key": "C",
+                "text": "0005H"
+              },
+              {
+                "key": "D",
+                "text": "0302H"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 445,
+            "text": "AL chứa mã ASCII của một chữ số từ 0 đến 9. Sau lệnh AND AL, 0FH thì AL là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vẫn là mã ASCII của chữ số đó"
+              },
+              {
+                "key": "B",
+                "text": "Luôn bằng 0FH"
+              },
+              {
+                "key": "C",
+                "text": "Luôn bằng 0"
+              },
+              {
+                "key": "D",
+                "text": "Giá trị số tương ứng (mã BCD của chữ số đó)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-75",
+            "clusterId": null
+          }
+        ]
+      }
+    }
+  }
+}
