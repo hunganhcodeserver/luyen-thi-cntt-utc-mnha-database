@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T03:28:59.028Z",
-  "updatedAt": "2026-12-02T03:29:00.234Z",
+  "updatedAt": "2026-12-02T04:11:37.998Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -625,6 +625,276 @@
           },
           {
             "startLine": 121,
+            "text": "Hệ thống vào/ra của máy tính không bao gồm đồng thời các thiết bị sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đĩa từ, Loa, Đĩa CD-ROM"
+              },
+              {
+                "key": "B",
+                "text": "Màn hình, RAM, Máy in"
+              },
+              {
+                "key": "C",
+                "text": "CPU, Chuột, Máy quét ảnh"
+              },
+              {
+                "key": "D",
+                "text": "ROM, RAM, Các thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 127,
+            "text": "Trong máy tính, có các loại bus liên kết hệ thống như sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chỉ dẫn, Chức năng, Điều khiển"
+              },
+              {
+                "key": "B",
+                "text": "Điều khiển, Dữ liệu, Địa chỉ"
+              },
+              {
+                "key": "C",
+                "text": "Dữ liệu, Phụ thuộc, Điều khiển"
+              },
+              {
+                "key": "D",
+                "text": "Dữ liệu, Điều khiển, Phụ trợ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 133,
+            "text": "Các hoạt động của máy tính gồm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ngắt, Giải mã lệnh, Vào/ra"
+              },
+              {
+                "key": "B",
+                "text": "Xử lý số liệu, Ngắt, Thực hiện chương trình"
+              },
+              {
+                "key": "C",
+                "text": "Thực hiện chương trình, ngắt, vào/ra"
+              },
+              {
+                "key": "D",
+                "text": "Tính toán kết quả, Lưu trữ dữ liệu, vào/ra"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 139,
+            "text": "Bộ đếm chương trình của máy tính không phải là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thanh ghi chứa địa chỉ lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Thanh ghi chứa lệnh sắp thực hiện"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi chứa địa chỉ lệnh sắp thực hiện"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 145,
+            "text": "Có các loại ngắt sau trong máy tính:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ngắt cứng, ngắt mềm, ngắt trung gian"
+              },
+              {
+                "key": "B",
+                "text": "Ngắt ngoại lệ, ngắt cứng, ngắt INTR"
+              },
+              {
+                "key": "C",
+                "text": "Ngắt mềm, ngắt NMI, ngắt cứng"
+              },
+              {
+                "key": "D",
+                "text": "Ngắt cứng, ngắt mềm, ngắt ngoại lệ"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 151,
+            "text": "Trong máy tính, ngắt NMI là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ngắt ngoại lệ không chắn được"
+              },
+              {
+                "key": "B",
+                "text": "Ngắt mềm không chắn được"
+              },
+              {
+                "key": "C",
+                "text": "Ngắt cứng không chắn được"
+              },
+              {
+                "key": "D",
+                "text": "Ngắt mềm chắn được"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 157,
+            "text": "Khi Bộ xử lý đang thực hiện chương trình, nếu có ngắt (không bị cấm) gửi đến, thì nó:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thực hiện xong chương trình rồi thực hiện ngắt"
+              },
+              {
+                "key": "B",
+                "text": "Từ chối ngắt, không phục vụ"
+              },
+              {
+                "key": "C",
+                "text": "Phục vụ ngắt ngay, sau đó thực hiện chương trình"
+              },
+              {
+                "key": "D",
+                "text": "Thực hiện xong lệnh hiện tại, rồi phục vụ ngắt, cuối cùng quay lại thực hiện tiếp chương trình"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 163,
+            "text": "Đối với các tín hiệu điều khiển, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "MEMR là tín hiệu đọc lệnh (dữ liệu) từ bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "MEMW là tín hiệu đọc lệnh từ bộ nhớ"
+              },
+              {
+                "key": "C",
+                "text": "IOR là tín hiệu đọc dữ liệu từ cổng vào ra"
+              },
+              {
+                "key": "D",
+                "text": "IOW là tín hiệu ghi dữ liệu ra cổng vào ra"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 169,
+            "text": "Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "INTR là tín hiệu cứng chắn được"
+              },
+              {
+                "key": "B",
+                "text": "INTR là tín hiệu ngắt mềm"
+              },
+              {
+                "key": "C",
+                "text": "INTR là tín hiệu ngắt cứng không chắn được"
+              },
+              {
+                "key": "D",
+                "text": "INTR là một tín hiệu ngắt ngoại lệ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 175,
             "text": "Trong kiến trúc máy tính, thành phần nào chịu trách nhiệm điều phối và thực hiện các lệnh?",
             "image": null,
             "options": [
@@ -650,11 +920,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-21",
+            "id": "mcq-30",
             "clusterId": null
           },
           {
-            "startLine": 127,
+            "startLine": 181,
             "text": "Chức năng của ALU trong máy tính là:",
             "image": null,
             "options": [
@@ -680,11 +950,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-22",
+            "id": "mcq-31",
             "clusterId": null
           },
           {
-            "startLine": 133,
+            "startLine": 187,
             "text": "Trong hệ thống máy tính, bộ nhớ cache có chức năng gì?",
             "image": null,
             "options": [
@@ -710,11 +980,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-23",
+            "id": "mcq-32",
             "clusterId": null
           },
           {
-            "startLine": 139,
+            "startLine": 193,
             "text": "Phát biểu nào sau đây thuộc nội dung của nguyên lý Von Newmann?",
             "image": null,
             "options": [
@@ -740,11 +1010,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-24",
+            "id": "mcq-33",
             "clusterId": null
           },
           {
-            "startLine": 145,
+            "startLine": 199,
             "text": "Một trong các nội dung của nguyên lý Von Newmann là:",
             "image": null,
             "options": [
@@ -770,11 +1040,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-25",
+            "id": "mcq-34",
             "clusterId": null
           },
           {
-            "startLine": 151,
+            "startLine": 205,
             "text": "Trong các phát biểu sau, phát biểu nào thuộc nội dung của nguyên lý Von Newmann?",
             "image": null,
             "options": [
@@ -800,11 +1070,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-26",
+            "id": "mcq-35",
             "clusterId": null
           },
           {
-            "startLine": 157,
+            "startLine": 211,
             "text": "Trong các phát biểu sau, phát biểu nào không thuộc nội dung của nguyên lý Von Newmann?",
             "image": null,
             "options": [
@@ -830,11 +1100,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-27",
+            "id": "mcq-36",
             "clusterId": null
           },
           {
-            "startLine": 163,
+            "startLine": 217,
             "text": "Theo nguyên lý Von Newmann",
             "image": null,
             "options": [
@@ -860,11 +1130,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-28",
+            "id": "mcq-37",
             "clusterId": null
           },
           {
-            "startLine": 169,
+            "startLine": 223,
             "text": "Theo nguyên lý Von Newmann, để thay đổi thứ tự các lệnh được thực hiện, ta chỉ cần:",
             "image": null,
             "options": [
@@ -890,11 +1160,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-29",
+            "id": "mcq-38",
             "clusterId": null
           },
           {
-            "startLine": 175,
+            "startLine": 229,
             "text": "Theo nguyên lý Von Newmann, để truy cập một khối dữ liệu, ta cần:",
             "image": null,
             "options": [
@@ -920,11 +1190,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-30",
+            "id": "mcq-39",
             "clusterId": null
           },
           {
-            "startLine": 181,
+            "startLine": 235,
             "text": "Theo nguyên lý Von Newmann, đơn vị điều khiển CU thực hiện lệnh theo các bước",
             "image": null,
             "options": [
@@ -950,11 +1220,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-31",
+            "id": "mcq-40",
             "clusterId": null
           },
           {
-            "startLine": 187,
+            "startLine": 241,
             "text": "Máy tính Von Newmann là máy tính:",
             "image": null,
             "options": [
@@ -980,11 +1250,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-32",
+            "id": "mcq-41",
             "clusterId": null
           },
           {
-            "startLine": 193,
+            "startLine": 247,
             "text": "Chọn một phương án đúng trong các phương án sau:",
             "image": null,
             "options": [
@@ -1010,11 +1280,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-33",
+            "id": "mcq-42",
             "clusterId": null
           },
           {
-            "startLine": 199,
+            "startLine": 253,
             "text": "Phát biểu nào sau đây là sai?",
             "image": null,
             "options": [
@@ -1040,11 +1310,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-34",
+            "id": "mcq-43",
             "clusterId": null
           },
           {
-            "startLine": 205,
+            "startLine": 259,
             "text": "Phát biểu nào sau đây là không chính xác?",
             "image": null,
             "options": [
@@ -1070,11 +1340,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-35",
+            "id": "mcq-44",
             "clusterId": null
           },
           {
-            "startLine": 211,
+            "startLine": 265,
             "text": "Phát biểu nào sau đây là đúng?",
             "image": null,
             "options": [
@@ -1100,11 +1370,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-36",
+            "id": "mcq-45",
             "clusterId": null
           },
           {
-            "startLine": 217,
+            "startLine": 271,
             "text": "Máy tính đầu tiên ENIAC có bộ nhớ",
             "image": null,
             "options": [
@@ -1130,11 +1400,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-37",
+            "id": "mcq-46",
             "clusterId": null
           },
           {
-            "startLine": 223,
+            "startLine": 277,
             "text": "Máy tính đầu tiên ENIAC sử dụng linh kiện nào trong số các linh kiện sau?",
             "image": null,
             "options": [
@@ -1160,11 +1430,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-38",
+            "id": "mcq-47",
             "clusterId": null
           },
           {
-            "startLine": 229,
+            "startLine": 283,
             "text": "Máy tính đầu tiên ENIAC có khả năng thực hiện",
             "image": null,
             "options": [
@@ -1190,11 +1460,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-39",
+            "id": "mcq-48",
             "clusterId": null
           },
           {
-            "startLine": 235,
+            "startLine": 289,
             "text": "Máy tính đầu tiên ENIAC có",
             "image": null,
             "options": [
@@ -1220,11 +1490,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-40",
+            "id": "mcq-49",
             "clusterId": null
           },
           {
-            "startLine": 241,
+            "startLine": 295,
             "text": "Máy tính đầu tiên ENIAC được lập trình theo phương pháp:",
             "image": null,
             "options": [
@@ -1250,11 +1520,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-41",
+            "id": "mcq-50",
             "clusterId": null
           },
           {
-            "startLine": 247,
+            "startLine": 301,
             "text": "Máy tính đầu tiên ENIAC được hoàn thành năm nào",
             "image": null,
             "options": [
@@ -1280,11 +1550,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-42",
+            "id": "mcq-51",
             "clusterId": null
           },
           {
-            "startLine": 253,
+            "startLine": 307,
             "text": "Máy tính ENIAC là máy tính:",
             "image": null,
             "options": [
@@ -1310,11 +1580,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-43",
+            "id": "mcq-52",
             "clusterId": null
           },
           {
-            "startLine": 259,
+            "startLine": 313,
             "text": "Máy tính nào được coi là máy tính điện tử đầu tiên trên thế giới?",
             "image": null,
             "options": [
@@ -1340,11 +1610,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-44",
+            "id": "mcq-53",
             "clusterId": null
           },
           {
-            "startLine": 265,
+            "startLine": 319,
             "text": "Máy tính IAS (Institute for Advanced Studies) được bắt đầu chế tạo năm nào?",
             "image": null,
             "options": [
@@ -1370,11 +1640,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-45",
+            "id": "mcq-54",
             "clusterId": null
           },
           {
-            "startLine": 271,
+            "startLine": 325,
             "text": "Máy tính IAS có bộ nhớ",
             "image": null,
             "options": [
@@ -1400,11 +1670,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-46",
+            "id": "mcq-55",
             "clusterId": null
           },
           {
-            "startLine": 277,
+            "startLine": 331,
             "text": "Máy tính IAS (Institute for Advanced Studies) được lập trình theo phương pháp:",
             "image": null,
             "options": [
@@ -1430,11 +1700,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-47",
+            "id": "mcq-56",
             "clusterId": null
           },
           {
-            "startLine": 283,
+            "startLine": 337,
             "text": "Người ta đánh giá sự phát triển của máy tính điện tử số qua các giai đoạn dựa vào tiêu chí nào trong các tiêu chí sau đây?",
             "image": null,
             "options": [
@@ -1460,11 +1730,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-48",
+            "id": "mcq-57",
             "clusterId": null
           },
           {
-            "startLine": 289,
+            "startLine": 343,
             "text": "Cho đến nay, máy tính đã phát triển qua:",
             "image": null,
             "options": [
@@ -1490,11 +1760,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-49",
+            "id": "mcq-58",
             "clusterId": null
           },
           {
-            "startLine": 295,
+            "startLine": 349,
             "text": "Thế hệ máy tính thứ nhất được gọi là thế hệ",
             "image": null,
             "options": [
@@ -1520,11 +1790,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-50",
+            "id": "mcq-59",
             "clusterId": null
           },
           {
-            "startLine": 301,
+            "startLine": 355,
             "text": "Máy tính thế hệ thứ nhất sử dụng linh kiện chủ yếu là gì?",
             "image": null,
             "options": [
@@ -1550,11 +1820,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-51",
+            "id": "mcq-60",
             "clusterId": null
           },
           {
-            "startLine": 307,
+            "startLine": 361,
             "text": "Thế hệ máy tính thứ hai được gọi là thế hệ",
             "image": null,
             "options": [
@@ -1580,11 +1850,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-52",
+            "id": "mcq-61",
             "clusterId": null
           },
           {
-            "startLine": 313,
+            "startLine": 367,
             "text": "Thế hệ máy tính thứ ba được gọi là thế hệ",
             "image": null,
             "options": [
@@ -1610,11 +1880,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-53",
+            "id": "mcq-62",
             "clusterId": null
           },
           {
-            "startLine": 319,
+            "startLine": 373,
             "text": "Thế hệ máy tính thứ tư được gọi là thế hệ",
             "image": null,
             "options": [
@@ -1640,11 +1910,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-54",
+            "id": "mcq-63",
             "clusterId": null
           },
           {
-            "startLine": 325,
+            "startLine": 379,
             "text": "Trong các giai đoạn phát triển của máy tính, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
@@ -1670,11 +1940,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-55",
+            "id": "mcq-64",
             "clusterId": null
           },
           {
-            "startLine": 331,
+            "startLine": 385,
             "text": "Trong các giai đoạn phát triển của máy tính, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
@@ -1700,11 +1970,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-56",
+            "id": "mcq-65",
             "clusterId": null
           },
           {
-            "startLine": 337,
+            "startLine": 391,
             "text": "Ngôn ngữ bậc cao ra đời cùng thời kỳ thế hệ máy tính nào?",
             "image": null,
             "options": [
@@ -1730,11 +2000,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-57",
+            "id": "mcq-66",
             "clusterId": null
           },
           {
-            "startLine": 343,
+            "startLine": 397,
             "text": "Theo luật Moore, số lượng transistor sẽ tăng gấp đôi sau mỗi:",
             "image": null,
             "options": [
@@ -1760,11 +2030,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-58",
+            "id": "mcq-67",
             "clusterId": null
           },
           {
-            "startLine": 349,
+            "startLine": 403,
             "text": "Bộ vi xử lý đầu tiên Intel 4004 được ra đời vào năm",
             "image": null,
             "options": [
@@ -1790,11 +2060,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-59",
+            "id": "mcq-68",
             "clusterId": null
           },
           {
-            "startLine": 355,
+            "startLine": 409,
             "text": "Bộ vi xử lý Intel 8008/8080 có kiến trúc là",
             "image": null,
             "options": [
@@ -1820,11 +2090,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-60",
+            "id": "mcq-69",
             "clusterId": null
           },
           {
-            "startLine": 361,
+            "startLine": 415,
             "text": "Bộ vi xử lý Intel 8085 có kiến trúc là",
             "image": null,
             "options": [
@@ -1850,11 +2120,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-61",
+            "id": "mcq-70",
             "clusterId": null
           },
           {
-            "startLine": 367,
+            "startLine": 421,
             "text": "Bộ vi xử lý Intel 8086/8088 có kiến trúc là",
             "image": null,
             "options": [
@@ -1880,11 +2150,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-62",
+            "id": "mcq-71",
             "clusterId": null
           },
           {
-            "startLine": 373,
+            "startLine": 427,
             "text": "Bộ vi xử lý Intel 80186/80286 có kiến trúc là",
             "image": null,
             "options": [
@@ -1910,11 +2180,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-63",
+            "id": "mcq-72",
             "clusterId": null
           },
           {
-            "startLine": 379,
+            "startLine": 433,
             "text": "Bộ vi xử lý Intel Pentium, Pentium II có kiến trúc là",
             "image": null,
             "options": [
@@ -1940,11 +2210,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-64",
+            "id": "mcq-73",
             "clusterId": null
           },
           {
-            "startLine": 385,
+            "startLine": 439,
             "text": "Các dòng máy tính nào sau đây không có khả năng xử lý dấu phẩy động:",
             "image": null,
             "options": [
@@ -1970,11 +2240,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-65",
+            "id": "mcq-74",
             "clusterId": null
           },
           {
-            "startLine": 391,
+            "startLine": 445,
             "text": "Các dòng máy tính nào sau đây có khả năng xử lý dấu phẩy động (chọn câu trả lời chính xác nhất):",
             "image": null,
             "options": [
@@ -2000,7 +2270,7 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-66",
+            "id": "mcq-75",
             "clusterId": null
           }
         ]
