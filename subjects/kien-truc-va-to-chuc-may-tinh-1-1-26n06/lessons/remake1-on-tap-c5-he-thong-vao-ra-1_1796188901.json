@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T05:21:41.940Z",
-  "updatedAt": "2026-12-02T05:21:43.229Z",
+  "updatedAt": "2026-12-02T12:28:24.205Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -25,28 +25,28 @@
         "questions": [
           {
             "startLine": 1,
-            "text": "Không thể nối trực tiếp thiết bị ngoại vi (TBNV) với bus hệ thống, lý do chính là:",
+            "text": "Đối với bộ nhớ ROM, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "TBNV khác BXL về tốc độ trao đổi và khuôn dạng dữ liệu"
+                "text": "Có tất cả 5 loại ROM"
               },
               {
                 "key": "B",
-                "text": "TBNV luôn nhanh hơn BXL và bộ nhớ"
+                "text": "Là loại bộ nhớ khả biến"
               },
               {
                 "key": "C",
-                "text": "TBNV không có nguồn điện riêng"
+                "text": "Là nơi chứa các chương trình hệ thống (BIOS)"
               },
               {
                 "key": "D",
-                "text": "Bus hệ thống không có đường dữ liệu"
+                "text": "Là nơi chứa các vi chương trình"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -55,28 +55,28 @@
           },
           {
             "startLine": 7,
-            "text": "Chức năng của modul vào/ra là:",
+            "text": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Chỉ lưu trữ chương trình của người dùng"
+                "text": "Có thể dùng điện để xoá PROM"
               },
               {
                 "key": "B",
-                "text": "Chỉ thực hiện các phép tính số học và logic"
+                "text": "PROM là loại ROM có thể xoá và ghi lại nhiều lần"
               },
               {
                 "key": "C",
-                "text": "Chỉ nối ghép giữa bộ nhớ chính và bộ nhớ cache"
+                "text": "EPROM là loại ROM có thể xoá và ghi lại nhiều lần"
               },
               {
                 "key": "D",
-                "text": "Nối ghép với BXL và hệ thống nhớ, đồng thời nối ghép với một hoặc nhiều TBNV"
+                "text": "Có thể dùng điện để xoá EPROM"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -85,28 +85,28 @@
           },
           {
             "startLine": 13,
-            "text": "Các thành phần cơ bản của một TBNV là:",
+            "text": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Bộ chuyển đổi địa chỉ, logic ghi, bộ đếm lùi"
+                "text": "Là loại bộ nhớ không khả biến"
               },
               {
                 "key": "B",
-                "text": "ALU, tập thanh ghi, đơn vị điều khiển"
+                "text": "Là nơi lưu giữ thông tin tạm thời"
               },
               {
                 "key": "C",
-                "text": "Bộ chuyển đổi tín hiệu, khối logic điều khiển, bộ đệm dữ liệu"
+                "text": "Có hai loại RAM"
               },
               {
                 "key": "D",
-                "text": "Bộ đệm lệnh, bộ giải mã lệnh, bộ đếm chương trình"
+                "text": "Là bộ nhớ đọc/ghi tuỳ ý"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -115,28 +115,28 @@
           },
           {
             "startLine": 19,
-            "text": "Về chức năng của modul vào/ra, phát biểu nào sau đây là SAI?",
+            "text": "Đối với bộ nhớ RAM, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Điều khiển và định thời"
+                "text": "Là loại bộ nhớ không khả biến"
               },
               {
                 "key": "B",
-                "text": "Một modul chỉ có thể nối ghép với đúng một TBNV"
+                "text": "RAM là viết tắt của: Read Access Memory"
               },
               {
                 "key": "C",
-                "text": "Trao đổi thông tin với BXL và với TBNV"
+                "text": "SRAM được chế tạo từ các tụ điện"
               },
               {
                 "key": "D",
-                "text": "Đệm dữ liệu và phát hiện lỗi của TBNV"
+                "text": "Là nơi lưu giữ thông tin mà máy tính đang xử lý"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -145,28 +145,28 @@
           },
           {
             "startLine": 25,
-            "text": "Các phương pháp địa chỉ hoá cổng vào/ra gồm:",
+            "text": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Vào/ra riêng biệt (cách biệt) và vào/ra theo bản đồ bộ nhớ"
+                "text": "Được chế tạo từ mạch lật"
               },
               {
                 "key": "B",
-                "text": "Vào/ra theo bản đồ thanh ghi và vào/ra theo bản đồ đĩa"
+                "text": "Được chế tạo từ transistor"
               },
               {
                 "key": "C",
-                "text": "Chỉ có vào/ra theo bản đồ bộ nhớ"
+                "text": "Được chế tạo từ diode"
               },
               {
                 "key": "D",
-                "text": "Vào/ra tuần tự và vào/ra ngẫu nhiên"
+                "text": "Cả b và c"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -175,28 +175,28 @@
           },
           {
             "startLine": 31,
-            "text": "Về phương pháp vào/ra riêng biệt, phát biểu nào sau đây là SAI?",
+            "text": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Không gian địa chỉ cổng nằm ngoài không gian địa chỉ bộ nhớ"
+                "text": "DRAM được chế tạo từ mạch lật"
               },
               {
                 "key": "B",
-                "text": "Tín hiệu truy nhập cổng khác với tín hiệu truy nhập bộ nhớ"
+                "text": "DRAM được chế tạo từ tụ điện"
               },
               {
                 "key": "C",
-                "text": "Sử dụng các lệnh vào/ra chuyên dụng"
+                "text": "SRAM được chế tạo từ mạch lật"
               },
               {
                 "key": "D",
-                "text": "Dùng các lệnh truy nhập bộ nhớ để truy nhập cổng"
+                "text": "SRAM không cần phải làm tươi"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -205,28 +205,28 @@
           },
           {
             "startLine": 37,
-            "text": "Về phương pháp vào/ra riêng biệt, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Cho chip nhớ SRAM có dung lượng 64K x 4 bit, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Không gian địa chỉ cổng nằm trong không gian địa chỉ bộ nhớ"
+                "text": "Các đường địa chỉ là: A₀ -> A₁₅"
               },
               {
                 "key": "B",
-                "text": "CPU dùng các lệnh truy nhập bộ nhớ để truy nhập cổng"
+                "text": "Các đường địa chỉ là: D₀ -> D₁₅"
               },
               {
                 "key": "C",
-                "text": "CPU dùng các lệnh vào/ra chuyên dụng để truy nhập cổng"
+                "text": "Các đường dữ liệu là: A₀ -> A₃"
               },
               {
                 "key": "D",
-                "text": "Cổng và bộ nhớ dùng chung một tín hiệu truy nhập"
+                "text": "Các đường dữ liệu là: D₁ -> D₈"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -235,28 +235,28 @@
           },
           {
             "startLine": 43,
-            "text": "Về phương pháp vào/ra theo bản đồ bộ nhớ, phát biểu nào sau đây là SAI?",
+            "text": "Cho chip nhớ SRAM có dung lượng 16K x 8 bit, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Không gian địa chỉ cổng nằm trong không gian địa chỉ bộ nhớ"
+                "text": "Có 14 đường địa chỉ"
               },
               {
                 "key": "B",
-                "text": "Cần có tín hiệu riêng để phân biệt truy nhập cổng với truy nhập bộ nhớ"
+                "text": "Có 8 đường dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Dùng các lệnh truy nhập bộ nhớ để truy nhập cổng"
+                "text": "Các đường địa chỉ là: A₀ -> A₁₃"
               },
               {
                 "key": "D",
-                "text": "Cổng và bộ nhớ dùng chung tín hiệu truy nhập"
+                "text": "Các đường địa chỉ là: A₀ -> A₁₄"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -265,28 +265,28 @@
           },
           {
             "startLine": 49,
-            "text": "Về phương pháp vào/ra theo bản đồ bộ nhớ, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Cho chip nhớ SRAM có các tín hiệu: A₀ -> A₁₃, D₀ -> D₁₅, RD, WE. Phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Dùng các lệnh truy nhập bộ nhớ để truy nhập cổng"
+                "text": "Dung lượng của chip là: 16K x 16 bit"
               },
               {
                 "key": "B",
-                "text": "Không gian địa chỉ cổng nằm ngoài không gian địa chỉ bộ nhớ"
+                "text": "WE là tín hiệu điều khiển ghi dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Phải có tín hiệu phân biệt truy nhập bộ nhớ hay cổng"
+                "text": "RD là tín hiệu điều khiển ghi dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Sử dụng các lệnh vào/ra chuyên dụng"
+                "text": "RD là tín hiệu điều khiển đọc dữ liệu"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -295,28 +295,28 @@
           },
           {
             "startLine": 55,
-            "text": "Có ba phương pháp điều khiển vào/ra là:",
+            "text": "Cho chip nhớ DRAM có các tín hiệu: A₀ -> A₇, D₀ -> D₇, RD, WE. Phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Vào/ra bằng chương trình, bằng hệ thống, bằng DMA"
+                "text": "Dung lượng của chip là: 64K x 8 bit"
               },
               {
                 "key": "B",
-                "text": "Vào/ra bằng ngắt, bằng truy nhập CPU, bằng DMA"
+                "text": "Dung lượng của chip là: 8K x 8 bit"
               },
               {
                 "key": "C",
-                "text": "Vào/ra bằng ngắt, bằng truy nhập CPU, bằng hệ điều hành"
+                "text": "RD là tín hiệu điều khiển ghi dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Vào/ra bằng chương trình, bằng ngắt, bằng DMA"
+                "text": "WE là tín hiệu điều khiển đọc dữ liệu"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -325,28 +325,28 @@
           },
           {
             "startLine": 61,
-            "text": "Với vào/ra bằng chương trình, phát biểu nào sau đây là SAI?",
+            "text": "Xét về chức năng, hệ thống nhớ máy tính có thể có ở:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Dùng lệnh vào/ra trong chương trình để trao đổi dữ liệu với cổng"
+                "text": "Bên trong bộ xử lý, RAM, đĩa từ"
               },
               {
                 "key": "B",
-                "text": "Khi gặp lệnh vào/ra, CPU điều khiển việc trao đổi với TBNV"
+                "text": "Các thanh ghi, bộ nhớ trong, CD-ROM"
               },
               {
                 "key": "C",
-                "text": "TBNV là đối tượng chủ động trong việc trao đổi dữ liệu"
+                "text": "Các thanh ghi, ROM, băng từ"
               },
               {
                 "key": "D",
-                "text": "TBNV là đối tượng bị động trong việc trao đổi dữ liệu"
+                "text": "Các thanh ghi, bộ nhớ trong, bộ nhớ ngoài"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -355,24 +355,24 @@
           },
           {
             "startLine": 67,
-            "text": "Với vào/ra bằng chương trình, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Đối với bộ nhớ cache, xét nguyên lý định vị về thời gian, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Đây là phương pháp trao đổi dữ liệu nhanh nhất"
+                "text": "Thông tin vừa truy nhập thì xác suất bé là sau đó nó sẽ được truy nhập lại"
               },
               {
                 "key": "B",
-                "text": "Đây là phương pháp trao đổi dữ liệu đơn giản nhất"
+                "text": "Thông tin vừa truy nhập thì xác suất lớn là sau đó nó sẽ được truy nhập lại"
               },
               {
                 "key": "C",
-                "text": "Thiết kế mạch của phương pháp này phức tạp"
+                "text": "Thông tin vừa truy nhập thì sau đó chắc chắn nó sẽ không được truy nhập lại"
               },
               {
                 "key": "D",
-                "text": "Phương pháp này không cần lập trình vào/ra"
+                "text": "Thông tin vừa truy nhập thì chắc chắn là sau đó nó được truy nhập lại"
               }
             ],
             "correct": [
@@ -385,28 +385,28 @@
           },
           {
             "startLine": 73,
-            "text": "Với vào/ra bằng ngắt, phát biểu nào sau đây là SAI?",
+            "text": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU phải chờ modul vào/ra ở trạng thái sẵn sàng"
+                "text": "Mức thanh ghi là mức trao đổi nhanh nhất"
               },
               {
                 "key": "B",
-                "text": "TBNV là đối tượng chủ động trong trao đổi dữ liệu"
+                "text": "Mức thanh ghi là mức trao đổi chậm nhất"
               },
               {
                 "key": "C",
-                "text": "CPU không phải chờ trạng thái sẵn sàng của TBNV"
+                "text": "Mức cache được chia thành hai mức"
               },
               {
                 "key": "D",
-                "text": "Modul vào/ra ngắt CPU khi nó sẵn sàng"
+                "text": "Mức cache là mức gần thanh ghi nhất"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -415,28 +415,28 @@
           },
           {
             "startLine": 79,
-            "text": "Với vào/ra bằng ngắt, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CPU là đối tượng chủ động trong trao đổi dữ liệu"
+                "text": "Từ bộ nhớ cache đến bộ nhớ ngoài, tốc độ nhanh dần"
               },
               {
                 "key": "B",
-                "text": "Phương pháp này hoàn toàn xử lý bằng phần cứng"
+                "text": "Từ thanh ghi đến bộ xử lý, tốc độ tăng dần"
               },
               {
                 "key": "C",
-                "text": "Phương pháp này hoàn toàn xử lý bằng phần mềm"
+                "text": "Từ bộ nhớ ngoài đến thanh ghi, dung lượng giảm dần"
               },
               {
                 "key": "D",
-                "text": "TBNV là đối tượng chủ động trong trao đổi dữ liệu"
+                "text": "Từ bộ nhớ trong đến bộ nhớ cache, tần suất truy nhập giảm dần"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -445,84 +445,24 @@
           },
           {
             "startLine": 85,
-            "text": "Với phương pháp nhiều đường yêu cầu ngắt (xác định modul ngắt), phát biểu nào sau đây là ĐÚNG?",
-            "image": null,
+            "text": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185520952.enc",
             "options": [
               {
                 "key": "A",
-                "text": "CPU chỉ có một đường yêu cầu ngắt chung cho mọi modul"
+                "text": "SRAM 4K x 8 bit"
               },
               {
                 "key": "B",
-                "text": "Số lượng thiết bị có thể đáp ứng là rất lớn"
+                "text": "DRAM 4 K x 8 bit"
               },
               {
                 "key": "C",
-                "text": "CPU phải có các đường yêu cầu ngắt riêng cho từng modul vào/ra"
+                "text": "SRAM 2K x 8 bit"
               },
               {
                 "key": "D",
-                "text": "Mỗi modul vào/ra dùng nhiều đường yêu cầu ngắt khác nhau"
-              }
-            ],
-            "correct": [
-              "C"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-15",
-            "clusterId": null
-          },
-          {
-            "startLine": 91,
-            "text": "Với phương pháp kiểm tra vòng bằng phần mềm (xác định modul ngắt), phát biểu nào sau đây là ĐÚNG?",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "BXL kiểm tra đồng thời nhiều modul vào/ra"
-              },
-              {
-                "key": "B",
-                "text": "BXL chạy phần mềm kiểm tra lần lượt từng modul vào/ra"
-              },
-              {
-                "key": "C",
-                "text": "Tốc độ xác định modul ngắt rất nhanh"
-              },
-              {
-                "key": "D",
-                "text": "Việc xác định do phần cứng tự thực hiện, không cần phần mềm"
-              }
-            ],
-            "correct": [
-              "B"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-16",
-            "clusterId": null
-          },
-          {
-            "startLine": 97,
-            "text": "Với phương pháp kiểm tra vòng bằng phần cứng (xác định modul ngắt), phát biểu nào sau đây là ĐÚNG?",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "BXL gửi tín hiệu chấp nhận ngắt qua chuỗi các modul, modul gây ngắt đặt vectơ ngắt lên bus dữ liệu"
-              },
-              {
-                "key": "B",
-                "text": "BXL hỏi lần lượt từng modul bằng phần mềm"
-              },
-              {
-                "key": "C",
-                "text": "Mỗi modul có một đường ngắt riêng nối thẳng tới BXL"
-              },
-              {
-                "key": "D",
-                "text": "Modul gây ngắt xin dùng bus thông qua DMAC"
+                "text": "DRAM 2 K x 8 bit"
               }
             ],
             "correct": [
@@ -530,29 +470,29 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-17",
+            "id": "mcq-15",
             "clusterId": null
           },
           {
-            "startLine": 103,
-            "text": "Hình vẽ sau là sơ đồ của phương pháp xác định modul ngắt nào?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188276404.enc",
+            "startLine": 92,
+            "text": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185537817.enc",
             "options": [
               {
                 "key": "A",
-                "text": "Kiểm tra vòng bằng phần mềm"
+                "text": "SRAM 8K x 16 bit"
               },
               {
                 "key": "B",
-                "text": "Kiểm tra vòng bằng phần cứng"
+                "text": "DRAM 8K x 16 bit"
               },
               {
                 "key": "C",
-                "text": "Chiếm bus"
+                "text": "SRAM 64M x 16 bit"
               },
               {
                 "key": "D",
-                "text": "Nhiều đường yêu cầu ngắt"
+                "text": "DRAM 64M x 16 bit"
               }
             ],
             "correct": [
@@ -560,33 +500,93 @@
             ],
             "explanationHtml": null,
             "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 99,
+            "text": "Đối với bộ nhớ chính (BNC) máy tính, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Việc đánh địa chỉ cho BNC tuỳ thuộc vào từng hệ điều hành"
+              },
+              {
+                "key": "B",
+                "text": "BNC do bộ xử lý đánh địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Có những loại máy tính không có BNC"
+              },
+              {
+                "key": "D",
+                "text": "Các ngăn nhớ không tổ chức theo byte"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 105,
+            "text": "Đối với bộ nhớ cache, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cache có thể được đặt trên cùng chip với CPU"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ chính có tốc độ nhanh hơn cache"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ cache được đặt giữa bộ nhớ chính và bộ nhớ ngoài"
+              },
+              {
+                "key": "D",
+                "text": "Cache không được đặt trên cùng chip với CPU"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
             "id": "mcq-18",
             "clusterId": null
           },
           {
-            "startLine": 110,
-            "text": "Hình vẽ sau là sơ đồ của phương pháp xác định modul ngắt nào?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188335403.enc",
+            "startLine": 111,
+            "text": "Khi CPU truy nhập cache, có hai khả năng sau:",
+            "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Kiểm tra vòng bằng phần mềm"
+                "text": "Trượt cache, trúng cache"
               },
               {
                 "key": "B",
-                "text": "Nhiều đường yêu cầu ngắt"
+                "text": "Sai cache, đúng cache"
               },
               {
                 "key": "C",
-                "text": "Kiểm tra vòng bằng phần cứng"
+                "text": "Trên cache, dưới cache"
               },
               {
                 "key": "D",
-                "text": "Chiếm bus"
+                "text": "Trong cache, ngoài cache"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -595,28 +595,28 @@
           },
           {
             "startLine": 117,
-            "text": "Với phương pháp vào/ra bằng DMA, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Cache hoạt động nhờ vào nguyên lý:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Việc trao đổi dữ liệu do CPU điều khiển"
+                "text": "Nguyên lý hoạt động của máy tính"
               },
               {
                 "key": "B",
-                "text": "Việc trao đổi dữ liệu không do CPU điều khiển"
+                "text": "Nguyên lý điều khiển ghi dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Phương pháp này được thực hiện hoàn toàn bằng phần mềm"
+                "text": "Nguyên lý điều khiển đọc dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Đây là phương pháp trao đổi dữ liệu giữa TBNV và CPU nhanh nhất"
+                "text": "Nguyên lý định vị tham số bộ nhớ"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -625,28 +625,28 @@
           },
           {
             "startLine": 123,
-            "text": "Trong vào/ra bằng DMA, tín hiệu nào được DMAC gửi tới CPU để xin dùng các đường bus?",
+            "text": "Trong sự trao đổi giữa cache và bộ nhớ chính, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "HRQ"
+                "text": "Bộ nhớ chính chia thành các block nhớ"
               },
               {
                 "key": "B",
-                "text": "DREQ"
+                "text": "Cache chia thành các line nhớ"
               },
               {
                 "key": "C",
-                "text": "DACK"
+                "text": "Bộ nhớ chính chia thành các line nhớ"
               },
               {
                 "key": "D",
-                "text": "HLDA"
+                "text": "Kích thước line bằng kích thước block"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -655,28 +655,28 @@
           },
           {
             "startLine": 129,
-            "text": "Với vào/ra bằng DMA, phát biểu nào sau đây là SAI?",
+            "text": "Xét bộ nhớ cache, mỗi line được gắn thêm Tag là để:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Việc trao đổi dữ liệu hoàn toàn do DMAC điều khiển"
+                "text": "Xác định block nào của bộ nhớ chính đang ở trong line"
               },
               {
                 "key": "B",
-                "text": "Đây là quá trình trao đổi dữ liệu giữa TBNV và bộ nhớ"
+                "text": "Xác định cache có dung lượng bao nhiêu"
               },
               {
                 "key": "C",
-                "text": "CPU không can thiệp vào quá trình trao đổi dữ liệu"
+                "text": "Xác định line có dung lượng bao nhiêu"
               },
               {
                 "key": "D",
-                "text": "CPU và DMAC phối hợp điều khiển việc trao đổi dữ liệu"
+                "text": "Xác định cache có bao nhiêu line"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -685,28 +685,28 @@
           },
           {
             "startLine": 135,
-            "text": "Với vào/ra bằng DMA, phát biểu nào sau đây là SAI?",
+            "text": "Xét bộ nhớ cache, có các kỹ thuật ánh xạ địa chỉ sau đây:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Tốc độ trao đổi dữ liệu của phương pháp này là nhanh"
+                "text": "Trực tiếp, liên kết hoàn toàn, liên kết tập hợp"
               },
               {
                 "key": "B",
-                "text": "Trước khi điều khiển, DMAC phải xin phép CPU"
+                "text": "Liên kết hoàn toàn, liên kết phụ thuộc, gián tiếp"
               },
               {
                 "key": "C",
-                "text": "Tốc độ trao đổi dữ liệu của phương pháp này là chậm"
+                "text": "Liên kết tập hợp, liên kết phần tử, gián tiếp"
               },
               {
                 "key": "D",
-                "text": "Nhu cầu trao đổi dữ liệu xuất phát từ TBNV"
+                "text": "Trực tiếp, liên kết phần tử, liên kết gián đoạn"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -715,28 +715,28 @@
           },
           {
             "startLine": 141,
-            "text": "Các kiểu trao đổi dữ liệu bằng DMA là:",
+            "text": "Đối với bộ nhớ cache, xét nguyên lý định vị về không gian, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "DMA cả mảng, DMA theo khối, DMA một lần"
+                "text": "Mục thông tin vừa truy nhập thì xác suất lớn là sau đó các mục lân cận được truy nhập"
               },
               {
                 "key": "B",
-                "text": "DMA theo khối, DMA ăn trộm chu kỳ, DMA trong suốt"
+                "text": "Mục thông tin vừa truy nhập thì xác suất bé là sau đó các mục lân cận được truy nhập"
               },
               {
                 "key": "C",
-                "text": "DMA ăn trộm chu kỳ, DMA một nửa, DMA trong suốt"
+                "text": "Mục thông tin vừa truy nhập thì chắc chắn là sau đó các mục lân cận được truy nhập"
               },
               {
                 "key": "D",
-                "text": "DMA một nửa, DMA ăn trộm chu kỳ, DMA cả mảng"
+                "text": "Thông tin vừa truy nhập thì chắc chắn là sau đó các mục lân cận không được truy nhập"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -745,28 +745,28 @@
           },
           {
             "startLine": 147,
-            "text": "Về ngắt cứng, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Trong kỹ thuật ánh xạ trực tiếp, các trường địa chỉ là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt cứng NMI là ngắt không che được"
+                "text": "Tag + Word + Line"
               },
               {
                 "key": "B",
-                "text": "Mọi ngắt cứng đều che được"
+                "text": "Tag + Word"
               },
               {
                 "key": "C",
-                "text": "Mọi ngắt cứng đều không che được"
+                "text": "Tag + Line + Word"
               },
               {
                 "key": "D",
-                "text": "Ngắt cứng NMI còn gọi là ngắt INTR"
+                "text": "Tag + Line"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -775,28 +775,28 @@
           },
           {
             "startLine": 153,
-            "text": "Về ngắt cứng, phát biểu nào sau đây là SAI?",
+            "text": "Trong kỹ thuật ánh xạ liên kết tập hợp, các trường địa chỉ là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Có hai loại ngắt cứng"
+                "text": "Tag + Word + Set"
               },
               {
                 "key": "B",
-                "text": "Ngắt cứng INTR là ngắt che được"
+                "text": "Tag + Word"
               },
               {
                 "key": "C",
-                "text": "Ngắt cứng NMI là ngắt không che được"
+                "text": "Tag + Set + Word"
               },
               {
                 "key": "D",
-                "text": "Mọi ngắt cứng đều che được"
+                "text": "Tag + Set"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -805,28 +805,28 @@
           },
           {
             "startLine": 159,
-            "text": "Về ngắt mềm, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 8KB, line: 8 byte, độ dài ngăn nhớ: 1 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Do TBNV gửi đến BXL"
+                "text": "12 + 10 + 5"
               },
               {
                 "key": "B",
-                "text": "Do bộ nhớ sinh ra"
+                "text": "13 + 10 + 4"
               },
               {
                 "key": "C",
-                "text": "Do lệnh ngắt nằm trong chương trình sinh ra"
+                "text": "14 + 11 + 2"
               },
               {
                 "key": "D",
-                "text": "Không phải là một lệnh trong chương trình"
+                "text": "14 + 10 + 3"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -835,24 +835,24 @@
           },
           {
             "startLine": 165,
-            "text": "Về ngắt ngoại lệ, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 64 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Là ngắt từ TBNV bên ngoài gửi đến"
+                "text": "11 + 11 + 5"
               },
               {
                 "key": "B",
-                "text": "Là ngắt do lỗi chương trình sinh ra"
+                "text": "12 + 11 + 4"
               },
               {
                 "key": "C",
-                "text": "Là ngắt do ROM gửi đến"
+                "text": "12 + 12 + 3"
               },
               {
                 "key": "D",
-                "text": "Là ngắt do lệnh ngắt trong chương trình sinh ra"
+                "text": "11 + 12 + 4"
               }
             ],
             "correct": [
@@ -865,28 +865,28 @@
           },
           {
             "startLine": 171,
-            "text": "Trường hợp nào sau đây KHÔNG sinh ra ngắt ngoại lệ?",
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ liên kết hoàn toàn, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Gửi yêu cầu ngắt từ bàn phím"
+                "text": "13 + 11 + 2"
               },
               {
                 "key": "B",
-                "text": "Thực hiện lệnh chia cho 0"
+                "text": "12 + 12 + 2"
               },
               {
                 "key": "C",
-                "text": "Tràn số"
+                "text": "24 + 4"
               },
               {
                 "key": "D",
-                "text": "Lệnh sai cú pháp"
+                "text": "24 + 2"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -895,28 +895,28 @@
           },
           {
             "startLine": 177,
-            "text": "Các bước của một quá trình DMA diễn ra theo thứ tự:",
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 1 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "DREQ → HLDA → DACK → HRQ → trao đổi dữ liệu → kết thúc"
+                "text": "13 + 10 + 4"
               },
               {
                 "key": "B",
-                "text": "HRQ → HLDA → DACK → DREQ → trao đổi dữ liệu → kết thúc"
+                "text": "13 + 9 + 5"
               },
               {
                 "key": "C",
-                "text": "HRQ → DACK → DREQ → HLDA → trao đổi dữ liệu → kết thúc"
+                "text": "14 + 9 + 4"
               },
               {
                 "key": "D",
-                "text": "DREQ → HRQ → HLDA → DACK → trao đổi dữ liệu → kết thúc"
+                "text": "14 + 10 + 4"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -925,24 +925,24 @@
           },
           {
             "startLine": 183,
-            "text": "Với DMA theo khối, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 32 byte, độ dài ngăn nhớ: 2 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Lúc nào bus rỗi thì mới truyền dữ liệu"
+                "text": "12 + 12 + 4"
               },
               {
                 "key": "B",
-                "text": "BXL bị ép treo tạm thời từng chu kỳ bus"
+                "text": "13 + 11 + 4"
               },
               {
                 "key": "C",
-                "text": "Truyền xong toàn bộ dữ liệu thì mới trả bus lại cho BXL"
+                "text": "14 + 10 + 4"
               },
               {
                 "key": "D",
-                "text": "Dữ liệu được truyền không liên tục từng byte"
+                "text": "13 + 9 + 6"
               }
             ],
             "correct": [
@@ -955,28 +955,28 @@
           },
           {
             "startLine": 189,
-            "text": "Với DMA theo khối, phát biểu nào sau đây là SAI?",
+            "text": "Xét kỹ thuật ánh xạ trực tiếp khi truy nhập cache, thứ tự tìm block trong cache được thực hiện dựa theo các trường trong địa chỉ do CPU phát ra như sau:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "BXL nhường hoàn toàn bus cho DMAC"
+                "text": "Line -> Tag -> Word"
               },
               {
                 "key": "B",
-                "text": "Dữ liệu được truyền không liên tục từng nhóm 2 byte"
+                "text": "Line -> Word -> Tag"
               },
               {
                 "key": "C",
-                "text": "BXL không bị ép treo từng chu kỳ bus"
+                "text": "Tag -> Line -> Word"
               },
               {
                 "key": "D",
-                "text": "Truyền xong hết dữ liệu mới trả bus cho BXL"
+                "text": "Tag -> Word -> Line"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -985,28 +985,28 @@
           },
           {
             "startLine": 195,
-            "text": "Với DMA ăn trộm chu kỳ, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Đối với bộ nhớ cache, xét kỹ thuật ánh xạ liên kết tập hợp, thứ tự tìm block trong cache được thực hiện dựa theo các giá trị trong địa chỉ do CPU phát ra như sau:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "BXL và DMAC xen kẽ nhau sử dụng bus"
+                "text": "Word -> Set -> Tag"
               },
               {
                 "key": "B",
-                "text": "BXL sử dụng bus hoàn toàn"
+                "text": "Set -> Word -> Tag"
               },
               {
                 "key": "C",
-                "text": "DMAC sử dụng bus hoàn toàn"
+                "text": "Set -> Tag -> Word"
               },
               {
                 "key": "D",
-                "text": "Khi bộ nhớ rỗi thì DMAC mới dùng bus"
+                "text": "Word -> Tag -> Set"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1015,28 +1015,28 @@
           },
           {
             "startLine": 201,
-            "text": "Với DMA ăn trộm chu kỳ, phát biểu nào sau đây là SAI?",
+            "text": "Đối với bộ nhớ cache, các thuật toán thay thế dữ liệu là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "DMAC chỉ sử dụng một số chu kỳ nào đó của bus"
+                "text": "Ngẫu nhiên, FIFO, LRU, LFU"
               },
               {
                 "key": "B",
-                "text": "BXL không phải dùng bus hoàn toàn"
+                "text": "Ngẫu nhiên, LIFO, LRU, LFU"
               },
               {
                 "key": "C",
-                "text": "Dữ liệu không được truyền liên tục"
+                "text": "Ngẫu nhiên, FIFO, LFU, LTU"
               },
               {
                 "key": "D",
-                "text": "DMAC sử dụng bus hoàn toàn"
+                "text": "Ngẫu nhiên, LIFO, LTU, LVU"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1045,24 +1045,24 @@
           },
           {
             "startLine": 207,
-            "text": "Với DMA trong suốt, phát biểu nào sau đây là ĐÚNG?",
+            "text": "Đối với các phương pháp ghi dữ liệu vào cache, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Khi DMAC không dùng bus thì BXL tranh thủ dùng bus"
+                "text": "Write through: ghi đồng thời vào cả cache và bộ nhớ chính"
               },
               {
                 "key": "B",
-                "text": "BXL và DMAC xen kẽ nhau dùng bus"
+                "text": "Write back: chỉ ghi vào cache, khi block tương ứng bị thay thế thì mới ghi vào bộ nhớ chính"
               },
               {
                 "key": "C",
-                "text": "Khi BXL không dùng bus thì DMAC tranh thủ thực hiện DMA"
+                "text": "Cả a và b đều sai"
               },
               {
                 "key": "D",
-                "text": "BXL bị DMAC ép buộc nhường bus"
+                "text": "Cả a và b đều đúng"
               }
             ],
             "correct": [
@@ -1075,24 +1075,24 @@
           },
           {
             "startLine": 213,
-            "text": "Với DMA trong suốt, phát biểu nào sau đây là SAI?",
+            "text": "Trong kỹ thuật ánh xạ liên kết hoàn toàn, các trường địa chỉ là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "DMA được tiến hành khi BXL không dùng bus"
+                "text": "Tag + Word + Line"
               },
               {
                 "key": "B",
-                "text": "BXL và DMAC xen kẽ nhau dùng bus"
+                "text": "Tag + Word"
               },
               {
                 "key": "C",
-                "text": "BXL và DMAC không dùng bus cùng một lúc"
+                "text": "Tag + Line + Word"
               },
               {
                 "key": "D",
-                "text": "Khi DMAC không dùng bus thì BXL dùng bus"
+                "text": "Tag + Line"
               }
             ],
             "correct": [
@@ -1105,28 +1105,28 @@
           },
           {
             "startLine": 219,
-            "text": "Chương trình con phục vụ ngắt có đặc điểm nào sau đây?",
+            "text": "Với chip nhớ SRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Địa chỉ của chúng được đặt ở bảng vectơ ngắt nằm trong bộ nhớ chính"
+                "text": "2^m x n bit"
               },
               {
                 "key": "B",
-                "text": "Địa chỉ của chúng được đặt trong thanh ghi cờ"
+                "text": "2^n x m bit"
               },
               {
                 "key": "C",
-                "text": "Chúng luôn là các chương trình rất dài"
+                "text": "2^m x n byte"
               },
               {
                 "key": "D",
-                "text": "Chúng không bao giờ được viết sẵn"
+                "text": "2^n x m byte"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1135,28 +1135,28 @@
           },
           {
             "startLine": 225,
-            "text": "Hệ thống ngắt cứng trong PC/AT được xây dựng trên:",
+            "text": "Với chip nhớ DRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Hai PIC 8259 mắc song song"
+                "text": "2^(2m) x n bit"
               },
               {
                 "key": "B",
-                "text": "Một PIC 8259 duy nhất"
+                "text": "2^(2n) x m bit"
               },
               {
                 "key": "C",
-                "text": "Hai PIC 8259 mắc nối tiếp"
+                "text": "2^(2m) x n byte"
               },
               {
                 "key": "D",
-                "text": "Hai PIC 8259 mắc nối tầng theo kiểu chủ - thợ"
+                "text": "2^(2n) x m byte"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1165,24 +1165,24 @@
           },
           {
             "startLine": 231,
-            "text": "Trong hệ thống ngắt cứng ở chế độ ưu tiên cố định:",
+            "text": "Đối với hệ thống nhớ máy tính, có thể có các đơn vị truyền như sau:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "IRQ7 có mức ưu tiên cao nhất"
+                "text": "Theo từ nhớ"
               },
               {
                 "key": "B",
-                "text": "Các IRQ có mức ưu tiên ngang nhau"
+                "text": "Theo khối nhớ"
               },
               {
                 "key": "C",
-                "text": "IRQ0 có mức ưu tiên cao nhất"
+                "text": "Cả a và b đều đúng"
               },
               {
                 "key": "D",
-                "text": "IRQ15 có mức ưu tiên cao nhất"
+                "text": "Cả a và b đều sai"
               }
             ],
             "correct": [
@@ -1195,28 +1195,28 @@
           },
           {
             "startLine": 237,
-            "text": "Chức năng nào sau đây KHÔNG thuộc về PIC 8259?",
+            "text": "Xét về các phương pháp truy nhập trong hệ thống nhớ, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ghi nhận được 8 yêu cầu ngắt"
+                "text": "Truy nhập tuần tự đối với bộ nhớ cache"
               },
               {
                 "key": "B",
-                "text": "Cung cấp trực tiếp cho CPU chương trình con phục vụ ngắt tương ứng với IRQi"
+                "text": "Truy nhập liên kết đối với bộ nhớ cache"
               },
               {
                 "key": "C",
-                "text": "Chọn và phục vụ các yêu cầu ngắt theo mức ưu tiên"
+                "text": "Truy nhập ngẫu nhiên đối với bộ nhớ trong"
               },
               {
                 "key": "D",
-                "text": "Cho phép hoặc cấm yêu cầu ngắt IRQi kích hoạt hệ thống ngắt"
+                "text": "Truy nhập trực tiếp đối với đĩa từ"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1225,28 +1225,28 @@
           },
           {
             "startLine": 243,
-            "text": "PIC truyền số ngắt cho CPU thông qua:",
+            "text": "Đối với hệ thống nhớ, có các kiểu vật lý như sau:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Bus dữ liệu"
+                "text": "Bộ nhớ từ, RAM, bộ nhớ cache"
               },
               {
                 "key": "B",
-                "text": "Bus địa chỉ"
+                "text": "Bộ nhớ bán dẫn, bộ nhớ từ, bộ nhớ cache"
               },
               {
                 "key": "C",
-                "text": "Bus điều khiển"
+                "text": "Bộ nhớ bán dẫn, bộ nhớ từ, bộ nhớ quang"
               },
               {
                 "key": "D",
-                "text": "Bus địa chỉ và bus điều khiển"
+                "text": "Bộ nhớ quang, bộ nhớ cache, bộ nhớ từ"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1255,24 +1255,24 @@
           },
           {
             "startLine": 249,
-            "text": "Nội dung thanh ghi mặt nạ ngắt của PIC 8259 bằng 80h có nghĩa là:",
+            "text": "Đối với hệ thống nhớ máy tính, phát biểu nào sau đây không phải là đặc trưng vật lý:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Cho phép IRQ7 kích hoạt hệ thống ngắt cứng"
+                "text": "Bộ nhớ khả biến"
               },
               {
                 "key": "B",
-                "text": "Cấm IRQ7 và cho phép 7 yêu cầu còn lại"
+                "text": "Bộ nhớ không khả biến"
               },
               {
                 "key": "C",
-                "text": "Cho phép IRQ7 và cấm 7 yêu cầu còn lại"
+                "text": "Bộ nhớ xoá được"
               },
               {
                 "key": "D",
-                "text": "Cấm yêu cầu ngắt IRQ7 kích hoạt hệ thống ngắt cứng"
+                "text": "Bộ nhớ chỉ đọc"
               }
             ],
             "correct": [
@@ -1285,28 +1285,28 @@
           },
           {
             "startLine": 255,
-            "text": "Hình vẽ sau là sơ đồ của phương pháp xác định modul ngắt nào?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188356565.enc",
+            "text": "Đối với bộ nhớ chính (BNC) máy tính, phát biểu nào sau đây là sai:",
+            "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Kiểm tra vòng bằng phần mềm"
+                "text": "Chứa các chương trình và dữ liệu dưới dạng thư viện"
               },
               {
                 "key": "B",
-                "text": "Kiểm tra vòng bằng phần cứng"
+                "text": "Về nguyên tắc, người lập trình có thể can thiệp vào toàn bộ BNC"
               },
               {
                 "key": "C",
-                "text": "Nhiều đường yêu cầu ngắt"
+                "text": "Việc quản lý logic BNC tuỳ thuộc vào từng hệ điều hành"
               },
               {
                 "key": "D",
-                "text": "Chiếm bus"
+                "text": "Được đánh địa chỉ trực tiếp bởi bộ xử lý"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1314,29 +1314,29 @@
             "clusterId": null
           },
           {
-            "startLine": 262,
-            "text": "Số lượng phương pháp xác định modul ngắt là:",
+            "startLine": 261,
+            "text": "Đối với bộ nhớ cache, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "4 phương pháp"
+                "text": "Bộ nhớ ngoài nhận cả khối dữ liệu từ cache"
               },
               {
                 "key": "B",
-                "text": "3 phương pháp"
+                "text": "Truyền dữ liệu giữa CPU và cache theo đơn vị khối nhớ"
               },
               {
                 "key": "C",
-                "text": "2 phương pháp"
+                "text": "Truyền dữ liệu giữa CPU và cache theo đơn vị từ nhớ"
               },
               {
                 "key": "D",
-                "text": "1 phương pháp"
+                "text": "Khi cần, CPU nhận dữ liệu trực tiếp từ bộ nhớ chính"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1344,55 +1344,25 @@
             "clusterId": null
           },
           {
-            "startLine": 268,
-            "text": "Các phương pháp xác định modul ngắt gồm có:",
+            "startLine": 267,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 16 byte, độ dài ngăn nhớ: 2 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Kiểm tra vòng bằng phần mềm và phần cứng, chiếm bus, chiếm CPU"
+                "text": "11 + 13 + 3"
               },
               {
                 "key": "B",
-                "text": "Nhiều đường yêu cầu ngắt, kiểm tra vòng bằng phần mềm, chiếm bus, chiếm bộ nhớ"
+                "text": "11 + 14 + 2"
               },
               {
                 "key": "C",
-                "text": "Chiếm bus, kiểm tra vòng bằng phần cứng, nhiều đường yêu cầu ngắt, ngắt mềm"
+                "text": "12 + 13 + 4"
               },
               {
                 "key": "D",
-                "text": "Nhiều đường yêu cầu ngắt, kiểm tra vòng bằng phần mềm và phần cứng, chiếm bus"
-              }
-            ],
-            "correct": [
-              "D"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-45",
-            "clusterId": null
-          },
-          {
-            "startLine": 274,
-            "text": "Hình vẽ sau là sơ đồ của phương pháp xác định modul ngắt nào?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188611004.enc",
-            "options": [
-              {
-                "key": "A",
-                "text": "Kiểm tra vòng bằng phần mềm"
-              },
-              {
-                "key": "B",
-                "text": "Kiểm tra vòng bằng phần cứng"
-              },
-              {
-                "key": "C",
-                "text": "Nhiều đường yêu cầu ngắt"
-              },
-              {
-                "key": "D",
-                "text": "Chiếm bus"
+                "text": "12 + 12 + 3"
               }
             ],
             "correct": [
@@ -1400,29 +1370,59 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-46",
+            "id": "mcq-45",
             "clusterId": null
           },
           {
-            "startLine": 281,
-            "text": "Về ngắt mềm, phát biểu nào sau đây là SAI?",
+            "startLine": 273,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 32 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ liên kết hoàn toàn, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Không do bộ nhớ sinh ra"
+                "text": "13 + 11 + 2"
               },
               {
                 "key": "B",
-                "text": "Không do TBNV gửi đến"
+                "text": "14 + 10 + 2"
               },
               {
                 "key": "C",
-                "text": "Không phải là một lệnh trong chương trình"
+                "text": "23 + 3"
               },
               {
                 "key": "D",
-                "text": "Là một lệnh trong chương trình"
+                "text": "24 + 2"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 279,
+            "text": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 128 byte, độ dài ngăn nhớ: 4 byte, set: 8 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "13 + 8 + 5"
+              },
+              {
+                "key": "B",
+                "text": "13 + 7 + 6"
+              },
+              {
+                "key": "C",
+                "text": "14 + 7 + 5"
+              },
+              {
+                "key": "D",
+                "text": "14 + 8 + 6"
               }
             ],
             "correct": [
@@ -1434,25 +1434,25 @@
             "clusterId": null
           },
           {
-            "startLine": 287,
-            "text": "Với hình vẽ sau, phát biểu nào sau đây là ĐÚNG?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188671606.enc",
+            "startLine": 285,
+            "text": "Xét các thuật toán thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+            "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt X và ngắt Y cùng được đáp ứng một lúc"
+                "text": "Không có thuật toán"
               },
               {
                 "key": "B",
-                "text": "Đây là sơ đồ ngắt lồng nhau"
+                "text": "Ánh xạ trực tiếp không có thuật toán thay thế"
               },
               {
                 "key": "C",
-                "text": "Ngắt X và ngắt Y gửi tín hiệu yêu cầu cùng một lúc"
+                "text": "Hai ánh xạ liên kết (hoàn toàn và tập hợp) có 4 thuật toán"
               },
               {
                 "key": "D",
-                "text": "Xử lý xong ngắt X rồi xử lý ngắt Y"
+                "text": "Cả b và c đều đúng"
               }
             ],
             "correct": [
@@ -1464,25 +1464,25 @@
             "clusterId": null
           },
           {
-            "startLine": 294,
-            "text": "Với hình vẽ sau, phát biểu nào sau đây là SAI?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188767504.enc",
+            "startLine": 291,
+            "text": "Đối với các phương pháp ghi dữ liệu vào cache, phát biểu nào sau đây là đúng:",
+            "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Đây là sơ đồ ngắt tuần tự"
+                "text": "Write back: ghi đồng thời vào cả cache và bộ nhớ chính"
               },
               {
                 "key": "B",
-                "text": "Ngắt X được phục vụ trước ngắt Y"
+                "text": "Write through: chỉ ghi vào cache, khi block tương ứng bị thay thế thì mới ghi vào bộ nhớ chính"
               },
               {
                 "key": "C",
-                "text": "Ngắt Y gửi yêu cầu ngắt trước ngắt X"
+                "text": "Cả a và b đều không đúng"
               },
               {
                 "key": "D",
-                "text": "Ngắt Y được phục vụ sau ngắt X"
+                "text": "Cả a và b đều đúng"
               }
             ],
             "correct": [
@@ -1494,29 +1494,29 @@
             "clusterId": null
           },
           {
-            "startLine": 301,
-            "text": "Với hình vẽ sau, phát biểu nào sau đây là ĐÚNG?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188790354.enc",
+            "startLine": 297,
+            "text": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+            "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Đây là sơ đồ ngắt tuần tự"
+                "text": "FIFO là TT thay đi block mới nhất trong các block hiện nay"
               },
               {
                 "key": "B",
-                "text": "Đây là sơ đồ ngắt lồng nhau"
+                "text": "LRU là TT thay đi block có tần suất truy nhập ít nhất"
               },
               {
                 "key": "C",
-                "text": "Ngắt X có mức ưu tiên cao hơn ngắt Y"
+                "text": "LFU là TT thay đi block truy nhập gần đây ít nhất"
               },
               {
                 "key": "D",
-                "text": "Ngắt X và ngắt Y có cùng mức ưu tiên"
+                "text": "Tất cả đều sai"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1524,29 +1524,29 @@
             "clusterId": null
           },
           {
-            "startLine": 308,
-            "text": "Với hình vẽ sau, phát biểu nào sau đây là SAI?",
-            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796188798676.enc",
+            "startLine": 303,
+            "text": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là sai:",
+            "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt Y có mức ưu tiên cao hơn ngắt X"
+                "text": "FIFO là TT thay đi block cũ nhất trong các block hiện nay"
               },
               {
                 "key": "B",
-                "text": "Đây là sơ đồ ngắt lồng nhau"
+                "text": "FIFO là TT thay đi block có tần suất truy nhập ít nhất"
               },
               {
                 "key": "C",
-                "text": "Ngắt Y được xử lý xong trước ngắt X"
+                "text": "LRU là TT thay đi block truy nhập gần đây ít nhất"
               },
               {
                 "key": "D",
-                "text": "Ngắt X được xử lý xong trước ngắt Y"
+                "text": "Random là TT thay đi block ngẫu nhiên"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1554,29 +1554,29 @@
             "clusterId": null
           },
           {
-            "startLine": 315,
-            "text": "Khi thực hiện vào/ra dữ liệu theo kiểu DMA thì:",
+            "startLine": 309,
+            "text": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Dữ liệu được chuyển trực tiếp từ thiết bị vào/ra vào bộ nhớ dưới sự điều khiển của CPU"
+                "text": "LIFO là TT thay đi block cũ nhất trong các block hiện nay"
               },
               {
                 "key": "B",
-                "text": "Dữ liệu được chuyển trực tiếp giữa thiết bị vào/ra và bộ nhớ dưới sự điều khiển của DMAC"
+                "text": "LTU là TT thay đi block có tần suất truy nhập ít nhất"
               },
               {
                 "key": "C",
-                "text": "Dữ liệu được CPU đọc từ thiết bị vào/ra rồi ghi vào bộ nhớ hoặc ngược lại"
+                "text": "LVU là TT thay đi block truy nhập gần đây ít nhất"
               },
               {
                 "key": "D",
-                "text": "Dữ liệu được DMAC đọc từ thiết bị vào/ra rồi ghi vào bộ nhớ hoặc ngược lại"
+                "text": "Tất cả đều sai"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1584,29 +1584,29 @@
             "clusterId": null
           },
           {
-            "startLine": 321,
-            "text": "Khi thực hiện vào/ra dữ liệu theo kiểu DMA, DMAC bắt tay với CPU thông qua tín hiệu:",
+            "startLine": 315,
+            "text": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "HOLD"
+                "text": "TT Random cho tỉ lệ cache hit thấp nhất"
               },
               {
                 "key": "B",
-                "text": "DACK và HOLD"
+                "text": "TT LRU cho tỉ lệ cache hit cao nhất"
               },
               {
                 "key": "C",
-                "text": "DRQ và HOLD"
+                "text": "TT FIFO cho tỉ lệ cache hit cao nhất"
               },
               {
                 "key": "D",
-                "text": "HOLD và HLDA"
+                "text": "TT LFU cho tỉ lệ cache hit tương đối cao"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1614,29 +1614,29 @@
             "clusterId": null
           },
           {
-            "startLine": 327,
-            "text": "Khi thực hiện vào/ra dữ liệu theo kiểu DMA, thiết bị vào/ra liên lạc với DMAC qua tín hiệu:",
-            "image": null,
+            "startLine": 321,
+            "text": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214282298.enc",
             "options": [
               {
                 "key": "A",
-                "text": "DRQ"
+                "text": "4K x 4 bit để có modul nhớ 8K x 4 bit"
               },
               {
                 "key": "B",
-                "text": "DRQ và HOLD"
+                "text": "8K x 4 bit để có modul nhớ 16K x 4 bit"
               },
               {
                 "key": "C",
-                "text": "DACK và HOLD"
+                "text": "8K x 4 bit để có modul nhớ 8K x 8 bit"
               },
               {
                 "key": "D",
-                "text": "DRQ và DACK"
+                "text": "4K x 4 bit để có modul nhớ 4K x 8 bit"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1644,29 +1644,29 @@
             "clusterId": null
           },
           {
-            "startLine": 333,
-            "text": "Để hệ thống máy tính không thực hiện yêu cầu ngắt IRQi từ thiết bị vào/ra thì:",
-            "image": null,
+            "startLine": 328,
+            "text": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214306253.enc",
             "options": [
               {
                 "key": "A",
-                "text": "Đặt bit thứ i của thanh ghi mặt nạ ngắt IMRi = 1 và xoá bit cờ ngắt IF của thanh ghi cờ trong CPU = 0"
+                "text": "32K x 8 bit để có modul nhớ 32K x 16 bit"
               },
               {
                 "key": "B",
-                "text": "Đặt bit thứ i của thanh ghi mặt nạ ngắt IMRi = 1 hoặc xoá bit cờ ngắt IF của thanh ghi cờ trong CPU = 0"
+                "text": "16K x 8 bit để có modul nhớ 32K x 8 bit"
               },
               {
                 "key": "C",
-                "text": "Đặt bit thứ i của thanh ghi mặt nạ ngắt IMRi = 1 và thiết lập bit cờ ngắt IF của thanh ghi cờ trong CPU = 1"
+                "text": "32K x 4 bit để có modul nhớ 32K x 8 bit"
               },
               {
                 "key": "D",
-                "text": "Đặt bit thứ i của thanh ghi mặt nạ ngắt IMRi = 1 hoặc thiết lập bit cờ ngắt IF của thanh ghi cờ trong CPU = 1"
+                "text": "16K x 16 bit để có modul nhớ 32K x 16 bit"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1674,29 +1674,29 @@
             "clusterId": null
           },
           {
-            "startLine": 339,
-            "text": "Trong hệ thống ngắt cứng, biết yêu cầu ngắt của thiết bị UART 8250/16450 tương ứng với tín hiệu IRQ4 của PIC 8259 \"chủ\". Để cấm IRQ4 kích hoạt hệ thống ngắt cứng thì:",
-            "image": null,
+            "startLine": 335,
+            "text": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214305390.enc",
             "options": [
               {
                 "key": "A",
-                "text": "Bit D4 của thanh ghi mặt nạ ngắt được đặt bằng 0"
+                "text": "32K x 8 bit để có modul nhớ 32K x 16 bit"
               },
               {
                 "key": "B",
-                "text": "Bit D4 của thanh ghi mặt nạ ngắt được đặt bằng 1"
+                "text": "16K x 4 bit để có modul nhớ 32K x 8 bit"
               },
               {
                 "key": "C",
-                "text": "Bit D4 của thanh ghi mặt nạ ngắt được đặt bằng 1 và các bit còn lại được đặt bằng 0"
+                "text": "16K x 4 bit để có modul nhớ 16K x 16 bit"
               },
               {
                 "key": "D",
-                "text": "Bit D4 của thanh ghi mặt nạ ngắt được đặt bằng 0 và các bit còn lại được đặt bằng 1"
+                "text": "32K x 4 bit để có modul nhớ 32K x 16 bit"
               }
             ],
             "correct": [
-              "B"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1704,55 +1704,25 @@
             "clusterId": null
           },
           {
-            "startLine": 345,
-            "text": "Trên sơ đồ ghép tầng 2 PIC 8259, để nhận biết PIC chủ có thể căn cứ vào các chân tín hiệu:",
-            "image": null,
+            "startLine": 342,
+            "text": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214267047.enc",
             "options": [
               {
                 "key": "A",
-                "text": "INTA của PIC"
+                "text": "4K x 4 bit để có modul nhớ 4K x 8 bit"
               },
               {
                 "key": "B",
-                "text": "INT của PIC"
+                "text": "4K x 2 bit để có modul nhớ 4K x 8 bit"
               },
               {
                 "key": "C",
-                "text": "-SP/-EN"
+                "text": "8K x 4 bit để có modul nhớ 8K x 8 bit"
               },
               {
                 "key": "D",
-                "text": "Kết hợp INT của PIC và -SP/-EN"
-              }
-            ],
-            "correct": [
-              "D"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-57",
-            "clusterId": null
-          },
-          {
-            "startLine": 351,
-            "text": "Trên sơ đồ ghép tầng 2 PIC 8259, để nhận biết PIC thợ có thể căn cứ vào các chân tín hiệu:",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "INT của PIC"
-              },
-              {
-                "key": "B",
-                "text": "-SP/-EN"
-              },
-              {
-                "key": "C",
-                "text": "IRQ của PIC"
-              },
-              {
-                "key": "D",
-                "text": "Kết hợp INT, -SP/-EN và IRQ của PIC"
+                "text": "8K x 2 bit để có modul nhớ 16K x 2 bit"
               }
             ],
             "correct": [
@@ -1760,29 +1730,59 @@
             ],
             "explanationHtml": null,
             "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 349,
+            "text": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214338736.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "2K x 4 bit để có modul nhớ 4K x 4 bit"
+              },
+              {
+                "key": "B",
+                "text": "2K x 4 bit để có modul nhớ 4K x 8 bit"
+              },
+              {
+                "key": "C",
+                "text": "2K x 4 bit để có modul nhớ 2K x 8 bit"
+              },
+              {
+                "key": "D",
+                "text": "4K x 4 bit để có modul nhớ 8K x 4 bit"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
             "id": "mcq-58",
             "clusterId": null
           },
           {
-            "startLine": 357,
-            "text": "Thiết bị giao diện nối tiếp UART 8250/16450 có chức năng:",
-            "image": null,
+            "startLine": 356,
+            "text": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214423371.enc",
             "options": [
               {
                 "key": "A",
-                "text": "Chuyển 1 byte dữ liệu (nhận từ CPU) dạng song song thành dạng nối tiếp"
+                "text": "32K x 8 bit để có modul nhớ 32K x 16 bit"
               },
               {
                 "key": "B",
-                "text": "Nhận 1 byte dữ liệu nối tiếp và chuyển thành dạng song song"
+                "text": "16K x 8 bit để có modul nhớ 32K x 8 bit"
               },
               {
                 "key": "C",
-                "text": "Nhận 1 byte dữ liệu dạng nối tiếp chuyển thành dạng song song và ngược lại"
+                "text": "32K x 8 bit để có modul nhớ 64K x 16 bit"
               },
               {
                 "key": "D",
-                "text": "Chuyển song song thành nối tiếp, nối tiếp thành song song và ngược lại, đồng thời tạo và nhận các tín hiệu bắt tay theo chuẩn RS-232"
+                "text": "32K x 8 bit để có modul nhớ 64K x 8 bit"
               }
             ],
             "correct": [
@@ -1795,84 +1795,24 @@
           },
           {
             "startLine": 363,
-            "text": "Biết DLAB là bit D7 của thanh ghi LCR. Để thiết lập tốc độ truyền cho thiết bị UART 8250/16450 thì nội dung thanh ghi LCR có thể là:",
-            "image": null,
+            "text": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214350976.enc",
             "options": [
               {
                 "key": "A",
-                "text": "69h"
+                "text": "2K x 8 bit để có modul nhớ 8K x 8 bit"
               },
               {
                 "key": "B",
-                "text": "70h"
+                "text": "2K x 4 bit để có modul nhớ 8K x 8 bit"
               },
               {
                 "key": "C",
-                "text": "79h"
+                "text": "1K x 4 bit để có modul nhớ 4K x 4 bit"
               },
               {
                 "key": "D",
-                "text": "80h"
-              }
-            ],
-            "correct": [
-              "D"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-60",
-            "clusterId": null
-          },
-          {
-            "startLine": 369,
-            "text": "Kích thước dữ liệu truyền trong khuôn dạng dữ liệu theo chuẩn RS-232 có thể là 5, 6, 7 hoặc 8 bit. Vậy trong thanh ghi điều khiển đường truyền của UART 8250/16450 cần:",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "8 bit để xác định kích thước dữ liệu truyền"
-              },
-              {
-                "key": "B",
-                "text": "4 bit để xác định kích thước dữ liệu truyền"
-              },
-              {
-                "key": "C",
-                "text": "3 bit để xác định kích thước dữ liệu truyền"
-              },
-              {
-                "key": "D",
-                "text": "2 bit để xác định kích thước dữ liệu truyền"
-              }
-            ],
-            "correct": [
-              "D"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-61",
-            "clusterId": null
-          },
-          {
-            "startLine": 375,
-            "text": "Khi trong hệ thống ngắt cứng có các PIC 8259 nối tầng với nhau thì từ điều khiển khởi động nào sau đây liên quan trực tiếp đến việc nối tầng?",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "ICW1"
-              },
-              {
-                "key": "B",
-                "text": "ICW2"
-              },
-              {
-                "key": "C",
-                "text": "ICW3"
-              },
-              {
-                "key": "D",
-                "text": "ICW4"
+                "text": "1K x 4 bit để có modul nhớ 4K x 8 bit"
               }
             ],
             "correct": [
@@ -1880,29 +1820,89 @@
             ],
             "explanationHtml": null,
             "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 370,
+            "text": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214373508.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "4K x 8 bit để có modul nhớ 16K x 8 bit"
+              },
+              {
+                "key": "B",
+                "text": "8K x 8 bit để có modul nhớ 32K x 8 bit"
+              },
+              {
+                "key": "C",
+                "text": "8K x 8 bit để có modul nhớ 16K x 8 bit"
+              },
+              {
+                "key": "D",
+                "text": "8K x 16 bit để có modul nhớ 16K x 16 bit"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 377,
+            "text": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214379188.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "8K x 4 bit để có modul nhớ 16K x 8 bit"
+              },
+              {
+                "key": "B",
+                "text": "8K x 4 bit để có modul nhớ 16K x 4 bit"
+              },
+              {
+                "key": "C",
+                "text": "8K x 8 bit để có modul nhớ 16K x 8 bit"
+              },
+              {
+                "key": "D",
+                "text": "8K x 8 bit để có modul nhớ 16K x 16 bit"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
             "id": "mcq-62",
             "clusterId": null
           },
           {
-            "startLine": 381,
-            "text": "Giả sử 5 bit cao của ICW2 là 00001. Số ngắt tương ứng với IRQ5 là:",
-            "image": null,
+            "startLine": 384,
+            "text": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796214376488.enc",
             "options": [
               {
                 "key": "A",
-                "text": "09h"
+                "text": "4K x 4 bit để có modul nhớ 16K x 8 bit"
               },
               {
                 "key": "B",
-                "text": "0Ah"
+                "text": "8K x 8 bit để có modul nhớ 8K x 16 bit"
               },
               {
                 "key": "C",
-                "text": "0Bh"
+                "text": "8K x 8 bit để có modul nhớ 16K x 8 bit"
               },
               {
                 "key": "D",
-                "text": "0Dh"
+                "text": "4K x 4 bit để có modul nhớ 8K x 8 bit"
               }
             ],
             "correct": [
@@ -1914,29 +1914,29 @@
             "clusterId": null
           },
           {
-            "startLine": 387,
-            "text": "Giả sử nội dung của OCW1 là AAh thì IRQ nào sau đây bị cấm (che chắn) bởi PIC?",
+            "startLine": 391,
+            "text": "Khi truy nhập cache, xét ánh xạ trực tiếp, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "IRQ7, IRQ5, IRQ3, IRQ1"
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ"
               },
               {
                 "key": "B",
-                "text": "IRQ6, IRQ4, IRQ2, IRQ0"
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định"
               },
               {
                 "key": "C",
-                "text": "IRQ1, IRQ2, IRQ3"
+                "text": "Mỗi block chỉ được ánh xạ vào một line duy nhất"
               },
               {
                 "key": "D",
-                "text": "Tất cả các IRQ"
+                "text": "Mỗi block chỉ được ánh xạ vào một trong bốn line xác định"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1944,115 +1944,25 @@
             "clusterId": null
           },
           {
-            "startLine": 393,
-            "text": "Giả sử nội dung của OCW1 là 55h thì IRQ nào sau đây bị cấm (che chắn) bởi PIC?",
+            "startLine": 397,
+            "text": "Khi truy nhập cache, xét ánh xạ trực tiếp, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "IRQ7, IRQ5, IRQ3, IRQ1"
+                "text": "Mỗi block không thể ánh xạ vào một line bất kỳ"
               },
               {
                 "key": "B",
-                "text": "IRQ6, IRQ4, IRQ2, IRQ0"
+                "text": "Mỗi block không thể ánh xạ vào một line bất kỳ trong tám line xác định"
               },
               {
                 "key": "C",
-                "text": "IRQ1, IRQ2, IRQ3"
+                "text": "Mỗi block chỉ được ánh xạ vào một line duy nhất"
               },
               {
                 "key": "D",
-                "text": "Tất cả các IRQ"
-              }
-            ],
-            "correct": [
-              "B"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-65",
-            "clusterId": null
-          },
-          {
-            "startLine": 399,
-            "text": "Giả sử nội dung của OCW1 là FFh thì IRQ nào sau đây bị cấm (che chắn) bởi PIC?",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "IRQ7, IRQ5, IRQ3, IRQ1"
-              },
-              {
-                "key": "B",
-                "text": "IRQ6, IRQ4, IRQ2, IRQ0"
-              },
-              {
-                "key": "C",
-                "text": "Tất cả các IRQ"
-              },
-              {
-                "key": "D",
-                "text": "Không IRQ nào bị cấm"
-              }
-            ],
-            "correct": [
-              "C"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-66",
-            "clusterId": null
-          },
-          {
-            "startLine": 405,
-            "text": "Chế độ truyền dẫn nào mà các bit được truyền đồng thời, mỗi bit truyền trên một dây?",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "Nối tiếp không đồng bộ"
-              },
-              {
-                "key": "B",
-                "text": "Nối tiếp đồng bộ"
-              },
-              {
-                "key": "C",
-                "text": "Song song"
-              },
-              {
-                "key": "D",
-                "text": "Nối tiếp không đồng bộ và nối tiếp đồng bộ"
-              }
-            ],
-            "correct": [
-              "C"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-67",
-            "clusterId": null
-          },
-          {
-            "startLine": 411,
-            "text": "Chế độ truyền dẫn nào mà các bit được lần lượt truyền trên một dây?",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "Nối tiếp không đồng bộ"
-              },
-              {
-                "key": "B",
-                "text": "Nối tiếp đồng bộ"
-              },
-              {
-                "key": "C",
-                "text": "Song song"
-              },
-              {
-                "key": "D",
-                "text": "Nối tiếp không đồng bộ và nối tiếp đồng bộ"
+                "text": "Mỗi block chỉ được ánh xạ vào một trong hai line xác định"
               }
             ],
             "correct": [
@@ -2060,29 +1970,29 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-68",
+            "id": "mcq-65",
             "clusterId": null
           },
           {
-            "startLine": 417,
-            "text": "Trong chế độ truyền dẫn nào, một bit start và một bit stop được dùng để tạo khung (frame) ký tự?",
+            "startLine": 403,
+            "text": "Khi truy nhập cache, xét ánh xạ liên kết hoàn toàn, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Nối tiếp không đồng bộ"
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ"
               },
               {
                 "key": "B",
-                "text": "Nối tiếp đồng bộ"
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ trong bốn line xác định"
               },
               {
                 "key": "C",
-                "text": "Song song"
+                "text": "Mỗi block chỉ được ánh xạ vào một line duy nhất"
               },
               {
                 "key": "D",
-                "text": "Nối tiếp không đồng bộ và nối tiếp đồng bộ"
+                "text": "Mỗi block chỉ được ánh xạ vào một trong mười sáu line xác định"
               }
             ],
             "correct": [
@@ -2090,29 +2000,119 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-69",
+            "id": "mcq-66",
             "clusterId": null
           },
           {
-            "startLine": 423,
-            "text": "Trong chế độ truyền không đồng bộ, thời gian trống (gap) giữa hai byte là:",
+            "startLine": 409,
+            "text": "Khi truy nhập cache, xét ánh xạ liên kết hoàn toàn, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Cố định"
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ"
               },
               {
                 "key": "B",
-                "text": "Thay đổi"
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ trong tám line xác định"
               },
               {
                 "key": "C",
-                "text": "Hàm theo tốc độ bit"
+                "text": "Mỗi block không chỉ được ánh xạ vào một line duy nhất"
               },
               {
                 "key": "D",
-                "text": "Bằng 0"
+                "text": "Mỗi block không chỉ được ánh xạ vào một trong bốn line xác định"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 415,
+            "text": "Khi truy nhập cache, xét ánh xạ liên kết tập hợp, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ"
+              },
+              {
+                "key": "B",
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định"
+              },
+              {
+                "key": "C",
+                "text": "Mỗi block có thể ánh xạ vào một line duy nhất trong một tập line xác định"
+              },
+              {
+                "key": "D",
+                "text": "Mỗi block chỉ được ánh xạ vào một line duy nhất"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 421,
+            "text": "Khi truy nhập cache, xét ánh xạ liên kết tập hợp, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định"
+              },
+              {
+                "key": "B",
+                "text": "Mỗi block không chỉ được ánh xạ vào một line duy nhất"
+              },
+              {
+                "key": "C",
+                "text": "Mỗi block chỉ ánh xạ vào một line duy nhất trong một tập line xác định"
+              },
+              {
+                "key": "D",
+                "text": "Mỗi block chỉ được ánh xạ duy nhất vào một tập line xác định"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 427,
+            "text": "Tại sao bộ nhớ trong của máy tính được gọi là bộ nhớ truy cập ngẫu nhiên?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Giá trị các ô nhớ là ngẫu nhiên"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian truy cập vào một ô nhớ bất kỳ là như nhau"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ gồm các module có thứ tự sắp xếp ngẫu nhiên"
+              },
+              {
+                "key": "D",
+                "text": "Thời gian truy cập vào một ô nhớ bất kỳ là ngẫu nhiên"
               }
             ],
             "correct": [
@@ -2124,29 +2124,29 @@
             "clusterId": null
           },
           {
-            "startLine": 429,
-            "text": "Truyền đồng bộ không cần thiết có:",
+            "startLine": 433,
+            "text": "Bộ nhớ nào có thể ghi và vẫn giữ dữ liệu sau khi mất điện?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Bit start"
+                "text": "SRAM"
               },
               {
                 "key": "B",
-                "text": "Bit stop"
+                "text": "DRAM"
               },
               {
                 "key": "C",
-                "text": "Khoảng trống giữa hai byte"
+                "text": "EEPROM"
               },
               {
                 "key": "D",
-                "text": "Tất cả đều đúng"
+                "text": "Cache"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2154,29 +2154,29 @@
             "clusterId": null
           },
           {
-            "startLine": 435,
-            "text": "Thiết bị dùng để truyền và nhận dữ liệu nhị phân được gọi là:",
+            "startLine": 439,
+            "text": "Không gian bộ nhớ tối đa mà kiến trúc x86-32bit có thể quản lý là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Thiết bị đầu cuối dữ liệu (DTE)"
+                "text": "2^16 byte (64 KB)"
               },
               {
                 "key": "B",
-                "text": "Thiết bị truyền dẫn dữ liệu"
+                "text": "2^32 byte (4 GB)"
               },
               {
                 "key": "C",
-                "text": "Mã hoá đầu cuối số"
+                "text": "2^48 byte (256 TB)"
               },
               {
                 "key": "D",
-                "text": "Thiết bị truyền số"
+                "text": "2^64 byte (16 EB)"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2184,29 +2184,29 @@
             "clusterId": null
           },
           {
-            "startLine": 441,
-            "text": "Chuẩn EIA-232 nhằm định nghĩa các đặc tính nào của giao diện DTE-DCE?",
+            "startLine": 445,
+            "text": "Phương pháp ánh xạ Set-Associative (Kết hợp tập hợp) là sự kết hợp giữa:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Đặc tính cơ"
+                "text": "Direct Mapping và FIFO replacement"
               },
               {
                 "key": "B",
-                "text": "Đặc tính điện"
+                "text": "Direct Mapping và Fully Associative Mapping"
               },
               {
                 "key": "C",
-                "text": "Đặc tính chức năng"
+                "text": "Write-Through và Write-Back"
               },
               {
                 "key": "D",
-                "text": "Tất cả đều đúng"
+                "text": "DRAM và SRAM"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2214,29 +2214,29 @@
             "clusterId": null
           },
           {
-            "startLine": 447,
-            "text": "Khung truyền 10 bit 7E1 trong truyền không đồng bộ của cổng COM gồm:",
+            "startLine": 451,
+            "text": "Rotational Latency (Độ trễ quay) của HDD phụ thuộc vào:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "1 bit start, 7 bit dữ liệu, 1 bit parity chẵn và 1 bit stop"
+                "text": "Tốc độ giao diện SATA"
               },
               {
                 "key": "B",
-                "text": "1 bit start, 7 bit dữ liệu, 1 bit parity lẻ và 1 bit stop"
+                "text": "Dung lượng ổ đĩa"
               },
               {
                 "key": "C",
-                "text": "1 bit start, 7 bit dữ liệu, 2 bit parity chẵn và 1 bit stop"
+                "text": "Tốc độ quay (RPM) của đĩa"
               },
               {
                 "key": "D",
-                "text": "1 bit start, 7 bit dữ liệu, 2 bit parity lẻ và 1 bit stop"
+                "text": "Số lượng đầu đọc/ghi"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2244,29 +2244,29 @@
             "clusterId": null
           },
           {
-            "startLine": 453,
-            "text": "Khung truyền 10 bit 8N1 trong truyền không đồng bộ của cổng COM gồm:",
+            "startLine": 457,
+            "text": "SSD (Solid State Drive) vượt trội so với HDD ở điểm nào?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "1 bit start, 8 bit dữ liệu, 0 bit parity và 1 bit stop"
+                "text": "Giá thành rẻ hơn trên mỗi GB"
               },
               {
                 "key": "B",
-                "text": "1 bit start, 8 bit dữ liệu, 1 bit parity lẻ và 1 bit stop"
+                "text": "Loại bỏ hoàn toàn Seek Time và Rotational Latency, truy cập ngẫu nhiên nhanh hơn"
               },
               {
                 "key": "C",
-                "text": "1 bit start, 8 bit dữ liệu, 1 bit parity chẵn và 1 bit stop"
+                "text": "Dữ liệu không bị mất khi mất điện tốt hơn HDD"
               },
               {
                 "key": "D",
-                "text": "1 bit start, 7 bit dữ liệu, 1 bit parity lẻ và 1 bit stop"
+                "text": "Dung lượng lớn hơn HDD"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
