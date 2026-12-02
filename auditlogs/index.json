@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T11:51:29.449Z",
-  "total": 92,
+  "updatedAt": "2026-12-02T12:03:09.809Z",
+  "total": 93,
   "logs": [
     {
       "id": "6ac45a48c3fe67bf29ff941c",
@@ -1854,6 +1854,26 @@
       "ipAddress": "116.96.47.185",
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "createdAt": "2026-12-02T11:51:29.302Z"
+    },
+    {
+      "id": "6b1008fddb7c5df738791c5c",
+      "actor": "6ab3d694415010bf620349e5",
+      "action": "update_quiz",
+      "entity": "Lesson",
+      "entityId": "6b0f9df151d60a16b126e8c6",
+      "description": "",
+      "metadata": {
+        "title": "(Remake1) Ôn tập C4. Memory (1)",
+        "duration": 75,
+        "counts": {
+          "mcq": 75,
+          "tf": 0,
+          "fill": 0
+        }
+      },
+      "ipAddress": "116.96.47.185",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-02T12:03:09.666Z"
     }
   ]
 }
