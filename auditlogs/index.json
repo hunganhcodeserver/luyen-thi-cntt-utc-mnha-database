@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T11:43:32.167Z",
-  "total": 91,
+  "updatedAt": "2026-12-02T11:51:29.449Z",
+  "total": 92,
   "logs": [
     {
       "id": "6ac45a48c3fe67bf29ff941c",
@@ -1834,6 +1834,26 @@
       "ipAddress": "116.96.47.185",
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "createdAt": "2026-12-02T11:43:32.006Z"
+    },
+    {
+      "id": "6b100641d3ba4b3ac5070e83",
+      "actor": "6ab3d694415010bf620349e5",
+      "action": "update_quiz",
+      "entity": "Lesson",
+      "entityId": "6b0f96e99cec66d8b4e56962",
+      "description": "",
+      "metadata": {
+        "title": "(Remake1) Ôn tập C3.CPU",
+        "duration": 75,
+        "counts": {
+          "mcq": 75,
+          "tf": 0,
+          "fill": 0
+        }
+      },
+      "ipAddress": "116.96.47.185",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-02T11:51:29.302Z"
     }
   ]
 }
