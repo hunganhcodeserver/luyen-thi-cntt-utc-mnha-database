@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T03:45:10.933Z",
-  "updatedAt": "2026-12-02T04:17:51.511Z",
+  "updatedAt": "2026-12-02T11:43:30.988Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -415,66 +415,6 @@
           },
           {
             "startLine": 79,
-            "text": "Đối với số nguyên có dấu, 8 bit, dùng phương pháp “Mã bù 2”, giá trị biểu diễn số 81 là:",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "0101 0001"
-              },
-              {
-                "key": "B",
-                "text": "0000 1100"
-              },
-              {
-                "key": "C",
-                "text": "0000 1110"
-              },
-              {
-                "key": "D",
-                "text": "0100 1010"
-              }
-            ],
-            "correct": [
-              "A"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-14",
-            "clusterId": null
-          },
-          {
-            "startLine": 85,
-            "text": "Có biểu diễn “1111 1101” đối với số nguyên có dấu, 8 bit, dùng phương pháp “Mã bù 2”, giá trị của nó là:",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "Không tồn tại"
-              },
-              {
-                "key": "B",
-                "text": "-3"
-              },
-              {
-                "key": "C",
-                "text": "3"
-              },
-              {
-                "key": "D",
-                "text": "-253"
-              }
-            ],
-            "correct": [
-              "B"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-15",
-            "clusterId": null
-          },
-          {
-            "startLine": 91,
             "text": "Hãy xác định giá trị của số nguyên có dấu được biểu diễn theo mã bù hai: A = 11011011",
             "image": null,
             "options": [
@@ -500,41 +440,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-16",
+            "id": "mcq-14",
             "clusterId": null
           },
           {
-            "startLine": 97,
-            "text": "Sử dụng 4 bit nhị phân để biểu diễn số nguyên không dấu. Hỏi giá trị nguyên lớn nhất có thể biểu diễn là bao nhiêu?",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "16"
-              },
-              {
-                "key": "B",
-                "text": "15"
-              },
-              {
-                "key": "C",
-                "text": "8"
-              },
-              {
-                "key": "D",
-                "text": "7"
-              }
-            ],
-            "correct": [
-              "B"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-17",
-            "clusterId": null
-          },
-          {
-            "startLine": 103,
+            "startLine": 85,
             "text": "Đối với các số 8 bit, không dấu. Hãy cho biết kết quả khi thực hiện phép cộng: 0100 0111 + 0101 1111:",
             "image": null,
             "options": [
@@ -560,11 +470,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-18",
+            "id": "mcq-15",
             "clusterId": null
           },
           {
-            "startLine": 109,
+            "startLine": 91,
             "text": "Đối với các số không dấu, phép cộng trên máy tính cho kết quả sai khi:",
             "image": null,
             "options": [
@@ -590,11 +500,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-19",
+            "id": "mcq-16",
             "clusterId": null
           },
           {
-            "startLine": 115,
+            "startLine": 97,
             "text": "Đối với các số có dấu, phép cộng trên máy tính cho kết quả sai khi:",
             "image": null,
             "options": [
@@ -620,11 +530,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-20",
+            "id": "mcq-17",
             "clusterId": null
           },
           {
-            "startLine": 121,
+            "startLine": 103,
             "text": "Đối với số có dấu, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
@@ -650,11 +560,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-21",
+            "id": "mcq-18",
             "clusterId": null
           },
           {
-            "startLine": 127,
+            "startLine": 109,
             "text": "Đối với số không dấu, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
@@ -680,11 +590,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-22",
+            "id": "mcq-19",
             "clusterId": null
           },
           {
-            "startLine": 133,
+            "startLine": 115,
             "text": "Đối với số không dấu, 8 bit, xét phép cộng: 240 + 27. Phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
@@ -710,11 +620,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-23",
+            "id": "mcq-20",
             "clusterId": null
           },
           {
-            "startLine": 139,
+            "startLine": 121,
             "text": "Đối với số có dấu, 8 bit, xét phép cộng: (-39) + (-42). Phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
@@ -740,11 +650,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-24",
+            "id": "mcq-21",
             "clusterId": null
           },
           {
-            "startLine": 145,
+            "startLine": 127,
             "text": "Đối với số có dấu, 8 bit, xét phép cộng: (-73) + (-86). Phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
@@ -770,11 +680,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-25",
+            "id": "mcq-22",
             "clusterId": null
           },
           {
-            "startLine": 151,
+            "startLine": 133,
             "text": "Đối với số có dấu, 8 bit, xét phép cộng: 91 + 63. Phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
@@ -800,41 +710,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-26",
+            "id": "mcq-23",
             "clusterId": null
           },
           {
-            "startLine": 157,
-            "text": "Thực hiện phép cộng 2 số nguyên không dấu sau (8 bit): 71 + 25",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "0110 0000"
-              },
-              {
-                "key": "B",
-                "text": "0101 0000"
-              },
-              {
-                "key": "C",
-                "text": "1010 0000"
-              },
-              {
-                "key": "D",
-                "text": "0110 1000"
-              }
-            ],
-            "correct": [
-              "A"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-27",
-            "clusterId": null
-          },
-          {
-            "startLine": 163,
+            "startLine": 139,
             "text": "Sơ đồ dưới đây là thuật toán thực hiện:",
             "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796183030417.enc",
             "options": [
@@ -860,11 +740,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-28",
+            "id": "mcq-24",
             "clusterId": null
           },
           {
-            "startLine": 170,
+            "startLine": 146,
             "text": "Sơ đồ dưới đây là thuật toán thực hiện:",
             "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796183057348.enc",
             "options": [
@@ -890,12 +770,12 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-29",
+            "id": "mcq-25",
             "clusterId": null
           },
           {
-            "startLine": 177,
-            "text": "Bảng dưới đây mô tả quá trình thực hiện phép tính (các cột lần lượt là A, Q, Q-1, M):\n0000 0011 0 1001 Giá trị khởi tạo\n0111 0011 0 1001 A ← A - M\n0011 1001 1 1001 SHR A, Q, Q-1\n0001 1100 1 1001 SHR A, Q, Q-1\n1010 1100 1 1001 A ← A + M\n1101 0110 0 1001 SHR A, Q, Q-1\n1110 1011 1 1001 SHR A, Q, Q-1",
+            "startLine": 153,
+            "text": "Bảng dưới đây mô tả quá trình thực hiện phép tính (các cột lần lượt là A, Q, Q-1, M):",
             "image": null,
             "options": [
               {
@@ -920,12 +800,12 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-30",
+            "id": "mcq-26",
             "clusterId": null
           },
           {
-            "startLine": 190,
-            "text": "Bảng dưới đây mô tả quá trình thực hiện phép tính (các cột lần lượt là C, A, Q, M):\n0 0000 1011 1100 Giá trị khởi tạo\n0 1100 1011 1100 C, A ← A + M\n0 0110 0101 1100 SHR C, A, Q\n1 0010 0101 1100 C, A ← A + M\n0 1001 0010 1100 SHR C, A, Q\n0 0100 1001 1100 SHR C, A, Q\n1 0000 1001 1100 C, A ← A + M\n0 1000 0100 1100 SHR C, A, Q",
+            "startLine": 159,
+            "text": "Bảng dưới đây mô tả quá trình thực hiện phép tính (các cột lần lượt là C, A, Q, M):",
             "image": null,
             "options": [
               {
@@ -950,11 +830,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-31",
+            "id": "mcq-27",
             "clusterId": null
           },
           {
-            "startLine": 204,
+            "startLine": 165,
             "text": "Sơ đồ dưới đây là thuật toán thực hiện:",
             "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796183077847.enc",
             "options": [
@@ -980,12 +860,12 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-32",
+            "id": "mcq-28",
             "clusterId": null
           },
           {
-            "startLine": 211,
-            "text": "Bảng dưới đây mô tả quá trình thực hiện phép tính (các cột lần lượt là A, Q, và ghi chú; M = 0011):\n1111 0101 Khởi tạo giá trị (số chia và bị chia khác dấu)\n1110 1010 Dịch trái 1 bit A, Q\n0001 M khác dấu A → A := A + M\n1110 1010 A khác dấu sau khi cộng → Q0 = 0 và phục hồi A\n1101 0100 Dịch trái 1 bit A, Q\n0000 M khác dấu A → A := A + M\n1101 0100 A khác dấu sau khi cộng → Q0 = 0 và phục hồi A\n1010 1000 Dịch trái 1 bit A, Q\n1101 M khác dấu A → A := A + M\n1101 1001 A cùng dấu sau khi cộng → Q0 = 1\n1011 0010 Dịch trái 1 bit A, Q\n1110 M khác dấu A → A := A + M\n1110 0011 A cùng dấu sau khi cộng → Q0 = 1",
+            "startLine": 172,
+            "text": "Bảng dưới đây mô tả quá trình thực hiện phép tính (các cột lần lượt là A, Q, và ghi chú; M = 0011):",
             "image": null,
             "options": [
               {
@@ -1010,11 +890,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-33",
+            "id": "mcq-29",
             "clusterId": null
           },
           {
-            "startLine": 230,
+            "startLine": 178,
             "text": "Một số thực X bất kỳ, có thể biểu diễn dưới dạng tổng quát như sau:",
             "image": null,
             "options": [
@@ -1040,11 +920,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-34",
+            "id": "mcq-30",
             "clusterId": null
           },
           {
-            "startLine": 236,
+            "startLine": 184,
             "text": "Cho hai số thực X1 và X2 biểu diễn dưới dạng tổng quát. Biểu diễn nào sau đây là đúng đối với phép nhân (X1 . X2):",
             "image": null,
             "options": [
@@ -1070,11 +950,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-35",
+            "id": "mcq-31",
             "clusterId": null
           },
           {
-            "startLine": 242,
+            "startLine": 190,
             "text": "Cho hai số thực X1 và X2 biểu diễn dưới dạng tổng quát. Biểu diễn nào sau đây là đúng đối với phép chia (X1 / X2):",
             "image": null,
             "options": [
@@ -1100,11 +980,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-36",
+            "id": "mcq-32",
             "clusterId": null
           },
           {
-            "startLine": 248,
+            "startLine": 196,
             "text": "Đối với chuẩn IEEE 754/85 về biểu diễn số thực, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
@@ -1130,11 +1010,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-37",
+            "id": "mcq-33",
             "clusterId": null
           },
           {
-            "startLine": 254,
+            "startLine": 202,
             "text": "Đối với chuẩn IEEE 754/85 về biểu diễn số thực, có các dạng sau:",
             "image": null,
             "options": [
@@ -1160,11 +1040,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-38",
+            "id": "mcq-34",
             "clusterId": null
           },
           {
-            "startLine": 260,
+            "startLine": 208,
             "text": "Trong chuẩn IEEE 754/85, dạng đơn (single) có độ dài:",
             "image": null,
             "options": [
@@ -1190,11 +1070,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-39",
+            "id": "mcq-35",
             "clusterId": null
           },
           {
-            "startLine": 266,
+            "startLine": 214,
             "text": "Trong chuẩn IEEE 754/85, dạng kép (double) có độ dài:",
             "image": null,
             "options": [
@@ -1220,11 +1100,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-40",
+            "id": "mcq-36",
             "clusterId": null
           },
           {
-            "startLine": 272,
+            "startLine": 220,
             "text": "Trong chuẩn IEEE 754/85, dạng kép mở rộng (double-extended) có độ dài:",
             "image": null,
             "options": [
@@ -1250,11 +1130,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-41",
+            "id": "mcq-37",
             "clusterId": null
           },
           {
-            "startLine": 278,
+            "startLine": 226,
             "text": "Đối với dạng đơn (trong chuẩn IEEE 754/85), các bit dành cho các trường (S + E + M) là:",
             "image": null,
             "options": [
@@ -1280,11 +1160,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-42",
+            "id": "mcq-38",
             "clusterId": null
           },
           {
-            "startLine": 284,
+            "startLine": 232,
             "text": "Đối với dạng kép (trong chuẩn IEEE 754/85), các bit dành cho các trường (S + E + M) là:",
             "image": null,
             "options": [
@@ -1310,11 +1190,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-43",
+            "id": "mcq-39",
             "clusterId": null
           },
           {
-            "startLine": 290,
+            "startLine": 238,
             "text": "Đối với dạng kép mở rộng (trong chuẩn IEEE 754/85), các bit dành cho các trường (S + E + M) là:",
             "image": null,
             "options": [
@@ -1340,11 +1220,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-44",
+            "id": "mcq-40",
             "clusterId": null
           },
           {
-            "startLine": 296,
+            "startLine": 244,
             "text": "Theo chuẩn IEEE 754/85, số thực X biểu diễn dạng đơn (single) là:",
             "image": null,
             "options": [
@@ -1370,11 +1250,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-45",
+            "id": "mcq-41",
             "clusterId": null
           },
           {
-            "startLine": 302,
+            "startLine": 250,
             "text": "Theo chuẩn IEEE 754/85, số thực X biểu diễn dạng kép (double) là:",
             "image": null,
             "options": [
@@ -1400,11 +1280,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-46",
+            "id": "mcq-42",
             "clusterId": null
           },
           {
-            "startLine": 308,
+            "startLine": 256,
             "text": "Theo chuẩn IEEE 754/85, số thực X biểu diễn dạng kép mở rộng (double-extended) là:",
             "image": null,
             "options": [
@@ -1430,11 +1310,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-47",
+            "id": "mcq-43",
             "clusterId": null
           },
           {
-            "startLine": 314,
+            "startLine": 262,
             "text": "Dạng biểu diễn IEEE 754/85 của số thực 73,625 là:",
             "image": null,
             "options": [
@@ -1460,11 +1340,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-48",
+            "id": "mcq-44",
             "clusterId": null
           },
           {
-            "startLine": 320,
+            "startLine": 268,
             "text": "Dạng biểu diễn IEEE 754/85 của số thực -53,125 là:",
             "image": null,
             "options": [
@@ -1490,11 +1370,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-49",
+            "id": "mcq-45",
             "clusterId": null
           },
           {
-            "startLine": 326,
+            "startLine": 274,
             "text": "Dạng biểu diễn IEEE 754/85 của số thực 101,25 là:",
             "image": null,
             "options": [
@@ -1520,11 +1400,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-50",
+            "id": "mcq-46",
             "clusterId": null
           },
           {
-            "startLine": 332,
+            "startLine": 280,
             "text": "Dạng biểu diễn IEEE 754/85 của số thực -119,5 là:",
             "image": null,
             "options": [
@@ -1550,11 +1430,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-51",
+            "id": "mcq-47",
             "clusterId": null
           },
           {
-            "startLine": 338,
+            "startLine": 286,
             "text": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: C2 82 80 00 H. Giá trị thập phân của nó là:",
             "image": null,
             "options": [
@@ -1580,11 +1460,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-52",
+            "id": "mcq-48",
             "clusterId": null
           },
           {
-            "startLine": 344,
+            "startLine": 292,
             "text": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: C2 BF 00 00 H. Giá trị thập phân của nó là:",
             "image": null,
             "options": [
@@ -1610,11 +1490,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-53",
+            "id": "mcq-49",
             "clusterId": null
           },
           {
-            "startLine": 350,
+            "startLine": 298,
             "text": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: 42 15 00 00 H. Giá trị thập phân của nó là:",
             "image": null,
             "options": [
@@ -1640,11 +1520,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-54",
+            "id": "mcq-50",
             "clusterId": null
           },
           {
-            "startLine": 356,
+            "startLine": 304,
             "text": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: 42 22 80 00 H. Giá trị thập phân của nó là:",
             "image": null,
             "options": [
@@ -1670,11 +1550,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-55",
+            "id": "mcq-51",
             "clusterId": null
           },
           {
-            "startLine": 362,
+            "startLine": 310,
             "text": "Dạng biểu diễn IEEE 754/85 của số thực 31/64 là:",
             "image": null,
             "options": [
@@ -1700,11 +1580,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-56",
+            "id": "mcq-52",
             "clusterId": null
           },
           {
-            "startLine": 368,
+            "startLine": 316,
             "text": "Dạng biểu diễn IEEE 754/85 của số thực -79/32 là:",
             "image": null,
             "options": [
@@ -1730,11 +1610,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-57",
+            "id": "mcq-53",
             "clusterId": null
           },
           {
-            "startLine": 374,
+            "startLine": 322,
             "text": "Cho số thực 81,25. Giá trị của nó ở hệ nhị phân là:",
             "image": null,
             "options": [
@@ -1760,11 +1640,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-58",
+            "id": "mcq-54",
             "clusterId": null
           },
           {
-            "startLine": 380,
+            "startLine": 328,
             "text": "Cho số thực 99,3125. Giá trị của nó ở hệ nhị phân là:",
             "image": null,
             "options": [
@@ -1790,11 +1670,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-59",
+            "id": "mcq-55",
             "clusterId": null
           },
           {
-            "startLine": 386,
+            "startLine": 334,
             "text": "Cho số thực 51/32. Giá trị của nó ở hệ nhị phân là:",
             "image": null,
             "options": [
@@ -1820,11 +1700,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-60",
+            "id": "mcq-56",
             "clusterId": null
           },
           {
-            "startLine": 392,
+            "startLine": 340,
             "text": "Cho số thực 33/128. Giá trị của nó ở hệ nhị phân là:",
             "image": null,
             "options": [
@@ -1850,11 +1730,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-61",
+            "id": "mcq-57",
             "clusterId": null
           },
           {
-            "startLine": 398,
+            "startLine": 346,
             "text": "Với bộ mã Unicode để mã hoá ký tự, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
@@ -1880,11 +1760,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-62",
+            "id": "mcq-58",
             "clusterId": null
           },
           {
-            "startLine": 404,
+            "startLine": 352,
             "text": "Với bộ mã ASCII để mã hoá ký tự, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
@@ -1910,11 +1790,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-63",
+            "id": "mcq-59",
             "clusterId": null
           },
           {
-            "startLine": 410,
+            "startLine": 358,
             "text": "Với bộ mã ASCII, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
@@ -1940,11 +1820,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-64",
+            "id": "mcq-60",
             "clusterId": null
           },
           {
-            "startLine": 416,
+            "startLine": 364,
             "text": "Bộ mã ASCII chuẩn mã hoá các ký tự bằng bao nhiêu bit?",
             "image": null,
             "options": [
@@ -1970,11 +1850,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-65",
+            "id": "mcq-61",
             "clusterId": null
           },
           {
-            "startLine": 422,
+            "startLine": 370,
             "text": "Bộ mã ASCII mở rộng mã hoá các ký tự bằng bao nhiêu bit?",
             "image": null,
             "options": [
@@ -2000,11 +1880,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-66",
+            "id": "mcq-62",
             "clusterId": null
           },
           {
-            "startLine": 428,
+            "startLine": 376,
             "text": "Trong số thực biểu diễn dạng 32 bit của máy tính, thành phần số mũ có độ dài là:",
             "image": null,
             "options": [
@@ -2030,11 +1910,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-67",
+            "id": "mcq-63",
             "clusterId": null
           },
           {
-            "startLine": 434,
+            "startLine": 382,
             "text": "Trong số thực biểu diễn dạng 80 bit của máy tính, thành phần phần định trị (mantissa) có độ dài là:",
             "image": null,
             "options": [
@@ -2060,11 +1940,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-68",
+            "id": "mcq-64",
             "clusterId": null
           },
           {
-            "startLine": 440,
+            "startLine": 388,
             "text": "Trong hệ nhị phân, giá trị của mỗi chữ số phụ thuộc vào:",
             "image": null,
             "options": [
@@ -2090,11 +1970,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-69",
+            "id": "mcq-65",
             "clusterId": null
           },
           {
-            "startLine": 446,
+            "startLine": 394,
             "text": "Trong máy tính, nguyên tắc thực hiện phép trừ đối với số nguyên có dấu là:",
             "image": null,
             "options": [
@@ -2120,41 +2000,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-70",
+            "id": "mcq-66",
             "clusterId": null
           },
           {
-            "startLine": 452,
-            "text": "Dải biểu diễn số nguyên có dấu, 8 bit, dùng mã bù 2 là:",
-            "image": null,
-            "options": [
-              {
-                "key": "A",
-                "text": "-128 → 127"
-              },
-              {
-                "key": "B",
-                "text": "0 → 255"
-              },
-              {
-                "key": "C",
-                "text": "-127 → 127"
-              },
-              {
-                "key": "D",
-                "text": "-256 → 255"
-              }
-            ],
-            "correct": [
-              "A"
-            ],
-            "explanationHtml": null,
-            "multi": false,
-            "id": "mcq-71",
-            "clusterId": null
-          },
-          {
-            "startLine": 458,
+            "startLine": 400,
             "text": "Chuẩn nào sau đây dùng để số hoá (mã hoá nhị phân) thông tin dạng ký tự (text)?",
             "image": null,
             "options": [
@@ -2180,11 +2030,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-72",
+            "id": "mcq-67",
             "clusterId": null
           },
           {
-            "startLine": 464,
+            "startLine": 406,
             "text": "Chuẩn nào sau đây dùng để số hoá (mã hoá nhị phân) thông tin dạng hình ảnh (picture)?",
             "image": null,
             "options": [
@@ -2210,11 +2060,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-73",
+            "id": "mcq-68",
             "clusterId": null
           },
           {
-            "startLine": 470,
+            "startLine": 412,
             "text": "Kích thước 1 byte gồm bao nhiêu bit?",
             "image": null,
             "options": [
@@ -2240,11 +2090,11 @@
             ],
             "explanationHtml": null,
             "multi": false,
-            "id": "mcq-74",
+            "id": "mcq-69",
             "clusterId": null
           },
           {
-            "startLine": 476,
+            "startLine": 418,
             "text": "Hệ thống nào sau đây biểu diễn đơn vị thông tin sai?",
             "image": null,
             "options": [
@@ -2267,6 +2117,156 @@
             ],
             "correct": [
               "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 424,
+            "text": "Hãy xác định số nhị phân 1111.011 là số bao nhiêu của hệ thập phân trong các phương án sau đây?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "14.375"
+              },
+              {
+                "key": "B",
+                "text": "15.275"
+              },
+              {
+                "key": "C",
+                "text": "15.25"
+              },
+              {
+                "key": "D",
+                "text": "15.375"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 430,
+            "text": "Biến đổi số thập lục phân 1AB thành nhị phân?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "000110101011"
+              },
+              {
+                "key": "B",
+                "text": "001010101011"
+              },
+              {
+                "key": "C",
+                "text": "100110101011"
+              },
+              {
+                "key": "D",
+                "text": "001010111010"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 436,
+            "text": "Hiệu hai số nhị phân không dấu, 8 bit 0110 1001(2) và 0101 0101(2) bằng số nhị phân nào trong các số sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0001 1010(2)"
+              },
+              {
+                "key": "B",
+                "text": "0000 1011(2)"
+              },
+              {
+                "key": "C",
+                "text": "0000 1100(2)"
+              },
+              {
+                "key": "D",
+                "text": "0001 0100(2)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 442,
+            "text": "Trong biểu diễn máy tính đối với các số nguyên có dấu, 8 bit phép cộng -91 + 53 cho kết quả là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "144"
+              },
+              {
+                "key": "B",
+                "text": "-38"
+              },
+              {
+                "key": "C",
+                "text": "Không cho kết quả vì tràn số"
+              },
+              {
+                "key": "D",
+                "text": "Không cho kết quả vì có nhớ ra khỏi bit cao nhất"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 448,
+            "text": "Tích hai số nhị phân 110(2) và 1011(2) bằng số nhị phân nào trong các số sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1000010(2)"
+              },
+              {
+                "key": "B",
+                "text": "1010000(2)"
+              },
+              {
+                "key": "C",
+                "text": "1010110(2)"
+              },
+              {
+                "key": "D",
+                "text": "1001000(2)"
+              }
+            ],
+            "correct": [
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
