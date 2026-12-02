@@ -1,7 +1,7 @@
 {
   "type": "quiz",
   "lessonId": "6b0fae9b464c4a6ca3b241d6",
-  "title": "(Remake1) Ôn tập C6-Hop ngu 8086",
+  "title": "(Remake1) Ôn tập C6-Hop ngu 8086 (Phần 1)",
   "slug": "remake1-on-tap-c6-hop-ngu-8086",
   "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
   "duration": 75,
@@ -14,7 +14,7 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T05:37:31.012Z",
-  "updatedAt": "2026-12-02T05:37:32.439Z",
+  "updatedAt": "2026-12-02T12:32:25.678Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
@@ -25,24 +25,24 @@
         "questions": [
           {
             "startLine": 1,
-            "text": "Ở 8086, một ô nhớ có nhiều nhất bao nhiêu địa chỉ luận lý (cặp đoạn:offset)?",
+            "text": "Trình tự xử lý thông tin của máy tính điện tử là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "512"
+                "text": "CPU -> Đĩa cứng -> Màn hình"
               },
               {
                 "key": "B",
-                "text": "4096"
+                "text": "Nhận thông tin -> Xử lý thông tin -> Xuất thông tin"
               },
               {
                 "key": "C",
-                "text": "1024"
+                "text": "CPU -> Bàn phím -> Màn hình"
               },
               {
                 "key": "D",
-                "text": "2048"
+                "text": "Màn hình -> Máy in -> Đĩa mềm"
               }
             ],
             "correct": [
@@ -55,28 +55,28 @@
           },
           {
             "startLine": 7,
-            "text": "Địa chỉ luận lý 0A20H:1D36H có địa chỉ vật lý là:",
+            "text": "Các chức năng cơ bản của máy tính:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0BF36H"
+                "text": "Lưu trữ dữ liệu, Chạy chương trình, Nối ghép với TBNV, Truy nhập bộ nhớ."
               },
               {
                 "key": "B",
-                "text": "0A206H"
+                "text": "Trao đổi dữ liệu, Điều khiển, Thực hiện lệnh, Xử lý dữ liệu."
               },
               {
                 "key": "C",
-                "text": "1D360H"
+                "text": "Lưu trữ dữ liệu, Xử lý dữ liệu, Trao đổi dữ liệu, Điều khiển."
               },
               {
                 "key": "D",
-                "text": "27560H"
+                "text": "Điều khiển, Lưu trữ dữ liệu, Thực hiện phép toán, Kết nối Internet."
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -85,28 +85,28 @@
           },
           {
             "startLine": 13,
-            "text": "Thanh ghi nào sau đây KHÔNG phải là thanh ghi đoạn?",
+            "text": "Chức năng nào sau đây không phải là chức năng của máy tính?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "SS"
+                "text": "Xử lý"
               },
               {
                 "key": "B",
-                "text": "CS"
+                "text": "Khuếch đại"
               },
               {
                 "key": "C",
-                "text": "DS"
+                "text": "Lưu trữ"
               },
               {
                 "key": "D",
-                "text": "SP"
+                "text": "Điều khiển"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -115,28 +115,28 @@
           },
           {
             "startLine": 19,
-            "text": "Lệnh nhảy JE phụ thuộc vào cờ nào?",
+            "text": "Những vật chất nào sau đây không nói về dạng dữ liệu mà máy tính có thể lưu trữ?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CF"
+                "text": "Hình ảnh"
               },
               {
                 "key": "B",
-                "text": "SF"
+                "text": "Môi trường"
               },
               {
                 "key": "C",
-                "text": "ZF"
+                "text": "Âm thanh"
               },
               {
                 "key": "D",
-                "text": "OF"
+                "text": "Văn bản"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -145,28 +145,28 @@
           },
           {
             "startLine": 25,
-            "text": "Lệnh nhảy JNLE phụ thuộc vào các cờ nào?",
+            "text": "Máy tính điện tử là gì?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CF, ZF, AF"
+                "text": "Thiết bị lưu trữ thông tin"
               },
               {
                 "key": "B",
-                "text": "ZF, OF, SF"
+                "text": "Thiết bị số hóa và biến đổi thông tin"
               },
               {
                 "key": "C",
-                "text": "PF, SF, DF"
+                "text": "Thiết bị lưu trữ và xử lý thông tin"
               },
               {
                 "key": "D",
-                "text": "ZF, IF, OF"
+                "text": "Thiết bị tạo và biến đổi thông tin"
               }
             ],
             "correct": [
-              "B"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -175,28 +175,28 @@
           },
           {
             "startLine": 31,
-            "text": "Biết BYTE1 là biến kiểu byte, WORD1 là biến kiểu từ. Lệnh nào sau đây SAI?",
+            "text": "Chương trình là",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "MOV WORD1, WORD1"
+                "text": "Một phần mềm được cài đặt trong CPU"
               },
               {
                 "key": "B",
-                "text": "MOV AX, AX"
+                "text": "Một dãy các lệnh nằm trong bộ nhớ để yêu cầu máy tính thực hiện công việc cụ thể."
               },
               {
                 "key": "C",
-                "text": "MOV WORD1, AX"
+                "text": "Một dãy các lệnh được chứa trong các thanh ghi"
               },
               {
                 "key": "D",
-                "text": "MOV AL, BYTE1"
+                "text": "Một dãy các lệnh được lưu trữ trong bộ nhớ ROM"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -205,28 +205,28 @@
           },
           {
             "startLine": 37,
-            "text": "Nhận định nào sau đây là ĐÚNG đối với lệnh nhảy JMP?",
+            "text": "Trong các phát biểu sau, phát biểu nào đúng?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Luôn đi kèm với lệnh CMP"
+                "text": "Phần cứng của máy tính là chương trình được cài đặt trong bộ nhớ ROM"
               },
               {
                 "key": "B",
-                "text": "Không thể nhảy tới nhãn nằm phía trước lệnh nhảy"
+                "text": "Phần cứng của máy tính chính là bộ xử lý trung tâm"
               },
               {
                 "key": "C",
-                "text": "Chỉ nhảy được tới nhãn nằm trong đoạn khác"
+                "text": "Phần cứng của máy tính bao gồm các đối tượng vật lý như: bản mạch chính, bộ nhớ RAM, ROM, đĩa cứng, màn hình"
               },
               {
                 "key": "D",
-                "text": "Có thể nhảy tới một nhãn nằm trong cùng đoạn với lệnh nhảy"
+                "text": "Phần cứng của máy tính bao gồm các đối tượng như: bản mạch chính, bộ nhớ RAM, bộ nhớ ROM, đĩa cứng, màn hình và chương trình được cài đặt trong ROM"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -235,28 +235,28 @@
           },
           {
             "startLine": 43,
-            "text": "Trong hợp ngữ, tên nào sau đây là SAI?",
+            "text": "Thành phần nào sau đây được gọi là phần mềm của máy tính?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Thanh_Cong"
+                "text": "Chương trình phòng chống virus"
               },
               {
                 "key": "B",
-                "text": "Lachong01"
+                "text": "Bàn phím máy tính"
               },
               {
                 "key": "C",
-                "text": "tailieu.doc"
+                "text": "Bộ xử lý"
               },
               {
                 "key": "D",
-                "text": "Hello_2_ABC"
+                "text": "Bộ nhớ"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -265,28 +265,28 @@
           },
           {
             "startLine": 49,
-            "text": "Lệnh nào sau đây KHÔNG dùng để xoá thanh ghi AX?",
+            "text": "Cấu trúc của máy tính không bao gồm phần nào sau đây?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "XOR AX, AX"
+                "text": "Software"
               },
               {
                 "key": "B",
-                "text": "OR AX, 0"
+                "text": "Hardware"
               },
               {
                 "key": "C",
-                "text": "AND AX, 0"
+                "text": "Coreware"
               },
               {
                 "key": "D",
-                "text": "SUB AX, AX"
+                "text": "Firmware"
               }
             ],
             "correct": [
-              "B"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -295,28 +295,28 @@
           },
           {
             "startLine": 55,
-            "text": "Trong một mệnh đề hợp ngữ, trường nào KHÔNG được dịch ra mã máy?",
+            "text": "Phần dẻo (Firmware) trong máy tính là gì?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Trường ghi chú (COMMENT)"
+                "text": "Các Driver cho các thiết bị phần cứng và các mạch hỗ trợ phối ghép vào ra cho máy tính"
               },
               {
                 "key": "B",
-                "text": "Trường tên (NAME)"
+                "text": "Phần mềm được đặt vào bên trong các mạch điện tử trong quá trình sản xuất"
               },
               {
                 "key": "C",
-                "text": "Trường lệnh (OPERATION)"
+                "text": "Hệ điều hành"
               },
               {
                 "key": "D",
-                "text": "Trường toán hạng (OPERAND)"
+                "text": "Phần mềm hệ thống"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -325,28 +325,28 @@
           },
           {
             "startLine": 61,
-            "text": "Nhận định nào sau đây là SAI trong hợp ngữ?",
+            "text": "Một ví dụ về phần dẻo (Firmware) trong máy tính là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Một lệnh có thể không có toán hạng"
+                "text": "Chương trình Driver cho Card màn hình của máy tính"
               },
               {
                 "key": "B",
-                "text": "Một lệnh có thể có một toán hạng"
+                "text": "Chương trình điều khiển trong ROM BIOS"
               },
               {
                 "key": "C",
-                "text": "Một lệnh có thể có nhiều hơn một toán hạng"
+                "text": "Phần mềm ứng dụng của người dùng"
               },
               {
                 "key": "D",
-                "text": "Mỗi lệnh chỉ có đúng một toán hạng"
+                "text": "Hệ điều hành MS DOS"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -355,28 +355,28 @@
           },
           {
             "startLine": 67,
-            "text": "Số nhị phân 01010110B có giá trị hexa là:",
+            "text": "Firmware trong máy tính thường được cài đặt ở đâu?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "55H"
+                "text": "Trong bộ nhớ RAM"
               },
               {
                 "key": "B",
-                "text": "57H"
+                "text": "Trong bộ nhớ ROM"
               },
               {
                 "key": "C",
-                "text": "56H"
+                "text": "Trên ổ cứng"
               },
               {
                 "key": "D",
-                "text": "58H"
+                "text": "Trong CPU"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -385,24 +385,24 @@
           },
           {
             "startLine": 73,
-            "text": "Số nhị phân 01001110B có giá trị thập phân là:",
+            "text": "Thiết bị nào sau đây không cùng nhóm với các thiết bị còn lại?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "75"
+                "text": "Bàn phím"
               },
               {
                 "key": "B",
-                "text": "78"
+                "text": "Bộ xử lý"
               },
               {
                 "key": "C",
-                "text": "76"
+                "text": "Con chuột"
               },
               {
                 "key": "D",
-                "text": "77"
+                "text": "Máy in"
               }
             ],
             "correct": [
@@ -415,28 +415,28 @@
           },
           {
             "startLine": 79,
-            "text": "Giả sử AL = 80H. Sau lệnh ADD AL, AL thì cờ CF và OF là:",
+            "text": "Theo cách phân loại hiện đại, có các loại máy tính sau đây:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CF = 1 và OF = 1"
+                "text": "Máy tính để bàn, máy tính lớn, máy tính nhúng"
               },
               {
                 "key": "B",
-                "text": "CF = 0 và OF = 0"
+                "text": "Máy tính để bàn, máy chủ, máy tính nhúng"
               },
               {
                 "key": "C",
-                "text": "CF = 1 và OF = 0"
+                "text": "Máy chủ, máy tính mini, máy tính lớn"
               },
               {
                 "key": "D",
-                "text": "CF = 0 và OF = 1"
+                "text": "Máy tính mini, máy tính nhúng, siêu máy tính"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -445,24 +445,24 @@
           },
           {
             "startLine": 85,
-            "text": "Lệnh nào sau đây làm CX tự động giảm đi 1?",
+            "text": "Theo cách phân loại truyền thống, có các loại máy tính sau đây:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "CMP AX, 5"
+                "text": "Bộ vi điều khiển, máy tính cá nhân, máy tính lớn, siêu máy tính, máy vi tính"
               },
               {
                 "key": "B",
-                "text": "JMP REPEAT_"
+                "text": "Máy tính xách tay, máy tính lớn, máy tính để bàn, máy vi tính, siêu máy tính"
               },
               {
                 "key": "C",
-                "text": "INC CX"
+                "text": "Máy tính xách tay, máy tính mini, máy tính lớn, siêu máy tính, máy chủ"
               },
               {
                 "key": "D",
-                "text": "LOOP"
+                "text": "Bộ vi điều khiển, máy vi tính, máy tính mini, máy tính lớn, siêu máy tính"
               }
             ],
             "correct": [
@@ -475,28 +475,28 @@
           },
           {
             "startLine": 91,
-            "text": "Phát biểu nào sau đây là SAI?",
+            "text": "Các thành phần cơ bản của máy tính:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Cấu trúc REPEAT luôn thực hiện thân vòng lặp ít nhất một lần"
+                "text": "RAM, CPU, ổ đĩa cứng, Bus liên kết"
               },
               {
                 "key": "B",
-                "text": "Cấu trúc FOR trong hợp ngữ thường dùng CX làm biến đếm"
+                "text": "Hệ thống nhớ, Bus liên kết, ROM, Bàn phím"
               },
               {
                 "key": "C",
-                "text": "Cấu trúc WHILE luôn thực hiện thân vòng lặp ít nhất một lần"
+                "text": "Hệ thống nhớ, Bộ xử lý, Màn hình, Chuột"
               },
               {
                 "key": "D",
-                "text": "IF là cấu trúc lựa chọn"
+                "text": "Hệ thống nhớ, Bộ xử lý, Hệ thống vào ra, Bus liên kết"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -505,24 +505,24 @@
           },
           {
             "startLine": 97,
-            "text": "Giả sử AL = 9. Sau khi dịch trái AL 3 bit thì AL bằng:",
+            "text": "Bộ xử lý gồm các thành phần (không kể bus bên trong):",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "27"
+                "text": "Khối điều khiển, Các thanh ghi, Cổng vào/ra"
               },
               {
                 "key": "B",
-                "text": "72"
+                "text": "Khối điều khiển, ALU, Các thanh ghi"
               },
               {
                 "key": "C",
-                "text": "32"
+                "text": "Các thanh ghi, DAC, Khối điều khiển"
               },
               {
                 "key": "D",
-                "text": "54"
+                "text": "ALU, Các thanh ghi, Cổng vào/ra."
               }
             ],
             "correct": [
@@ -535,28 +535,28 @@
           },
           {
             "startLine": 103,
-            "text": "Giả sử AL = 44H. Sau khi quay phải AL 4 bit thì AL bằng:",
+            "text": "Hệ thống nhớ của máy tính bao gồm:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "44H"
+                "text": "Cache, Bộ nhớ ngoài"
               },
               {
                 "key": "B",
-                "text": "33H"
+                "text": "Bộ nhớ ngoài, ROM"
               },
               {
                 "key": "C",
-                "text": "22H"
+                "text": "Đĩa quang, Bộ nhớ trong"
               },
               {
                 "key": "D",
-                "text": "11H"
+                "text": "Bộ nhớ trong, Bộ nhớ ngoài"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -565,24 +565,24 @@
           },
           {
             "startLine": 109,
-            "text": "Ngăn xếp (stack) là cấu trúc dữ liệu hoạt động theo kiểu:",
+            "text": "Hệ thống vào/ra của máy tính không bao gồm đồng thời các thiết bị sau:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Nhập trước xuất trước"
+                "text": "Đĩa từ, Loa, Đĩa CD-ROM"
               },
               {
                 "key": "B",
-                "text": "Nhập xuất ngẫu nhiên"
+                "text": "Màn hình, RAM, Máy in"
               },
               {
                 "key": "C",
-                "text": "Nhập xuất tuần tự"
+                "text": "CPU, Chuột, Máy quét ảnh"
               },
               {
                 "key": "D",
-                "text": "Nhập sau xuất trước"
+                "text": "ROM, RAM, Các thanh ghi"
               }
             ],
             "correct": [
@@ -595,28 +595,28 @@
           },
           {
             "startLine": 115,
-            "text": "Khai báo .STACK 300H cấp phát cho ngăn xếp bao nhiêu byte?",
+            "text": "Trong máy tính, có các loại bus liên kết hệ thống như sau:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "256"
+                "text": "Chỉ dẫn, Chức năng, Điều khiển"
               },
               {
                 "key": "B",
-                "text": "512"
+                "text": "Điều khiển, Dữ liệu, Địa chỉ"
               },
               {
                 "key": "C",
-                "text": "768"
+                "text": "Dữ liệu, Phụ thuộc, Điều khiển"
               },
               {
                 "key": "D",
-                "text": "1024"
+                "text": "Dữ liệu, Điều khiển, Phụ trợ"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -625,28 +625,28 @@
           },
           {
             "startLine": 121,
-            "text": "Sau khi chương trình con thực hiện lệnh RET, con trỏ lệnh chỉ tới:",
+            "text": "Các hoạt động của máy tính gồm:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Lệnh ngay sau lệnh RET"
+                "text": "Ngắt, Giải mã lệnh, Vào/ra"
               },
               {
                 "key": "B",
-                "text": "Lệnh ngay sau lệnh gọi chương trình con đó"
+                "text": "Xử lý số liệu, Ngắt, Thực hiện chương trình"
               },
               {
                 "key": "C",
-                "text": "Lệnh đầu tiên của thủ tục kế tiếp"
+                "text": "Thực hiện chương trình, ngắt, vào/ra"
               },
               {
                 "key": "D",
-                "text": "Thủ tục chính của chương trình"
+                "text": "Tính toán kết quả, Lưu trữ dữ liệu, vào/ra"
               }
             ],
             "correct": [
-              "B"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -655,28 +655,28 @@
           },
           {
             "startLine": 127,
-            "text": "Giả sử AL = 70H. BL phải bằng bao nhiêu để MUL BL và IMUL BL cho kết quả giống nhau?",
+            "text": "Bộ đếm chương trình của máy tính không phải là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0AH"
+                "text": "Thanh ghi chứa địa chỉ lệnh"
               },
               {
                 "key": "B",
-                "text": "80H"
+                "text": "Thanh ghi chứa lệnh sắp thực hiện"
               },
               {
                 "key": "C",
-                "text": "92H"
+                "text": "Thanh ghi chứa địa chỉ lệnh sắp thực hiện"
               },
               {
                 "key": "D",
-                "text": "84H"
+                "text": "Thanh ghi"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -685,28 +685,28 @@
           },
           {
             "startLine": 133,
-            "text": "Lệnh MOV Word1, 1234H gán giá trị cho biến từ Word1. Byte tại địa chỉ Word1+1 có giá trị:",
+            "text": "Cấu trúc máy tính Von Neumann có đặc điểm:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "34H"
+                "text": "Các lệnh thực hiện tuần tự"
               },
               {
                 "key": "B",
-                "text": "1234H"
+                "text": "Bộ nhớ riêng cho chương trình và dữ liệu"
               },
               {
                 "key": "C",
-                "text": "3412H"
+                "text": "Bus riêng cho chương trình và dữ liệu"
               },
               {
                 "key": "D",
-                "text": "12H"
+                "text": "Tất cả đều sai"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -715,28 +715,28 @@
           },
           {
             "startLine": 139,
-            "text": "Khai báo .STACK 100H. Khi PUSH một từ vào ngăn xếp còn rỗng thì SP bằng:",
+            "text": "Bộ đếm chương trình PC (Program Counter) có giá trị bằng 152 nghĩa là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0000H"
+                "text": "Lần đọc lệnh tiếp theo ở ô nhớ có địa chỉ 152"
               },
               {
                 "key": "B",
-                "text": "0001H"
+                "text": "Vị trí hiện tại là 152"
               },
               {
                 "key": "C",
-                "text": "00FEH"
+                "text": "Lần đọc tiếp theo sẽ đọc 152 lệnh"
               },
               {
                 "key": "D",
-                "text": "0100H"
+                "text": "Không có ý nghĩa gì"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -745,24 +745,24 @@
           },
           {
             "startLine": 145,
-            "text": "Kết quả của lệnh XCHG AX, BX tương đương với chuỗi lệnh nào sau đây?",
+            "text": "Thành phần nào sau đây không thuộc bộ xử lý trung tâm (CPU):",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "PUSH AX → PUSH BX → POP BX → POP AX"
+                "text": "Tập thanh ghi đa năng"
               },
               {
                 "key": "B",
-                "text": "PUSH AX → PUSH BX → POP AX → POP BX"
+                "text": "Bus kết nối hệ thống (system bus)"
               },
               {
                 "key": "C",
-                "text": "PUSH BX → PUSH AX → POP AX → POP BX"
+                "text": "Khối số học và logic"
               },
               {
                 "key": "D",
-                "text": "MOV BX, AX → MOV AX, BX"
+                "text": "Khối điều khiển"
               }
             ],
             "correct": [
@@ -775,28 +775,28 @@
           },
           {
             "startLine": 151,
-            "text": "Khi gọi INT 21H để nhập một ký tự mà KHÔNG hiển thị lên màn hình thì AH phải bằng:",
+            "text": "Để thực hiện việc đọc/ghi dữ liệu giữa CPU và bộ nhớ cần sử dụng đến:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "8"
+                "text": "Bus dữ liệu để truyền dữ liệu và bus điều khiển để điều khiển việc truyền"
               },
               {
                 "key": "B",
-                "text": "1"
+                "text": "Chỉ cần bus dữ liệu là đủ"
               },
               {
                 "key": "C",
-                "text": "2"
+                "text": "Bus dữ liệu và bus địa chỉ"
               },
               {
                 "key": "D",
-                "text": "9"
+                "text": "Bus dữ liệu, bus điều khiển và bus địa chỉ"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -805,28 +805,28 @@
           },
           {
             "startLine": 157,
-            "text": "Chương trình con lưu địa chỉ trả về của chương trình gọi nó ở đâu?",
+            "text": "Một bộ vi xử lý cần trung bình 4 chu kỳ xung nhịp để thực hiện mỗi thao tác. Biết bộ xử lý có tốc độ xung nhịp 2 GHz, mỗi thao tác máy sẽ mất thời gian là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Trong thanh ghi CS"
+                "text": "2.0 ns"
               },
               {
                 "key": "B",
-                "text": "Trong thanh ghi IP"
+                "text": "4.0 ns"
               },
               {
                 "key": "C",
-                "text": "Trong thanh ghi DS"
+                "text": "0.5 ns"
               },
               {
                 "key": "D",
-                "text": "Trong ngăn xếp"
+                "text": "1.0 μs"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -835,28 +835,28 @@
           },
           {
             "startLine": 163,
-            "text": "Cặp hàm nào sau đây KHÔNG dùng để làm việc với tệp?",
+            "text": "Trong hệ thống máy tính, bộ nhớ cache có chức năng gì?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "AH = 3Ch và INT 21H"
+                "text": "Lưu trữ dữ liệu tạm thời để tăng tốc truy xuất của CPU"
               },
               {
                 "key": "B",
-                "text": "AH = 5Bh và INT 21H"
+                "text": "Lưu trữ dữ liệu lâu dài"
               },
               {
                 "key": "C",
-                "text": "AH = 4Ch và INT 21H"
+                "text": "Quản lý bộ nhớ chính"
               },
               {
                 "key": "D",
-                "text": "AH = 3Dh và INT 21H"
+                "text": "Thực hiện các phép tính số học"
               }
             ],
             "correct": [
-              "C"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -865,28 +865,28 @@
           },
           {
             "startLine": 169,
-            "text": "Tên nào sau đây là hợp lệ trong hợp ngữ?",
+            "text": "Phát biểu nào sau đây thuộc nội dung của nguyên lý Von Newmann?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "AB.C"
+                "text": "Bộ nhớ của máy tính được địa chỉ hóa"
               },
               {
                 "key": "B",
-                "text": "Hello_2_ABC"
+                "text": "Bộ nhớ máy tính không thể địa chỉ hóa được"
               },
               {
                 "key": "C",
-                "text": "IT'S"
+                "text": "Máy tính có thể điều khiển mọi hoạt động bằng một chương trình duy nhất"
               },
               {
                 "key": "D",
-                "text": "T+"
+                "text": "Các chương trình chỉ được nạp khi thực hiện"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -895,28 +895,28 @@
           },
           {
             "startLine": 175,
-            "text": "Từ khoá lệnh nào sau đây là đúng?",
+            "text": "Một trong các nội dung của nguyên lý Von Newmann là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "MOV"
+                "text": "Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ lệnh tiếp theo"
               },
               {
                 "key": "B",
-                "text": "MOVE"
+                "text": "Máy tính có thể điều khiển mọi hoạt động bằng một chương trình duy nhất"
               },
               {
                 "key": "C",
-                "text": "MOE"
+                "text": "Máy tính có thể hoạt động theo một chương trình đã được lưu trữ"
               },
               {
                 "key": "D",
-                "text": "MOVV"
+                "text": "Bộ nhớ máy tính không thể địa chỉ hóa được"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -925,24 +925,24 @@
           },
           {
             "startLine": 181,
-            "text": "Câu lệnh nào sau đây là ĐÚNG?",
+            "text": "Trong các phát biểu sau, phát biểu nào thuộc nội dung của nguyên lý Von Newmann?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "MOV DS, 40h"
+                "text": "Máy tính có thể điều khiển mọi hoạt động bằng một chương trình duy nhất"
               },
               {
                 "key": "B",
-                "text": "INC AX, 30"
+                "text": "Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ lệnh tiếp theo"
               },
               {
                 "key": "C",
-                "text": "MOVE AX, BX"
+                "text": "Bộ nhớ máy tính không thể địa chỉ hóa được"
               },
               {
                 "key": "D",
-                "text": "DEC BX"
+                "text": "Máy tính sử dụng một bộ đếm chương trình để chỉ ra vị trí câu lệnh kế tiếp"
               }
             ],
             "correct": [
@@ -955,28 +955,28 @@
           },
           {
             "startLine": 187,
-            "text": "Trong đoạn lệnh MOV AX, @DATA / MOV DS, AX thì @DATA là gì?",
+            "text": "Trong các phát biểu sau, phát biểu nào không thuộc nội dung của nguyên lý Von Newmann?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Một biến"
+                "text": "Máy tính sử dụng một bộ đếm chương trình để chỉ ra vị trí câu lệnh kế tiếp"
               },
               {
                 "key": "B",
-                "text": "Một từ khoá lệnh"
+                "text": "Bộ nhớ của máy tính được địa chỉ hóa"
               },
               {
                 "key": "C",
-                "text": "Hằng chứa địa chỉ đoạn dữ liệu của chương trình"
+                "text": "Máy tính có thể hoạt động theo một chương trình đã được lưu trữ"
               },
               {
                 "key": "D",
-                "text": "Một nhãn"
+                "text": "Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ lệnh tiếp theo"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -985,24 +985,24 @@
           },
           {
             "startLine": 193,
-            "text": "Sau đoạn lệnh MOV AX,4 / MOV BX,5 / DEC BX / ADD AX,BX / INC AX thì AX bằng:",
+            "text": "Theo nguyên lý Von Newmann",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "4"
+                "text": "Bộ nhớ có địa chỉ và dữ liệu ô nhớ thay đổi theo từng lệnh của chương trình máy tính."
               },
               {
                 "key": "B",
-                "text": "9"
+                "text": "Bộ nhớ được đánh địa chỉ theo từng ngăn nhớ, không phụ thuộc vào nội dung của nó"
               },
               {
                 "key": "C",
-                "text": "5"
+                "text": "Bộ nhớ có địa chỉ ô nhớ thay đổi theo từng lệnh còn nội dung ô nhớ không thể thay đổi"
               },
               {
                 "key": "D",
-                "text": "12"
+                "text": "Bộ nhớ đánh địa chỉ theo từng ngăn nhớ, và phụ thuộc vào nội dung ô nhớ"
               }
             ],
             "correct": [
@@ -1015,24 +1015,24 @@
           },
           {
             "startLine": 199,
-            "text": "Với đoạn lệnh MOV AH,1 / INT 21h, nếu nhấn phím số 1 thì mã nhận được chứa trong:",
+            "text": "Theo nguyên lý Von Newmann, để thay đổi thứ tự các lệnh được thực hiện, ta chỉ cần:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Thanh ghi AL"
+                "text": "Thay đổi nội dung thanh ghi con trỏ lệnh bằng địa chỉ lệnh cần thực hiện tiếp"
               },
               {
                 "key": "B",
-                "text": "Thanh ghi DX"
+                "text": "Thay đổi nội dung thanh ghi mảng mã lệnh"
               },
               {
                 "key": "C",
-                "text": "Thanh ghi BL"
+                "text": "Thay đổi nội dung thanh ghi mảng dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Thanh ghi CL"
+                "text": "Thay đổi nội dung trong vùng nhớ chứa địa chỉ chương trình đang thực hiện"
               }
             ],
             "correct": [
@@ -1045,24 +1045,24 @@
           },
           {
             "startLine": 205,
-            "text": "Hàm 02h của ngắt 21h có chức năng gì?",
+            "text": "Theo nguyên lý Von Newmann, để truy cập một khối dữ liệu, ta cần:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Nhận một ký tự từ bàn phím"
+                "text": "Xác định nội dung của khối dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Hiển thị chuỗi ký tự chứa trong DX"
+                "text": "Xác định trạng thái của khối dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Thoát khỏi chương trình về hệ điều hành"
+                "text": "Xác định địa chỉ và trạng thái của khối dữ liệu"
               },
               {
                 "key": "D",
-                "text": "Hiển thị một ký tự có mã ASCII chứa trong DL"
+                "text": "Xác định địa chỉ của khối dữ liệu"
               }
             ],
             "correct": [
@@ -1075,28 +1075,28 @@
           },
           {
             "startLine": 211,
-            "text": "Hàm 09h của ngắt 21h thực hiện chức năng gì?",
+            "text": "Theo nguyên lý Von Newmann, đơn vị điều khiển CU thực hiện lệnh theo các bước",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Nhập ký tự từ bàn phím và hiển thị lên màn hình"
+                "text": "Nhận lệnh từ chương trình, giải mã và thực hiện lệnh một cách ngẫu nhiên"
               },
               {
                 "key": "B",
-                "text": "Nhập ký tự từ bàn phím nhưng không hiển thị"
+                "text": "Nhận lệnh từ chương trình, giải mã và thực hiện lệnh một cách tuần tự"
               },
               {
                 "key": "C",
-                "text": "Hiển thị chuỗi ký tự có địa chỉ offset trong DX (kết thúc bằng ký tự $)"
+                "text": "Nhận lệnh từ bộ nhớ, giải mã và thực hiện lệnh một cách ngẫu nhiên"
               },
               {
                 "key": "D",
-                "text": "Hiển thị một ký tự chứa trong DL"
+                "text": "Nhận lệnh từ bộ nhớ, giải mã và thực hiện lệnh một cách tuần tự"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1105,28 +1105,28 @@
           },
           {
             "startLine": 217,
-            "text": "Khi dùng hàm 02h của ngắt 21h để hiển thị một ký tự, mã ký tự phải đặt trong thanh ghi:",
+            "text": "Máy tính Von Newmann là máy tính:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "DX"
+                "text": "Chỉ có 01 bộ xử lý, thực hiện các lệnh tuần tự"
               },
               {
                 "key": "B",
-                "text": "DL"
+                "text": "Có thể thực hiện nhiều lệnh cùng một lúc (song song)"
               },
               {
                 "key": "C",
-                "text": "AX"
+                "text": "Thực hiện theo chương trình nằm sẵn bên trong bộ nhớ"
               },
               {
                 "key": "D",
-                "text": "AL"
+                "text": "Cả a và c"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1135,28 +1135,28 @@
           },
           {
             "startLine": 223,
-            "text": "Đoạn lệnh MOV DL, 65 / MOV AH, 2 / INT 21h hiện ra màn hình:",
+            "text": "Chọn một phương án đúng trong các phương án sau:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Chữ cái in hoa A"
+                "text": "Máy Turing gồm một đầu đọc ghi, một bộ xử lý trung tâm, và một băng ghi"
               },
               {
                 "key": "B",
-                "text": "Chữ cái thường a"
+                "text": "Máy Turing gồm một bộ điều khiển trạng thái hữu hạn, một băng ghi, và một đầu đọc ghi"
               },
               {
                 "key": "C",
-                "text": "Không hiện gì"
+                "text": "Máy Turing gồm một băng ghi (tape) và một bộ xử lý trung tâm"
               },
               {
                 "key": "D",
-                "text": "Giá trị số 2"
+                "text": "Máy Turing gồm một bộ xử lý trung tâm và một cơ cấu lưu trữ gồm các IC nhớ"
               }
             ],
             "correct": [
-              "A"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1165,24 +1165,24 @@
           },
           {
             "startLine": 229,
-            "text": "Đoạn lệnh MOV AX, 4C00h / INT 21h thực hiện công việc gì?",
+            "text": "Phát biểu nào sau đây là sai?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Hiển thị một ký tự"
+                "text": "Tập lệnh là tập hợp các chuỗi số nhị phân mã hoá cho các thao tác mà máy tính có thể thực hiện"
               },
               {
                 "key": "B",
-                "text": "Nhập một ký tự từ bàn phím"
+                "text": "Các kiểu dữ liệu là các kiểu dữ liệu mà máy tính có thể xử lý"
               },
               {
                 "key": "C",
-                "text": "Không làm gì cả"
+                "text": "Kiến trúc tập lệnh của máy tính bao gồm tập lệnh, các kiểu dữ liệu và các chế độ làm việc."
               },
               {
                 "key": "D",
-                "text": "Kết thúc chương trình, trở về DOS"
+                "text": "Tập lệnh là tập hợp các chuỗi số nhị phân mã hoá cho các thao tác mà máy tính có thể thực hiện được đặt trong ROM"
               }
             ],
             "correct": [
@@ -1195,28 +1195,28 @@
           },
           {
             "startLine": 235,
-            "text": "Cho VAR1 và VAR2 là các biến kiểu DW. Lệnh nào sau đây là ĐÚNG?",
+            "text": "Phát biểu nào sau đây là không chính xác?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "MOV VAR1, VAR2"
+                "text": "Kiến trúc tập lệnh là nghiên cứu máy tính theo cách nhìn của người lập trình."
               },
               {
                 "key": "B",
-                "text": "ADD 30h, AX"
+                "text": "Mỗi hình thức tổ chức máy tính mới phải đi kèm với một kiến trúc tập lệnh mới."
               },
               {
                 "key": "C",
-                "text": "SUB VAR1, AX"
+                "text": "Kiến trúc máy tính bao gồm hai khía cạnh là kiến trúc tập lệnh (Instruction Set Architecture) và tổ chức máy tính (Computer Organization)."
               },
               {
                 "key": "D",
-                "text": "MUL AX, BX"
+                "text": "Tổ chức máy tính là nghiên cứu cấu trúc phần cứng của máy tính"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1225,28 +1225,28 @@
           },
           {
             "startLine": 241,
-            "text": "Sau đoạn lệnh MOV AL,212 / MOV BL,45 / MUL BL, kết quả nằm trong thanh ghi nào?",
+            "text": "Phát biểu nào sau đây là đúng?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "DX"
+                "text": "Kiến trúc tập lệnh (Instruction Set Architecture) thay đổi chậm và tổ chức máy tính (Computer Organization) thay đổi rất nhanh."
               },
               {
                 "key": "B",
-                "text": "AX"
+                "text": "Tổ chức máy tính (Computer Organization) thay đổi theo sự thay đổi của kiến trúc tập lệnh (Instruction Set Architecture)"
               },
               {
                 "key": "C",
-                "text": "AL"
+                "text": "Kiến trúc tập lệnh (Instruction Set Architecture) thay đổi nhanh và tổ chức máy tính (Computer Organization) thay đổi chậm"
               },
               {
                 "key": "D",
-                "text": "CX"
+                "text": "Kiến trúc tập lệnh (Instruction Set Architecture) thay đổi theo sự thay đổi của tổ chức máy tính (Computer Organization)"
               }
             ],
             "correct": [
-              "B"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1255,24 +1255,24 @@
           },
           {
             "startLine": 247,
-            "text": "Lệnh DIV với số chia 16 bit đặt thương số và số dư ở đâu?",
+            "text": "Máy tính đầu tiên ENIAC có bộ nhớ",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Thương số trong AX, số dư trong DX"
+                "text": "Chỉ chứa dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Thương số trong AL, số dư trong AH"
+                "text": "Chứa chương trình và dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Thương số trong AX, số dư trong BX"
+                "text": "Chỉ chứa chương trình"
               },
               {
                 "key": "D",
-                "text": "Thương số trong CX, số dư trong BX"
+                "text": "Là đèn điện tử"
               }
             ],
             "correct": [
@@ -1285,28 +1285,28 @@
           },
           {
             "startLine": 253,
-            "text": "Lệnh XOR CX, CX có tác dụng gì?",
+            "text": "Máy tính đầu tiên ENIAC sử dụng linh kiện nào trong số các linh kiện sau?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Trừ hai toán hạng cho nhau"
+                "text": "Đèn điện tử"
               },
               {
                 "key": "B",
-                "text": "Thực hiện phép OR giữa hai thanh ghi"
+                "text": "Transistor trường"
               },
               {
                 "key": "C",
-                "text": "Tăng CX lên 1"
+                "text": "IC bán dẫn"
               },
               {
                 "key": "D",
-                "text": "Xoá thanh ghi CX"
+                "text": "Transistor lưỡng cực"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1315,24 +1315,24 @@
           },
           {
             "startLine": 259,
-            "text": "Đoạn lệnh CMP AX,0 / JNL END_C / NEG AX / END_C: mô phỏng cấu trúc nào?",
+            "text": "Máy tính đầu tiên ENIAC có khả năng thực hiện",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Cấu trúc CASE"
+                "text": "6000 phép cộng trên 1 giây"
               },
               {
                 "key": "B",
-                "text": "Cấu trúc WHILE-DO"
+                "text": "8000 phép cộng trên 1 giây"
               },
               {
                 "key": "C",
-                "text": "Cấu trúc IF-THEN"
+                "text": "5000 phép cộng trên 1 giây"
               },
               {
                 "key": "D",
-                "text": "Cấu trúc REPEAT-UNTIL"
+                "text": "7000 phép cộng trên 1 giây"
               }
             ],
             "correct": [
@@ -1345,28 +1345,28 @@
           },
           {
             "startLine": 265,
-            "text": "CPU 8086 của Intel có bao nhiêu thanh ghi 16 bit?",
+            "text": "Máy tính đầu tiên ENIAC có",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "24"
+                "text": "1000 đèn điện tử và 1000 rơle"
               },
               {
                 "key": "B",
-                "text": "14"
+                "text": "1200 đèn điện tử và 1000 rơle"
               },
               {
                 "key": "C",
-                "text": "32"
+                "text": "1800 đèn điện tử và 1500 rơle"
               },
               {
                 "key": "D",
-                "text": "8"
+                "text": "1500 đèn điện tử và 1500 rơle"
               }
             ],
             "correct": [
-              "B"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1375,28 +1375,28 @@
           },
           {
             "startLine": 271,
-            "text": "Trong 8086, nhóm thanh ghi đa dụng gồm bao nhiêu thanh ghi 16 bit?",
+            "text": "Máy tính đầu tiên ENIAC được lập trình theo phương pháp:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "4"
+                "text": "Dựa trên nguyên lý Turing"
               },
               {
                 "key": "B",
-                "text": "16"
+                "text": "Dựa trên nguyên lý von Neumann"
               },
               {
                 "key": "C",
-                "text": "14"
+                "text": "Dựa trên nguyên lý von Neumann/Turing"
               },
               {
                 "key": "D",
-                "text": "8"
+                "text": "Thiết lập vị trí của các chuyển mạch và các cáp nối"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1405,28 +1405,28 @@
           },
           {
             "startLine": 277,
-            "text": "So với địa chỉ đáy ngăn xếp, địa chỉ đỉnh ngăn xếp nằm ở đâu?",
+            "text": "Máy tính đầu tiên ENIAC được hoàn thành năm nào",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ở địa chỉ cao hơn địa chỉ đáy"
+                "text": "1946"
               },
               {
                 "key": "B",
-                "text": "Luôn bằng địa chỉ đáy"
+                "text": "1947"
               },
               {
                 "key": "C",
-                "text": "Luôn bằng 0"
+                "text": "1943"
               },
               {
                 "key": "D",
-                "text": "Ở địa chỉ thấp hơn địa chỉ đáy"
+                "text": "1952"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1435,28 +1435,28 @@
           },
           {
             "startLine": 283,
-            "text": "Nhóm thanh ghi đa dụng của 8086 là:",
+            "text": "Máy tính ENIAC là máy tính:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "SI, DI"
+                "text": "Do Bộ giáo dục Mỹ đặt hàng"
               },
               {
                 "key": "B",
-                "text": "CS, DS, ES, SS"
+                "text": "Là máy tính ra đời vào những năm 1970"
               },
               {
                 "key": "C",
-                "text": "AX, BX, CX, DX"
+                "text": "Dùng vi mạch cỡ nhỏ và cỡ vừa"
               },
               {
                 "key": "D",
-                "text": "Các thanh ghi cờ"
+                "text": "Là máy tính đầu tiên trên thế giới"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1465,28 +1465,28 @@
           },
           {
             "startLine": 289,
-            "text": "Nhóm thanh ghi đoạn của 8086 là:",
+            "text": "Máy tính IAS (Institute for Advanced Studies) được bắt đầu chế tạo năm nào?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "AX, BX, CX, DX"
+                "text": "1943"
               },
               {
                 "key": "B",
-                "text": "CS, DS, ES, SS"
+                "text": "1952"
               },
               {
                 "key": "C",
-                "text": "SI, DI"
+                "text": "1947"
               },
               {
                 "key": "D",
-                "text": "Các thanh ghi cờ"
+                "text": "1946"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1495,24 +1495,24 @@
           },
           {
             "startLine": 295,
-            "text": "Cờ CF được bật lên khi:",
+            "text": "Máy tính IAS có bộ nhớ",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Phép toán có nhớ hoặc mượn ra khỏi bit cao nhất"
+                "text": "Chứa chương trình và dữ liệu"
               },
               {
                 "key": "B",
-                "text": "Phép toán có nhớ hoặc mượn ở bit 3"
+                "text": "Chỉ chứa dữ liệu"
               },
               {
                 "key": "C",
-                "text": "Kết quả có bit cao nhất là 1"
+                "text": "Là đèn điện tử"
               },
               {
                 "key": "D",
-                "text": "Kết quả của phép toán có dấu bị sai"
+                "text": "Chỉ chứa chương trình"
               }
             ],
             "correct": [
@@ -1525,28 +1525,28 @@
           },
           {
             "startLine": 301,
-            "text": "Cờ SF được bật lên khi:",
+            "text": "Máy tính IAS (Institute for Advanced Studies) được lập trình theo phương pháp:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Có nhớ hoặc mượn ra khỏi bit cao nhất"
+                "text": "Thiết lập vị trí của các chuyển mạch và các cáp nối"
               },
               {
                 "key": "B",
-                "text": "Có nhớ hoặc mượn ở bit 3"
+                "text": "Dựa trên nguyên lý Turing"
               },
               {
                 "key": "C",
-                "text": "Kết quả của phép toán có dấu bị sai"
+                "text": "Dựa trên nguyên lý von Neumann"
               },
               {
                 "key": "D",
-                "text": "Bit cao nhất của kết quả bằng 1 (kết quả âm)"
+                "text": "Dựa trên nguyên lý von Neumann/Turing"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1555,28 +1555,28 @@
           },
           {
             "startLine": 307,
-            "text": "Giả sử AX = FFFFh, BX = FFFFh, kết quả AX + BX = 1FFFEh. Cờ CF bằng:",
+            "text": "Người ta đánh giá sự phát triển của máy tính điện tử số qua các giai đoạn dựa vào tiêu chí nào trong các tiêu chí sau đây?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0"
+                "text": "Chức năng của máy tính"
               },
               {
                 "key": "B",
-                "text": "2"
+                "text": "Tốc độ tính toán của máy tính"
               },
               {
                 "key": "C",
-                "text": "1"
+                "text": "Cả 3 tiêu chí trên"
               },
               {
                 "key": "D",
-                "text": "3"
+                "text": "Mức độ tích hợp của các vi mạch điện tử trong máy tính"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1585,24 +1585,24 @@
           },
           {
             "startLine": 313,
-            "text": "Giả sử AX = FFFFh, BX = FFFFh, kết quả AX + BX = 1FFFEh. Cờ SF bằng:",
+            "text": "Cho đến nay, máy tính đã phát triển qua:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0"
+                "text": "5 thế hệ"
               },
               {
                 "key": "B",
-                "text": "1"
+                "text": "4 thế hệ"
               },
               {
                 "key": "C",
-                "text": "2"
+                "text": "3 thế hệ"
               },
               {
                 "key": "D",
-                "text": "F"
+                "text": "2 thế hệ"
               }
             ],
             "correct": [
@@ -1615,24 +1615,24 @@
           },
           {
             "startLine": 319,
-            "text": "Giả sử AX = FFFFh, BX = FFFFh, kết quả AX + BX = 1FFFEh. Cờ OF bằng:",
+            "text": "Thế hệ máy tính thứ nhất được gọi là thế hệ",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0"
+                "text": "Máy tính dùng đèn điện tử chân không"
               },
               {
                 "key": "B",
-                "text": "1"
+                "text": "Máy tính dùng vi mạch ULSI, SoC"
               },
               {
                 "key": "C",
-                "text": "2"
+                "text": "Máy tính dùng transistor"
               },
               {
                 "key": "D",
-                "text": "F"
+                "text": "Máy tính dùng vi mạch VLSI"
               }
             ],
             "correct": [
@@ -1645,28 +1645,28 @@
           },
           {
             "startLine": 325,
-            "text": "Ngắt 21h của DOS là loại ngắt nào?",
+            "text": "Máy tính thế hệ thứ nhất sử dụng linh kiện chủ yếu là gì?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ngắt cứng"
+                "text": "Transistor"
               },
               {
                 "key": "B",
-                "text": "Cả ngắt mềm và ngắt cứng"
+                "text": "Ống chân không"
               },
               {
                 "key": "C",
-                "text": "Không phải ngắt nào"
+                "text": "Mạch tích hợp"
               },
               {
                 "key": "D",
-                "text": "Ngắt mềm"
+                "text": "Đèn LED"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1675,28 +1675,28 @@
           },
           {
             "startLine": 331,
-            "text": "Phát biểu nào sau đây về các thanh ghi của 8086 là SAI?",
+            "text": "Thế hệ máy tính thứ hai được gọi là thế hệ",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Thanh ghi SS chứa vị trí cơ sở của ngăn xếp"
+                "text": "Máy tính dùng vi mạch ULSI, SoC"
               },
               {
                 "key": "B",
-                "text": "Thanh ghi ES dùng làm vị trí cơ sở bổ sung cho các biến nhớ"
+                "text": "Máy tính dùng đèn điện tử chân không"
               },
               {
                 "key": "C",
-                "text": "Thanh ghi CS lưu địa chỉ offset của các biến bộ nhớ"
+                "text": "Máy tính dùng vi mạch VLSI"
               },
               {
                 "key": "D",
-                "text": "Thanh ghi DS lưu đoạn dữ liệu mặc định"
+                "text": "Máy tính dùng transistor"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1705,24 +1705,24 @@
           },
           {
             "startLine": 337,
-            "text": "Biến trong hợp ngữ là gì?",
+            "text": "Thế hệ máy tính thứ ba được gọi là thế hệ",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Một tên xuất hiện trong vùng mã của chương trình"
+                "text": "Máy tính dùng transistor"
               },
               {
                 "key": "B",
-                "text": "Một vị trí trong vùng dữ liệu của chương trình đã được gán một tên"
+                "text": "Máy tính dùng vi mạch SSI, MSI, LSI"
               },
               {
                 "key": "C",
-                "text": "Một từ có ý nghĩa được định nghĩa sẵn đối với trình hợp dịch"
+                "text": "Máy tính dùng vi mạch ULSI, SoC"
               },
               {
                 "key": "D",
-                "text": "Một thanh ghi trong CPU"
+                "text": "Máy tính dùng đèn điện tử chân không"
               }
             ],
             "correct": [
@@ -1735,28 +1735,28 @@
           },
           {
             "startLine": 343,
-            "text": "Nhãn trong hợp ngữ là gì?",
+            "text": "Thế hệ máy tính thứ tư được gọi là thế hệ",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Một tên xuất hiện trong vùng mã của chương trình"
+                "text": "Máy tính dùng đèn điện tử chân không"
               },
               {
                 "key": "B",
-                "text": "Một vị trí trong vùng dữ liệu đã được gán một tên"
+                "text": "Máy tính dùng vi mạch SSI, MSI, LSI"
               },
               {
                 "key": "C",
-                "text": "Một từ có ý nghĩa được định nghĩa sẵn đối với trình hợp dịch"
+                "text": "Máy tính dùng transistor"
               },
               {
                 "key": "D",
-                "text": "Một thanh ghi trong CPU"
+                "text": "Máy tính dùng vi mạch VLSI"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1765,28 +1765,28 @@
           },
           {
             "startLine": 349,
-            "text": "Từ khoá trong hợp ngữ là gì?",
+            "text": "Trong các giai đoạn phát triển của máy tính, phát biểu nào sau đây là đúng:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Một vị trí trong vùng dữ liệu đã được gán một tên"
+                "text": "Thế hệ thứ nhất dùng transistor"
               },
               {
                 "key": "B",
-                "text": "Một tên xuất hiện trong vùng mã của chương trình"
+                "text": "Thế hệ thứ ba dùng transistor"
               },
               {
                 "key": "C",
-                "text": "Một thanh ghi trong CPU"
+                "text": "Thế hệ thứ nhất dùng đèn điện tử chân không"
               },
               {
                 "key": "D",
-                "text": "Một từ có ý nghĩa được định nghĩa sẵn đối với trình hợp dịch"
+                "text": "Thế hệ thứ tư dùng vi mạch SSI và MSI"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1795,28 +1795,28 @@
           },
           {
             "startLine": 355,
-            "text": "Với khai báo intArray1 db 16 dup(0), toán tử SIZE của intArray1 cho kết quả:",
+            "text": "Trong các giai đoạn phát triển của máy tính, phát biểu nào sau đây là sai:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "64"
+                "text": "Thế hệ thứ hai dùng transistor"
               },
               {
                 "key": "B",
-                "text": "48"
+                "text": "Thế hệ thứ ba dùng transistor"
               },
               {
                 "key": "C",
-                "text": "16"
+                "text": "Thế hệ thứ nhất dùng đèn điện tử chân không"
               },
               {
                 "key": "D",
-                "text": "128"
+                "text": "Thế hệ thứ tư dùng vi mạch"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1825,28 +1825,28 @@
           },
           {
             "startLine": 361,
-            "text": "Giả sử AL = 0CBh và CF = 1. Sau lệnh SHR AL, 1 thì AL bằng:",
+            "text": "Ngôn ngữ bậc cao ra đời cùng thời kỳ thế hệ máy tính nào?",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0CBh"
+                "text": "Thế hệ thứ tư: Máy tính dùng vi mạch VLSI(1980s)"
               },
               {
                 "key": "B",
-                "text": "65h"
+                "text": "Thế hệ thứ ba: Máy tính dùng vi mạch SSI, MSI và LSI(1970s)"
               },
               {
                 "key": "C",
-                "text": "33h"
+                "text": "Thế hệ thứ hai: Máy tính dùng transistor (1960s)"
               },
               {
                 "key": "D",
-                "text": "0BFh"
+                "text": "Thế hệ thứ nhất: Máy tính dùng đèn điện tử chân không (1950s)"
               }
             ],
             "correct": [
-              "B"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1855,28 +1855,28 @@
           },
           {
             "startLine": 367,
-            "text": "Đoạn lệnh MOV CL,4 / MOV AL,1 / SHL AL,CL cho AL bằng:",
+            "text": "Theo luật Moore, số lượng transistor sẽ tăng gấp đôi sau mỗi:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "16"
+                "text": "22 tháng"
               },
               {
                 "key": "B",
-                "text": "10"
+                "text": "20 tháng"
               },
               {
                 "key": "C",
-                "text": "4"
+                "text": "18 tháng"
               },
               {
                 "key": "D",
-                "text": "0FCh"
+                "text": "16 tháng"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1885,28 +1885,28 @@
           },
           {
             "startLine": 373,
-            "text": "Đoạn lệnh MOV CL,3 / MOV AL,10h / SHL AL,CL cho AL bằng:",
+            "text": "Bộ vi xử lý đầu tiên Intel 4004 được ra đời vào năm",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "10h"
+                "text": "1973"
               },
               {
                 "key": "B",
-                "text": "0"
+                "text": "1971"
               },
               {
                 "key": "C",
-                "text": "4h"
+                "text": "1961"
               },
               {
                 "key": "D",
-                "text": "128"
+                "text": "1960"
               }
             ],
             "correct": [
-              "D"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1915,28 +1915,28 @@
           },
           {
             "startLine": 379,
-            "text": "Các địa chỉ đoạn liên tiếp nhau trong bộ nhớ cách nhau bao nhiêu?",
+            "text": "Bộ vi xử lý Intel 8008/8080 có kiến trúc là",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "20h"
+                "text": "4-bit"
               },
               {
                 "key": "B",
-                "text": "0"
+                "text": "8-bit"
               },
               {
                 "key": "C",
-                "text": "10h"
+                "text": "16-bit"
               },
               {
                 "key": "D",
-                "text": "64KB"
+                "text": "32-bit"
               }
             ],
             "correct": [
-              "C"
+              "B"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -1945,24 +1945,24 @@
           },
           {
             "startLine": 385,
-            "text": "Kích thước của mỗi đoạn bộ nhớ trong 8086 là:",
+            "text": "Bộ vi xử lý Intel 8085 có kiến trúc là",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "32KB"
+                "text": "4-bit"
               },
               {
                 "key": "B",
-                "text": "64KB"
+                "text": "8-bit"
               },
               {
                 "key": "C",
-                "text": "16KB"
+                "text": "16-bit"
               },
               {
                 "key": "D",
-                "text": "1MB"
+                "text": "32-bit"
               }
             ],
             "correct": [
@@ -1975,28 +1975,28 @@
           },
           {
             "startLine": 391,
-            "text": "Cặp thanh ghi DS:SI trong kiến trúc 16 bit trỏ tới:",
+            "text": "Bộ vi xử lý Intel 80186/80286 có kiến trúc là",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Ô nhớ trong đoạn dữ liệu nguồn"
+                "text": "4-bit"
               },
               {
                 "key": "B",
-                "text": "Ô nhớ trong đoạn dữ liệu đích"
+                "text": "32-bit"
               },
               {
                 "key": "C",
-                "text": "Lệnh tiếp theo cần thực hiện"
+                "text": "16-bit"
               },
               {
                 "key": "D",
-                "text": "Đỉnh của ngăn xếp"
+                "text": "8-bit"
               }
             ],
             "correct": [
-              "A"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2005,28 +2005,28 @@
           },
           {
             "startLine": 397,
-            "text": "Chức năng của khối ALU trong vi xử lý 16 bit là:",
+            "text": "Bộ vi xử lý Intel Pentium, Pentium II có kiến trúc là",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Giải mã lệnh"
+                "text": "32-bit"
               },
               {
                 "key": "B",
-                "text": "Đếm lệnh"
+                "text": "64-bit"
               },
               {
                 "key": "C",
-                "text": "Làm bộ nhớ đệm lệnh trong quá trình giải mã"
+                "text": "16-bit"
               },
               {
                 "key": "D",
-                "text": "Thực hiện các phép tính logic và số học"
+                "text": "8-bit"
               }
             ],
             "correct": [
-              "D"
+              "A"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2035,28 +2035,28 @@
           },
           {
             "startLine": 403,
-            "text": "Chức năng của khối giải mã lệnh (ID) trong vi xử lý 16 bit là:",
+            "text": "Các dòng máy tính nào sau đây không có khả năng xử lý dấu phẩy động:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Đếm lệnh"
+                "text": "80486"
               },
               {
                 "key": "B",
-                "text": "Thực hiện các phép tính logic và số học"
+                "text": "Pentium"
               },
               {
                 "key": "C",
-                "text": "Giải mã lệnh"
+                "text": "Celeron"
               },
               {
                 "key": "D",
-                "text": "Làm bộ nhớ đệm lệnh"
+                "text": "80386"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2065,28 +2065,28 @@
           },
           {
             "startLine": 409,
-            "text": "Chức năng của khối EU trong vi xử lý 16 bit là:",
+            "text": "Các dòng máy tính nào sau đây có khả năng xử lý dấu phẩy động (chọn câu trả lời chính xác nhất):",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Giải mã các lệnh đọc từ bộ nhớ"
+                "text": "80386/80486"
               },
               {
                 "key": "B",
-                "text": "Thực hiện các lệnh đã được giải mã"
+                "text": "80486"
               },
               {
                 "key": "C",
-                "text": "Chỉ thực hiện các phép tính logic"
+                "text": "80486/Celeron"
               },
               {
                 "key": "D",
-                "text": "Chỉ thực hiện các phép tính số học"
+                "text": "80486/Pentium/Celeron"
               }
             ],
             "correct": [
-              "B"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2095,28 +2095,28 @@
           },
           {
             "startLine": 415,
-            "text": "Chức năng của khối CU trong vi xử lý 16 bit là:",
+            "text": "Các loại ngắt gồm:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Điều khiển việc đọc lệnh và dữ liệu"
+                "text": "Ngắt cứng, ngắt mềm, ngắt trung gian"
               },
               {
                 "key": "B",
-                "text": "Thực hiện các phép tính số học"
+                "text": "Ngắt ngoại lệ, ngắt cứng, INTR"
               },
               {
                 "key": "C",
-                "text": "Thực hiện các phép tính logic"
+                "text": "Ngắt mềm, NMI, ngắt cứng"
               },
               {
                 "key": "D",
-                "text": "Giải mã các lệnh đã đọc vào"
+                "text": "Ngắt cứng, ngắt mềm, ngắt ngoại lệ"
               }
             ],
             "correct": [
-              "A"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2125,28 +2125,28 @@
           },
           {
             "startLine": 421,
-            "text": "Tín hiệu RD/WR trên bus điều khiển của CPU có chức năng:",
+            "text": "Ngắt NMI là:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Điều khiển việc giải mã dữ liệu"
+                "text": "Ngắt ngoại lệ không che được"
               },
               {
                 "key": "B",
-                "text": "Điều khiển việc đếm lệnh"
+                "text": "Ngắt mềm không che được"
               },
               {
                 "key": "C",
-                "text": "Điều khiển việc treo CPU"
+                "text": "Ngắt cứng không che được"
               },
               {
                 "key": "D",
-                "text": "Điều khiển việc đọc/ghi dữ liệu"
+                "text": "Ngắt mềm che được"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2155,28 +2155,28 @@
           },
           {
             "startLine": 427,
-            "text": "Trong quá trình xử lý dữ liệu, một ô nhớ được coi là có kích cỡ:",
+            "text": "Khi CPU đang thực hiện chương trình và có ngắt được phép gửi tới, CPU sẽ:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "16 bit"
+                "text": "Chạy xong chương trình rồi mới xử lý ngắt"
               },
               {
                 "key": "B",
-                "text": "20 bit"
+                "text": "Từ chối ngắt"
               },
               {
                 "key": "C",
-                "text": "8 bit"
+                "text": "Xử lý ngắt ngay rồi mới chạy tiếp chương trình"
               },
               {
                 "key": "D",
-                "text": "24 bit"
+                "text": "Hoàn thành lệnh hiện tại, xử lý ngắt, rồi quay lại chương trình"
               }
             ],
             "correct": [
-              "C"
+              "D"
             ],
             "explanationHtml": null,
             "multi": false,
@@ -2185,24 +2185,24 @@
           },
           {
             "startLine": 433,
-            "text": "Lệnh nào nạp địa chỉ offset của toán hạng bộ nhớ vào thanh ghi 16 bit?",
+            "text": "Phát biểu nào sau đây là sai về các tín hiệu điều khiển:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "XCHG"
+                "text": "MEMR đọc từ bộ nhớ"
               },
               {
                 "key": "B",
-                "text": "LEA"
+                "text": "MEMW đọc lệnh từ bộ nhớ"
               },
               {
                 "key": "C",
-                "text": "PUSH"
+                "text": "IOR đọc từ cổng vào/ra"
               },
               {
                 "key": "D",
-                "text": "NEG"
+                "text": "IOW ghi ra cổng vào/ra"
               }
             ],
             "correct": [
@@ -2215,24 +2215,24 @@
           },
           {
             "startLine": 439,
-            "text": "Giả sử AH = 02 và AL = 03. Sau lệnh MUL AH thì AX bằng:",
+            "text": "Phát biểu nào sau đây là đúng về tín hiệu INTR:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "0006H"
+                "text": "Là ngắt cứng, che được"
               },
               {
                 "key": "B",
-                "text": "0203H"
+                "text": "Là ngắt mềm"
               },
               {
                 "key": "C",
-                "text": "0005H"
+                "text": "Là ngắt cứng, không che được"
               },
               {
                 "key": "D",
-                "text": "0302H"
+                "text": "Là ngắt ngoại lệ"
               }
             ],
             "correct": [
@@ -2245,28 +2245,28 @@
           },
           {
             "startLine": 445,
-            "text": "AL chứa mã ASCII của một chữ số từ 0 đến 9. Sau lệnh AND AL, 0FH thì AL là:",
+            "text": "Phát biểu nào sau đây là sai về tín hiệu INTA:",
             "image": null,
             "options": [
               {
                 "key": "A",
-                "text": "Vẫn là mã ASCII của chữ số đó"
+                "text": "CPU đồng ý nhận ngắt"
               },
               {
                 "key": "B",
-                "text": "Luôn bằng 0FH"
+                "text": "Gửi từ CPU ra bên ngoài"
               },
               {
                 "key": "C",
-                "text": "Luôn bằng 0"
+                "text": "Từ bên ngoài gửi vào yêu cầu ngắt CPU"
               },
               {
                 "key": "D",
-                "text": "Giá trị số tương ứng (mã BCD của chữ số đó)"
+                "text": "Cả a và b đều đúng"
               }
             ],
             "correct": [
-              "D"
+              "C"
             ],
             "explanationHtml": null,
             "multi": false,
