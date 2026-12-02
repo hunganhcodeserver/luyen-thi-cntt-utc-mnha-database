@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:16:35.836Z",
-  "total": 81,
+  "updatedAt": "2026-12-02T04:17:52.825Z",
+  "total": 82,
   "logs": [
     {
       "id": "6ac45a48c3fe67bf29ff941c",
@@ -1634,6 +1634,26 @@
       "ipAddress": "116.96.47.185",
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "createdAt": "2026-12-02T04:16:35.632Z"
+    },
+    {
+      "id": "6b0f9bf082542c6b38ec5346",
+      "actor": "6ab3d694415010bf620349e5",
+      "action": "update_quiz",
+      "entity": "Lesson",
+      "entityId": "6b0f94469cec66d8b4e56961",
+      "description": "",
+      "metadata": {
+        "title": "(Remake1) Ôn tập C2. Bieu dien thong tin trong may tinh New 2",
+        "duration": 20,
+        "counts": {
+          "mcq": 75,
+          "tf": 0,
+          "fill": 0
+        }
+      },
+      "ipAddress": "116.96.47.185",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-02T04:17:52.708Z"
     }
   ]
 }
