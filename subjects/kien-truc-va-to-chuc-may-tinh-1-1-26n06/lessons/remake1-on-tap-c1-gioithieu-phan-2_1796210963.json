@@ -14,14 +14,14 @@
   "isDeleted": false,
   "createdBy": "6ab3d694415010bf620349e5",
   "createdAt": "2026-12-02T11:29:23.402Z",
-  "updatedAt": "2026-12-02T11:29:24.617Z",
+  "updatedAt": "2026-12-02T11:42:20.532Z",
   "contentHtml": null,
   "quiz": {
     "version": 1,
     "maxScore": 10,
     "parts": {
       "mcq": {
-        "pointsPerQuestion": 0.1923,
+        "pointsPerQuestion": 0.1333,
         "questions": [
           {
             "startLine": 1,
@@ -1581,6 +1581,696 @@
             "explanationHtml": null,
             "multi": false,
             "id": "mcq-52",
+            "clusterId": null
+          },
+          {
+            "startLine": 313,
+            "text": "Desktop computer là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy tính bảng"
+              },
+              {
+                "key": "B",
+                "text": "Máy chủ"
+              },
+              {
+                "key": "C",
+                "text": "Máy tính để bàn"
+              },
+              {
+                "key": "D",
+                "text": "Máy tính FX500"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-53",
+            "clusterId": null
+          },
+          {
+            "startLine": 319,
+            "text": "Laptop computer (hay notebook computer) là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy tính bảng"
+              },
+              {
+                "key": "B",
+                "text": "Máy tính để bàn"
+              },
+              {
+                "key": "C",
+                "text": "Máy tính chủ"
+              },
+              {
+                "key": "D",
+                "text": "Máy tính xách tay"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-54",
+            "clusterId": null
+          },
+          {
+            "startLine": 325,
+            "text": "Bộ phận nào có thể được xem như “bộ não”, là một trong những phần tử cốt lõi nhất của máy tính?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ RAM"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nguồn"
+              },
+              {
+                "key": "D",
+                "text": "Ổ đĩa quang"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 331,
+            "text": "Phần mềm nào sau đây không phải là hệ điều hành?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Excel"
+              },
+              {
+                "key": "B",
+                "text": "Windows"
+              },
+              {
+                "key": "C",
+                "text": "Linux"
+              },
+              {
+                "key": "D",
+                "text": "Mac OS"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 337,
+            "text": "Kiến trúc SISD là kiến trúc máy tính như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đơn dòng lệnh - Đa dòng dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Đa dòng lệnh - Đa dòng dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Đơn dòng lệnh - Đơn dòng dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Đa dòng lệnh - Đơn dòng dữ liệu"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 343,
+            "text": "Kiến trúc MIMD là kiến trúc máy tính như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đơn dòng lệnh - Đa dòng dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Đa dòng lệnh - Đa dòng dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Đơn dòng lệnh - Đơn dòng dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Đa dòng lệnh - Đơn dòng dữ liệu"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-58",
+            "clusterId": null
+          },
+          {
+            "startLine": 349,
+            "text": "Bus địa chỉ dùng để làm gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Điều khiển hoạt động của CPU"
+              },
+              {
+                "key": "B",
+                "text": "Truyền địa chỉ từ CPU đến bộ nhớ hoặc cổng vào ra"
+              },
+              {
+                "key": "C",
+                "text": "Truyền dữ liệu hai chiều giữa CPU và ngoại vi"
+              },
+              {
+                "key": "D",
+                "text": "Cấp nguồn cho bộ nhớ chính"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-59",
+            "clusterId": null
+          },
+          {
+            "startLine": 355,
+            "text": "Tốc độ xung nhịp của CPU thường được đo bằng đơn vị nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Byte"
+              },
+              {
+                "key": "B",
+                "text": "Bit"
+              },
+              {
+                "key": "C",
+                "text": "Hertz"
+              },
+              {
+                "key": "D",
+                "text": "Watt"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 361,
+            "text": "Tốc độ đồng hồ của một máy tính có thể đạt giá trị khoảng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "500 Hz"
+              },
+              {
+                "key": "B",
+                "text": "500 KHz"
+              },
+              {
+                "key": "C",
+                "text": "500 MHz"
+              },
+              {
+                "key": "D",
+                "text": "500 Byte/s"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 367,
+            "text": "Bus hệ thống của máy tính bao gồm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bus dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Bus dữ liệu và Bus địa chỉ"
+              },
+              {
+                "key": "C",
+                "text": "Bus dữ liệu và Bus điều khiển"
+              },
+              {
+                "key": "D",
+                "text": "Bus dữ liệu, Bus địa chỉ và Bus điều khiển"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-62",
+            "clusterId": null
+          },
+          {
+            "startLine": 373,
+            "text": "Trong trường hợp nào nên sử dụng Bus đồng bộ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Yêu cầu tận dụng tốt thời gian xử lý của CPU"
+              },
+              {
+                "key": "B",
+                "text": "Yêu cầu chu kỳ Bus có thể thay đổi với từng cặp thiết bị trao đổi dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Mọi thao tác hầu hết có thời gian xử lý bằng bội số của chu kỳ Bus"
+              },
+              {
+                "key": "D",
+                "text": "Khi hệ thống có nhiều thiết bị với tốc độ chênh lệch nhau rất lớn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-63",
+            "clusterId": null
+          },
+          {
+            "startLine": 379,
+            "text": "Độ rộng của Bus được xác định bởi:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Số đường dây dữ liệu của Bus"
+              },
+              {
+                "key": "B",
+                "text": "Số Byte dữ liệu được truyền trong một đơn vị thời gian"
+              },
+              {
+                "key": "C",
+                "text": "Số Bit dữ liệu được truyền trong một đơn vị thời gian"
+              },
+              {
+                "key": "D",
+                "text": "Số thành phần được kết nối tới Bus"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 385,
+            "text": "'Nút thắt Von Neumann' (Von Neumann Bottleneck) xảy ra do:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU quá chậm so với bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Lệnh và dữ liệu dùng chung một bus, CPU chỉ truy cập bộ nhớ tuần tự tại một thời điểm"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ RAM quá nhỏ"
+              },
+              {
+                "key": "D",
+                "text": "Thiết bị I/O quá chậm"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 391,
+            "text": "Kiến trúc Harvard thường được ứng dụng trong thiết bị nào sau đây?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy tính cá nhân (PC) và Laptop"
+              },
+              {
+                "key": "B",
+                "text": "Máy chủ (Server)"
+              },
+              {
+                "key": "C",
+                "text": "Vi điều khiển (Microcontrollers như PIC, AVR) và Bộ xử lý tín hiệu số (DSP)"
+              },
+              {
+                "key": "D",
+                "text": "Siêu máy tính (Supercomputer)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 397,
+            "text": "Chu kỳ lệnh (Instruction Cycle) trong kiến trúc Von Neumann gồm các bước theo thứ tự:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Execute → Fetch → Decode → Write Back"
+              },
+              {
+                "key": "B",
+                "text": "Fetch → Decode → Execute → Write Back → Cập nhật PC"
+              },
+              {
+                "key": "C",
+                "text": "Decode → Fetch → Execute → Write Back"
+              },
+              {
+                "key": "D",
+                "text": "Fetch → Execute → Decode → Write Back"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 403,
+            "text": "Trong chu kỳ lệnh, bước 'Fetch' thực hiện công việc gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Giải mã lệnh để biết thao tác cần thực hiện"
+              },
+              {
+                "key": "B",
+                "text": "Thực thi phép toán trong ALU"
+              },
+              {
+                "key": "C",
+                "text": "Đọc lệnh từ địa chỉ trong Program Counter (PC) về CPU"
+              },
+              {
+                "key": "D",
+                "text": "Ghi kết quả vào thanh ghi hoặc bộ nhớ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 409,
+            "text": "Kiến trúc Harvard phức tạp hơn Von Neumann do:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cần thêm nhiều CPU"
+              },
+              {
+                "key": "B",
+                "text": "Cần hai hệ thống bus và hai không gian bộ nhớ riêng biệt"
+              },
+              {
+                "key": "C",
+                "text": "Cần thêm nhiều thiết bị I/O"
+              },
+              {
+                "key": "D",
+                "text": "Cần thêm bộ nhớ cache lớn hơn"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 415,
+            "text": "Kiến trúc máy tính nào phổ biến nhất cho máy tính cá nhân (PC) hiện nay?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Harvard"
+              },
+              {
+                "key": "B",
+                "text": "Turing"
+              },
+              {
+                "key": "C",
+                "text": "Von Neumann"
+              },
+              {
+                "key": "D",
+                "text": "Modified Harvard"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 421,
+            "text": "Trong nguyên lý Stored-Program, nội dung bộ nhớ được định vị theo:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kiểu dữ liệu (data type)"
+              },
+              {
+                "key": "B",
+                "text": "Vị trí/địa chỉ ô nhớ, không cần biết đó là lệnh hay dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Thời gian nạp vào bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Mức độ ưu tiên của chương trình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 427,
+            "text": "Đặc điểm quan trọng của Bus đồng bộ là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dữ liệu được truyền đồng thời"
+              },
+              {
+                "key": "B",
+                "text": "Dữ liệu được truyền không đồng thời"
+              },
+              {
+                "key": "C",
+                "text": "Có tín hiệu đồng hồ chung điều khiển hoạt động"
+              },
+              {
+                "key": "D",
+                "text": "Không có tín hiệu đồng hồ chung điều khiển hoạt động"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 433,
+            "text": "Trong trường hợp nào nên sử dụng Bus không đồng bộ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Khi hệ thống có nhiều thiết bị với tốc độ chênh lệch nhau rất lớn"
+              },
+              {
+                "key": "B",
+                "text": "Khi hệ thống có nhiều thiết bị với tốc độ chênh lệch nhau rất nhỏ"
+              },
+              {
+                "key": "C",
+                "text": "Mọi thao tác hầu hết có thời gian xử lý bằng bội số của chu kỳ Bus"
+              },
+              {
+                "key": "D",
+                "text": "Yêu cầu dễ dàng trong việc điều khiển hoạt động của máy tính"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 439,
+            "text": "Chức năng của Bus ngoại vi trong máy tính là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là đường truyền dẫn giữa các khối của bộ vi xử lý"
+              },
+              {
+                "key": "B",
+                "text": "Kết nối bộ vi xử lý với bộ nhớ chính và bộ nhớ Cache"
+              },
+              {
+                "key": "C",
+                "text": "Kết nối hệ thống vào ra với bộ vi xử lý"
+              },
+              {
+                "key": "D",
+                "text": "Đường truyền dẫn giữa CPU và các chip hỗ trợ trung gian"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 445,
+            "text": "Chiếc máy tính cơ học đầu tiên của loài người có tên là?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Pascaline"
+              },
+              {
+                "key": "B",
+                "text": "ENIAC"
+              },
+              {
+                "key": "C",
+                "text": "Difference Engine"
+              },
+              {
+                "key": "D",
+                "text": "JOHNNIAC"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-75",
             "clusterId": null
           }
         ]
