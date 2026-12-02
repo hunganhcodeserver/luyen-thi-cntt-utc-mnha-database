@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T12:30:08.414Z",
-  "total": 97,
+  "updatedAt": "2026-12-02T12:32:27.383Z",
+  "total": 98,
   "logs": [
     {
       "id": "6ac45a48c3fe67bf29ff941c",
@@ -1954,6 +1954,26 @@
       "ipAddress": "116.96.47.185",
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "createdAt": "2026-12-02T12:30:08.221Z"
+    },
+    {
+      "id": "6b100fdb2f04fb63615690e4",
+      "actor": "6ab3d694415010bf620349e5",
+      "action": "update_quiz",
+      "entity": "Lesson",
+      "entityId": "6b0fae9b464c4a6ca3b241d6",
+      "description": "",
+      "metadata": {
+        "title": "(Remake1) Ôn tập C6-Hop ngu 8086 (Phần 1)",
+        "duration": 75,
+        "counts": {
+          "mcq": 75,
+          "tf": 0,
+          "fill": 0
+        }
+      },
+      "ipAddress": "116.96.47.185",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "createdAt": "2026-12-02T12:32:27.206Z"
     }
   ]
 }
