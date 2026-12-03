@@ -1,0 +1,3157 @@
+{
+  "type": "quiz",
+  "submissionId": "6b11146f8db1f14c54be8bb1",
+  "userId": "6aeb2daa6fb2175f94d64c9d",
+  "lessonId": "6b0f9df151d60a16b126e8c6",
+  "lessonTitle": "(Remake1) Ôn tập C4. Memory (1)",
+  "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
+  "lessonSlug": "remake1-on-tap-c4-memory-1",
+  "submittedAt": "2026-12-03T07:04:15.612Z",
+  "answers": {
+    "mcq-6": [
+      "A"
+    ],
+    "mcq-12": [
+      "D"
+    ],
+    "mcq-38": [
+      "D"
+    ],
+    "mcq-56": [
+      "C"
+    ],
+    "mcq-57": [
+      "C"
+    ],
+    "mcq-59": [
+      "B"
+    ],
+    "mcq-65": [
+      "B"
+    ]
+  },
+  "quizSnapshot": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.1333,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Mode địa chỉ của máy tính có tất cả:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "9 mode địa chỉ"
+              },
+              {
+                "key": "B",
+                "text": "8 mode địa chỉ"
+              },
+              {
+                "key": "C",
+                "text": "7 mode địa chỉ"
+              },
+              {
+                "key": "D",
+                "text": "6 mode địa chỉ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 7,
+            "text": "Mode địa chỉ tức thì là mode không có đặc điểm sau:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là một phần của lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nằm ngay trong trường địa chỉ"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng có thể là toán hạng nguồn hoặc đích"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng chỉ có thể là toán hạng nguồn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 13,
+            "text": "Cho lệnh assembly: ADD BX, 10. Toán hạng nguồn thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Mode địa chỉ gián tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Không tồn tại lệnh"
+              },
+              {
+                "key": "D",
+                "text": "Mode địa chỉ tức thì"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 19,
+            "text": "Cho lệnh assembly: SUB 100, CX. Toán hạng nguồn thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Mode địa chỉ hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Mode địa chỉ tức thì"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 25,
+            "text": "Mode địa chỉ trực tiếp là mode mà toán hạng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Một ngăn nhớ có địa chỉ ở ngăn nhớ khác"
+              },
+              {
+                "key": "C",
+                "text": "Một thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 31,
+            "text": "Cho lệnh assembly: MOV DX, [20]. Toán hạng nguồn thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Mode địa chỉ hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Mode địa chỉ tức thì"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 37,
+            "text": "Mode địa chỉ gián tiếp là mode mà toán hạng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Một ngăn nhớ có địa chỉ nằm trong ngăn nhớ khác"
+              },
+              {
+                "key": "C",
+                "text": "Một thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 43,
+            "text": "Mode địa chỉ thanh ghi là mode mà toán hạng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nội dung của ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Nội dung của ngăn nhớ có địa chỉ nằm trong ngăn nhớ khác"
+              },
+              {
+                "key": "C",
+                "text": "Nội dung của thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Nội dung của ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 49,
+            "text": "Cho lệnh assembly: SUB CX, [90]. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng đích là mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn là mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng nguồn là một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng nguồn là mode gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 55,
+            "text": "Đối với mode địa chỉ gián tiếp qua thanh ghi, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là một thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng là nội dung một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi tham gia gọi là thanh ghi con trỏ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 61,
+            "text": "Đối với mode địa chỉ dịch chuyển, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là sự kết hợp: mode gián tiếp qua thanh ghi và mode tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Có sự tham gia của mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Địa chỉ toán hạng gồm: nội dung thanh ghi + hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Có sự tham gia của mode địa chỉ gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 67,
+            "text": "Cho lệnh assembly: SUB AX, [CX] + 50. Mode địa chỉ của toán hạng nguồn là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dịch chuyển"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 73,
+            "text": "Mode địa chỉ ngăn xếp là mode:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng được ngầm hiểu"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là ngăn nhớ đỉnh ngăn xếp"
+              },
+              {
+                "key": "C",
+                "text": "Cả a và b đều sai"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 79,
+            "text": "Cho lệnh assembly: POP BX. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đây là mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Đây là mode địa chỉ gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Đây là mode địa chỉ ngăn xếp"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 85,
+            "text": "Mode địa chỉ tức thì là mode:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là hằng số nằm ngay trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là hằng số nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng là hằng số nằm trong một thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Cả b và c đều đúng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 91,
+            "text": "Đối với mode địa chỉ trực tiếp, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là nội dung của ngăn nhớ có địa chỉ được chỉ ra trong lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là nội dung của ngăn nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Để tìm được toán hạng, phải biết địa chỉ ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Để tìm được toán hạng, phải biết địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 97,
+            "text": "Đối với mode địa chỉ gián tiếp, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là nội dung của ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là nội dung của thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Có thể gián tiếp nhiều lần"
+              },
+              {
+                "key": "D",
+                "text": "Tốc độ xử lý chậm"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 103,
+            "text": "Đối với mode địa chỉ thanh ghi, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là nội dung ngăn nhớ có địa chỉ nằm trong thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là nội dung của thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Không tham chiếu bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Cả b và c đều đúng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 109,
+            "text": "Đối với mode địa chỉ gián tiếp qua thanh ghi, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng là một thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng không phải là nội dung một ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi tham gia gọi là bộ đếm chương trình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 115,
+            "text": "Đối với mode địa chỉ dịch chuyển, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là sự kết hợp: mode gián tiếp qua thanh ghi và mode trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Có sự tham gia của mode địa chỉ tức thì"
+              },
+              {
+                "key": "C",
+                "text": "Địa chỉ toán hạng không phải là: nội dung thanh ghi + hằng số"
+              },
+              {
+                "key": "D",
+                "text": "Có sự tham gia của mode địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 121,
+            "text": "Đối với lệnh mã máy, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có 2 thành phần: mã lệnh và các toán hạng"
+              },
+              {
+                "key": "B",
+                "text": "Mã lệnh cho biết thao tác cần thực hiện"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng cho biết thao tác cần thực hiện"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng cho biết nơi chứa dữ liệu cần tác động"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 127,
+            "text": "Trong một lệnh mã máy, phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có thể có nhiều mã lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại lệnh không có toán hạng"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng là duy nhất"
+              },
+              {
+                "key": "D",
+                "text": "Có thể có nhiều toán hạng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 133,
+            "text": "Đối với lệnh mã máy, số lượng toán hạng có thể là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1, 2, 3 toán hạng"
+              },
+              {
+                "key": "B",
+                "text": "0, 1, 2 toán hạng"
+              },
+              {
+                "key": "C",
+                "text": "2, 3, 4 toán hạng"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 139,
+            "text": "Đối với lệnh mã máy, toán hạng không thể là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một hằng số"
+              },
+              {
+                "key": "B",
+                "text": "Nội dung của thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Nội dung của ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Nội dung của thanh ghi có địa chỉ nằm trong một ngăn nhớ"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 145,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185563525.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Tức thì"
+              },
+              {
+                "key": "C",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Không tồn tại"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 152,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796185570709.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "B",
+                "text": "Gián tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Trực tiếp"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 159,
+            "text": "Cho lệnh assembly: ADD CX, 20. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích thuộc mode địa chỉ gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 165,
+            "text": "Cho lệnh assembly: ADD DX, [40]. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn không thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích thuộc mode địa chỉ thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 171,
+            "text": "Cho lệnh assembly: ADD AX, [BP]. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích thuộc mode địa chỉ gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 177,
+            "text": "Cho lệnh assembly: MOV AX, [BX]+50. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ dịch chuyển"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng đích không thuộc mode địa chỉ dịch chuyển"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích không thuộc mode địa chỉ gián tiếp"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 183,
+            "text": "Cho lệnh assembly: POP DX. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không có toán hạng nguồn"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng đích thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích được ngầm hiểu"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng nguồn được ngầm hiểu"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 189,
+            "text": "Tất cả có các mode địa chỉ sau đây:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tức thì, gián tiếp, thanh ghi, ngăn xếp, gián tiếp qua ngăn xếp, ngăn nhớ, con trỏ"
+              },
+              {
+                "key": "B",
+                "text": "Gián tiếp, gián tiếp qua thanh ghi, trực tiếp, dịch chuyển, ngăn xếp, con trỏ, thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Tức thì, gián tiếp, thanh ghi, dịch chuyển, ngăn xếp, trực tiếp, gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Tức thì, gián tiếp qua con trỏ, thanh ghi, ngăn xếp, dịch chuyển, con trỏ, ngăn nhớ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 195,
+            "text": "Xét lệnh LOAD. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh số học"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh chuyển dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh vào/ra"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 201,
+            "text": "Xét lệnh INTERRUPT. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh số học"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh chuyển dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh vào/ra"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 207,
+            "text": "Xét lệnh ABSOLUTE. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh số học"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh vào/ra"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh điều khiển hệ thống"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh logic"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 213,
+            "text": "Xét lệnh ROTATE. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh điều khiển hệ thống"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh quan hệ"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh logic"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 219,
+            "text": "Xét lệnh JUMP. Lệnh này thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm lệnh chuyển điều khiển"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm lệnh quan hệ"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm lệnh vào/ra"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm lệnh số học"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 225,
+            "text": "Cho lệnh assembly: SUB BX, [30]. Toán hạng nguồn thuộc:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không tồn tại lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Mode địa chỉ gián tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Mode địa chỉ tức thì"
+              },
+              {
+                "key": "D",
+                "text": "Mode địa chỉ trực tiếp"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 231,
+            "text": "Cho lệnh assembly: ADD AX, CX. Mode địa chỉ của toán nguồn là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 237,
+            "text": "Cho lệnh assembly: MOV DX, [BP]. Mode địa chỉ của toán hạng nguồn là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Gián tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Trực tiếp"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 243,
+            "text": "Đối với mode địa chỉ ngăn xếp, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng được ngầm hiểu"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng là ngăn nhớ đỉnh ngăn xếp"
+              },
+              {
+                "key": "C",
+                "text": "Cả a và b đều sai"
+              },
+              {
+                "key": "D",
+                "text": "Cả a và b đều đúng"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 249,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796212865418.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Gián tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "D",
+                "text": "Gián tiếp qua thanh ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 256,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796212899205.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Dịch chuyển"
+              },
+              {
+                "key": "C",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Không tồn tại"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 263,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796212904641.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "B",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Dịch chuyển"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 270,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796212931377.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "B",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "D",
+                "text": "Gián tiếp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 277,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796212929557.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Gián tiếp qua ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Không tồn tại"
+              },
+              {
+                "key": "C",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Trực tiếp"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 284,
+            "text": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1796212955482.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Dịch chuyển"
+              },
+              {
+                "key": "B",
+                "text": "Gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "D",
+                "text": "Không tồn tại"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 291,
+            "text": "Cho lệnh assembly: SUB CX, 70. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn không thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích không thuộc mode địa chỉ gián tiếp"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 297,
+            "text": "Cho lệnh assembly: MOV BX, [80]. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích không thuộc mode địa chỉ dịch chuyển"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích không thuộc mode địa chỉ trực tiếp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 303,
+            "text": "Cho lệnh assembly: SUB AX, [BX]. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ gián tiếp qua thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng đích không thuộc mode địa chỉ dịch chuyển"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích không thuộc mode địa chỉ gián tiếp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          },
+          {
+            "startLine": 309,
+            "text": "Cho lệnh assembly: ADD DX, [SI]+30. Phát biểu nào sau đây là đúng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ dịch chuyển"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng đích thuộc mode địa chỉ trực tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ tức thì"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích thuộc mode địa chỉ gián tiếp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-51",
+            "clusterId": null
+          },
+          {
+            "startLine": 315,
+            "text": "Cho lệnh assembly: PUSH AX. Phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không có toán hạng nguồn"
+              },
+              {
+                "key": "B",
+                "text": "Toán hạng đích được ngầm hiểu"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Toán hạng đích thuộc mode địa chỉ stack"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-52",
+            "clusterId": null
+          },
+          {
+            "startLine": 321,
+            "text": "Kiến trúc x86 thuộc loại kiến trúc tập lệnh (ISA) nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "RISC (Reduced Instruction Set Computer)"
+              },
+              {
+                "key": "B",
+                "text": "VLIW (Very Long Instruction Word)"
+              },
+              {
+                "key": "C",
+                "text": "CISC (Complex Instruction Set Computer)"
+              },
+              {
+                "key": "D",
+                "text": "EPIC (Explicitly Parallel Instruction Computing)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-53",
+            "clusterId": null
+          },
+          {
+            "startLine": 327,
+            "text": "System Call (Lời gọi hệ thống) trong Linux x86-32bit sử dụng cơ chế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "SYSCALL instruction"
+              },
+              {
+                "key": "B",
+                "text": "INT 0x80"
+              },
+              {
+                "key": "C",
+                "text": "CALL instruction"
+              },
+              {
+                "key": "D",
+                "text": "TRAP instruction"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-54",
+            "clusterId": null
+          },
+          {
+            "startLine": 333,
+            "text": "Chế độ địa chỉ Base-Index-Scale trong x86 được tính theo công thức:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Địa chỉ = Base + Index"
+              },
+              {
+                "key": "B",
+                "text": "Địa chỉ = Base + (Index × Scale) + Displacement"
+              },
+              {
+                "key": "C",
+                "text": "Địa chỉ = Index × Scale"
+              },
+              {
+                "key": "D",
+                "text": "Địa chỉ = Base + Displacement"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 339,
+            "text": "Để đưa dữ liệu từ Stack ra bộ nhớ chính ta sử dụng lệnh:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Load"
+              },
+              {
+                "key": "B",
+                "text": "Store"
+              },
+              {
+                "key": "C",
+                "text": "Push"
+              },
+              {
+                "key": "D",
+                "text": "Pop"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 345,
+            "text": "Để đưa dữ liệu từ bộ nhớ chính vào Stack ta sử dụng lệnh:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Load"
+              },
+              {
+                "key": "B",
+                "text": "Store"
+              },
+              {
+                "key": "C",
+                "text": "POP"
+              },
+              {
+                "key": "D",
+                "text": "PUSH"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 351,
+            "text": "Cấu trúc chung của một mã lệnh gồm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mã toán, Toán hạng"
+              },
+              {
+                "key": "B",
+                "text": "Tiền tố, Mã toán, Toán hạng"
+              },
+              {
+                "key": "C",
+                "text": "Toán hạng, Địa chỉ trực tiếp"
+              },
+              {
+                "key": "D",
+                "text": "Tiền tố, Mã toán, Toán hạng, Địa chỉ trực tiếp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-58",
+            "clusterId": null
+          },
+          {
+            "startLine": 357,
+            "text": "Opcode (Mã thao tác) trong một lệnh máy tính có vai trò:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chỉ ra vị trí lưu trữ kết quả"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ định thao tác mà bộ xử lý phải thực hiện"
+              },
+              {
+                "key": "C",
+                "text": "Cho biết địa chỉ của toán hạng trong bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Xác định kích thước của lệnh"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-59",
+            "clusterId": null
+          },
+          {
+            "startLine": 363,
+            "text": "Trong hợp ngữ (Assembly), opcode được biểu diễn bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Số nhị phân"
+              },
+              {
+                "key": "B",
+                "text": "Số thập lục phân"
+              },
+              {
+                "key": "C",
+                "text": "Ký hiệu gợi nhớ (mnemonics) như ADD, MOV, JMP"
+              },
+              {
+                "key": "D",
+                "text": "Ký tự ASCII"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 369,
+            "text": "Toán hạng (Operand) trong một lệnh máy tính có thể được lưu trữ ở:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chỉ trong thanh ghi (Register)"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ trong bộ nhớ chính (RAM)"
+              },
+              {
+                "key": "C",
+                "text": "Trong thanh ghi, bộ nhớ chính, hoặc là giá trị tức thời (Immediate Value)"
+              },
+              {
+                "key": "D",
+                "text": "Chỉ trong bộ nhớ cache"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 375,
+            "text": "Lệnh 'MOV EAX, [EBX]' sử dụng chế độ định địa chỉ nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Immediate (Tức thời)"
+              },
+              {
+                "key": "B",
+                "text": "Register (Thanh ghi)"
+              },
+              {
+                "key": "C",
+                "text": "Direct (Trực tiếp)"
+              },
+              {
+                "key": "D",
+                "text": "Register Indirect (Gián tiếp Thanh ghi)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-62",
+            "clusterId": null
+          },
+          {
+            "startLine": 381,
+            "text": "Trong hệ lệnh một tham số, ý nghĩa của câu lệnh ADD X là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cộng X"
+              },
+              {
+                "key": "B",
+                "text": "Bổ sung giá trị X"
+              },
+              {
+                "key": "C",
+                "text": "Tăng giá trị X"
+              },
+              {
+                "key": "D",
+                "text": "ACC = ACC + X"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-63",
+            "clusterId": null
+          },
+          {
+            "startLine": 387,
+            "text": "Trong hệ lệnh một tham số, ý nghĩa của câu lệnh SUB X là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trừ X"
+              },
+              {
+                "key": "B",
+                "text": "Loại bỏ X"
+              },
+              {
+                "key": "C",
+                "text": "Giảm giá trị X"
+              },
+              {
+                "key": "D",
+                "text": "ACC = ACC - X"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 393,
+            "text": "Trong hệ lệnh một tham số, ý nghĩa của câu lệnh DIV X là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chia X"
+              },
+              {
+                "key": "B",
+                "text": "Lấy phần nguyên của X"
+              },
+              {
+                "key": "C",
+                "text": "Hạ bậc X"
+              },
+              {
+                "key": "D",
+                "text": "ACC = ACC / X"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 399,
+            "text": "Tập lệnh là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là 1 số thập phân mã hóa cho các thao tác mà máy tính có thể thực hiện được"
+              },
+              {
+                "key": "B",
+                "text": "Là 1 số nhị phân mã hóa cho các thao tác mà máy tính có thể thực hiện được"
+              },
+              {
+                "key": "C",
+                "text": "Là tập hợp các chuỗi số thập phân mã hóa cho các thao tác mà máy tính có thể thực hiện được"
+              },
+              {
+                "key": "D",
+                "text": "Là tập hợp các chuỗi số nhị phân mã hóa cho các thao tác mà máy tính có thể thực hiện được"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 405,
+            "text": "Phương pháp định địa chỉ là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là cách thức địa chỉ hóa trong trường địa chỉ để xác định đỉnh của ngăn xếp"
+              },
+              {
+                "key": "B",
+                "text": "Là cách thức địa chỉ hóa trong trường địa chỉ để xác định địa chỉ của thanh ghi"
+              },
+              {
+                "key": "C",
+                "text": "Là cách thức địa chỉ hóa trong trường địa chỉ để xác định ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Là cách thức địa chỉ hóa trong trường địa chỉ của lệnh để xác định nơi chứa toán hạng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 411,
+            "text": "Ngôn ngữ lập trình được phân chia làm mấy loại chính?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "3"
+              },
+              {
+                "key": "D",
+                "text": "4"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 417,
+            "text": "Trong các phát biểu sau, phát biểu nào không phải là một ngôn ngữ lập trình?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ngôn ngữ máy"
+              },
+              {
+                "key": "B",
+                "text": "Hợp ngữ"
+              },
+              {
+                "key": "C",
+                "text": "Ngôn ngữ bậc cao"
+              },
+              {
+                "key": "D",
+                "text": "Trình biên dịch"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 423,
+            "text": "Phát biểu nào sau đây là đặc điểm của ngôn ngữ máy?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lập trình viên có thể điều khiển máy tính trực tiếp và đạt được chính xác điều mình muốn làm, tốc độ thi hành nhanh, kích thước nhỏ"
+              },
+              {
+                "key": "B",
+                "text": "Được phát triển nhằm giúp các lập trình viên dễ nhớ các chỉ thị của chương trình hơn"
+              },
+              {
+                "key": "C",
+                "text": "Sử dụng các ký hiệu gợi nhớ để biểu diễn cho các mã lệnh của máy"
+              },
+              {
+                "key": "D",
+                "text": "Bao gồm các danh từ, động từ, ký hiệu toán học, liên hệ và các thao tác luận lý"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 429,
+            "text": "Lệnh MOV AX, 10 là một ví dụ của chế độ định địa chỉ nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Tức thì"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Chỉ số"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 435,
+            "text": "Lệnh MOV AX, BX là một ví dụ của chế độ định địa chỉ nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trực tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Tức thì"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi"
+              },
+              {
+                "key": "D",
+                "text": "Gián tiếp thanh ghi"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 441,
+            "text": "Cho đoạn lệnh: MOV CL, 03H. MOV AL, 5CH. SHR AL, CL. Hỏi kết quả cuối cùng thanh ghi AL bằng bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "10H"
+              },
+              {
+                "key": "B",
+                "text": "0BH"
+              },
+              {
+                "key": "C",
+                "text": "0DH"
+              },
+              {
+                "key": "D",
+                "text": "0EH"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 447,
+            "text": "Cho đoạn lệnh Assembly: MOV CL, 02H. MOV AL, 6AH. SHR AL, CL. Hỏi kết quả cuối cùng thanh ghi AL bằng bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1CH"
+              },
+              {
+                "key": "B",
+                "text": "1AH"
+              },
+              {
+                "key": "C",
+                "text": "2AH"
+              },
+              {
+                "key": "D",
+                "text": "2BH"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 453,
+            "text": "Cho đoạn lệnh: MOV CL, 02H. MOV AL, 6AH. SHL AL, CL. Hỏi kết quả cuối cùng thanh ghi AL bằng bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "6CH"
+              },
+              {
+                "key": "B",
+                "text": "0A0H"
+              },
+              {
+                "key": "C",
+                "text": "0A8H"
+              },
+              {
+                "key": "D",
+                "text": "1AH"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-75",
+            "clusterId": null
+          }
+        ]
+      }
+    }
+  },
+  "result": {
+    "score": 0.4,
+    "maxScore": 10,
+    "earnedPoints": 0.3999,
+    "totalPoints": 9.9975,
+    "correctCount": 3,
+    "totalCount": 75,
+    "parts": {
+      "mcq": {
+        "correct": 3,
+        "total": 75,
+        "earned": 0.3999,
+        "points": 9.9975
+      }
+    },
+    "tfQuestions": [],
+    "items": [
+      {
+        "id": "mcq-1",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-2",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-3",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-4",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-5",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-6",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-7",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-8",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-9",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-10",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-11",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-12",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-13",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-14",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-15",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-16",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-17",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-18",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-19",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-20",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-21",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-22",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-23",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-24",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-25",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-26",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-27",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-28",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-29",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-30",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-31",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-32",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-33",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-34",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-35",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-36",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-37",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-38",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-39",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-40",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-41",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-42",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-43",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-44",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-45",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-46",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-47",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-48",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-49",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-50",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-51",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-52",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-53",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-54",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-55",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-56",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-57",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-58",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-59",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-60",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-61",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-62",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-63",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-64",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-65",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-66",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-67",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-68",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-69",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-70",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-71",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-72",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-73",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-74",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-75",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      }
+    ]
+  },
+  "gradedAt": "2026-12-03T07:04:15.612Z",
+  "gradedBy": "auto",
+  "teacherComment": null,
+  "teacherCommentHistory": [],
+  "aiAnalyses": []
+}
