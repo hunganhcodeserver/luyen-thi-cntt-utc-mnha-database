@@ -1,7 +1,7 @@
 {
   "submissionId": "6b13ae2a63735763498c9c50",
   "submittedAt": "2026-12-05T06:24:42.088Z",
-  "gradedAt": "2026-12-05T06:24:44.314Z",
+  "gradedAt": "2026-12-05T06:24:44.021Z",
   "status": "graded",
   "errorMessage": null,
   "userId": "6ae9ff2917ca8900c154859a",
@@ -103,5 +103,8 @@
       }
     ],
     "errors": []
-  }
+  },
+  "type": "essay",
+  "teacherComment": null,
+  "updatedAt": "2026-12-05T06:24:46.121Z"
 }
