@@ -1,0 +1,3121 @@
+{
+  "type": "quiz",
+  "submissionId": "6b11f636090550af6ebe2f0e",
+  "userId": "6ac987ddd4480524e18e1b30",
+  "lessonId": "6b100f4c75ae722b88793f7e",
+  "lessonTitle": "(Remake1) Ôn tập C6-Hop ngu 8086 (Phần 2)",
+  "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
+  "lessonSlug": "remake1-on-tap-c6-hop-ngu-8086-phan-2",
+  "submittedAt": "2026-12-03T23:07:34.670Z",
+  "answers": {},
+  "quizSnapshot": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.1333,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Phát biểu nào sau đây là đúng về tín hiệu HOLD:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU trả lời ra bên ngoài"
+              },
+              {
+                "key": "B",
+                "text": "Không phải là tín hiệu điều khiển"
+              },
+              {
+                "key": "C",
+                "text": "Tín hiệu CPU xin ngắt"
+              },
+              {
+                "key": "D",
+                "text": "Tín hiệu từ bên ngoài yêu cầu CPU nhường bus"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 7,
+            "text": "Phát biểu nào sau đây là đúng về tín hiệu HLDA:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU chấp nhận nhường bus"
+              },
+              {
+                "key": "B",
+                "text": "CPU không chấp nhận nhường bus"
+              },
+              {
+                "key": "C",
+                "text": "Yêu cầu CPU nhường bus"
+              },
+              {
+                "key": "D",
+                "text": "Ngắt mềm"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 13,
+            "text": "Tín hiệu MEMR là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đọc lệnh/dữ liệu từ bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Ghi ra bộ nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Đọc lệnh từ thiết bị ngoại vi"
+              },
+              {
+                "key": "D",
+                "text": "Ghi lệnh ra thiết bị ngoại vi"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 19,
+            "text": "Tín hiệu IOR là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đọc từ bộ nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Ghi ra bộ nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Đọc dữ liệu từ thiết bị ngoại vi"
+              },
+              {
+                "key": "D",
+                "text": "Ghi dữ liệu ra thiết bị ngoại vi"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 25,
+            "text": "Tín hiệu INTR là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Từ bên ngoài gửi CPU yêu cầu ngắt"
+              },
+              {
+                "key": "B",
+                "text": "Từ CPU gửi ra bên ngoài yêu cầu ngắt"
+              },
+              {
+                "key": "C",
+                "text": "Từ bộ nhớ chính gửi CPU yêu cầu ngắt"
+              },
+              {
+                "key": "D",
+                "text": "Từ CPU gửi bộ nhớ yêu cầu ngắt"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 31,
+            "text": "Tín hiệu INTA là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU từ chối ngắt"
+              },
+              {
+                "key": "B",
+                "text": "CPU chấp nhận ngắt"
+              },
+              {
+                "key": "C",
+                "text": "Từ bên ngoài gửi CPU yêu cầu ngắt"
+              },
+              {
+                "key": "D",
+                "text": "Ngắt ngoại lệ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 37,
+            "text": "Tín hiệu HOLD là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU chấp nhận ngắt"
+              },
+              {
+                "key": "B",
+                "text": "CPU gửi ra bên ngoài xin dùng bus"
+              },
+              {
+                "key": "C",
+                "text": "Từ bên ngoài gửi CPU xin dùng bus"
+              },
+              {
+                "key": "D",
+                "text": "Từ bên ngoài gửi CPU từ chối dùng bus"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 43,
+            "text": "Tín hiệu HLDA là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU từ chối ngắt"
+              },
+              {
+                "key": "B",
+                "text": "CPU chấp nhận ngắt"
+              },
+              {
+                "key": "C",
+                "text": "Từ bên ngoài gửi CPU yêu cầu ngắt"
+              },
+              {
+                "key": "D",
+                "text": "CPU đồng ý nhường bus"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 49,
+            "text": "Phát biểu nào sau đây là sai về tín hiệu MEMR:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Do CPU phát ra"
+              },
+              {
+                "key": "B",
+                "text": "Điều khiển truy cập bộ nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Là tín hiệu ghi"
+              },
+              {
+                "key": "D",
+                "text": "Là tín hiệu đọc"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 55,
+            "text": "Phát biểu nào sau đây là sai về tín hiệu MEMW:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Do CPU phát ra"
+              },
+              {
+                "key": "B",
+                "text": "Do bên ngoài gửi tới CPU"
+              },
+              {
+                "key": "C",
+                "text": "Không phải tín hiệu truy cập cổng vào/ra"
+              },
+              {
+                "key": "D",
+                "text": "Là tín hiệu ghi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 61,
+            "text": "Phát biểu nào sau đây là sai về ngắt NMI:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Từ bên ngoài gửi tới CPU"
+              },
+              {
+                "key": "B",
+                "text": "Là ngắt che được"
+              },
+              {
+                "key": "C",
+                "text": "Là ngắt không che được"
+              },
+              {
+                "key": "D",
+                "text": "CPU không thể từ chối"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 67,
+            "text": "Tín hiệu MEMW là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đọc lệnh/dữ liệu từ ngăn nhớ"
+              },
+              {
+                "key": "B",
+                "text": "Ghi lệnh/dữ liệu ra ngăn nhớ"
+              },
+              {
+                "key": "C",
+                "text": "Ghi lệnh ra ngăn nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Ghi dữ liệu ra ngăn nhớ"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 73,
+            "text": "Tín hiệu IOW là tín hiệu:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đọc lệnh/dữ liệu từ TBNV"
+              },
+              {
+                "key": "B",
+                "text": "Ghi lệnh/dữ liệu ra TBNV"
+              },
+              {
+                "key": "C",
+                "text": "Đọc dữ liệu từ TBNV"
+              },
+              {
+                "key": "D",
+                "text": "Ghi dữ liệu ra TBNV"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 79,
+            "text": "Với tín hiệu điều khiển IOR, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là tín hiệu điều khiển truy nhập cổng vào/ra"
+              },
+              {
+                "key": "B",
+                "text": "Là tín hiệu điều khiển do CPU phát ra"
+              },
+              {
+                "key": "C",
+                "text": "Là tín hiệu điều khiển đọc"
+              },
+              {
+                "key": "D",
+                "text": "Là tín hiệu điều khiển truy nhập CPU"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 85,
+            "text": "Với tín hiệu điều khiển IOW, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là tín hiệu từ bên ngoài xin ngắt cổng vào/ra"
+              },
+              {
+                "key": "B",
+                "text": "Là tín hiệu điều khiển do CPU phát ra"
+              },
+              {
+                "key": "C",
+                "text": "Là tín hiệu điều khiển được gửi đến cổng vào/ra"
+              },
+              {
+                "key": "D",
+                "text": "Là tín hiệu điều khiển ghi dữ liệu"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 91,
+            "text": "Với tín hiệu điều khiển INTR, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là tín hiệu điều khiển từ bên ngoài gửi đến CPU"
+              },
+              {
+                "key": "B",
+                "text": "Là tín hiệu điều khiển do CPU phát ra"
+              },
+              {
+                "key": "C",
+                "text": "Là tín hiệu yêu cầu ngắt"
+              },
+              {
+                "key": "D",
+                "text": "Là tín hiệu ngắt chắn được"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 97,
+            "text": "Với tín hiệu điều khiển INTA, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là tín hiệu chấp nhận ngắt"
+              },
+              {
+                "key": "B",
+                "text": "Là tín hiệu điều khiển do CPU phát ra"
+              },
+              {
+                "key": "C",
+                "text": "Là tín hiệu điều khiển ghi cổng vào/ra"
+              },
+              {
+                "key": "D",
+                "text": "Là tín hiệu điều khiển xử lý ngắt"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 103,
+            "text": "Với tín hiệu điều khiển HOLD, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là tín hiệu do CPU phát ra"
+              },
+              {
+                "key": "B",
+                "text": "Là tín hiệu từ bên ngoài gửi đến CPU"
+              },
+              {
+                "key": "C",
+                "text": "Là tín hiệu xin nhường bus"
+              },
+              {
+                "key": "D",
+                "text": "Không phải là tín hiệu đọc cổng vào/ra"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 109,
+            "text": "Với tín hiệu điều khiển HLDA, phát biểu nào sau đây là sai:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là tín hiệu trả lời của CPU"
+              },
+              {
+                "key": "B",
+                "text": "Là tín hiệu đồng ý nhường bus"
+              },
+              {
+                "key": "C",
+                "text": "Là tín hiệu từ bên ngoài gửi đến CPU xin ngắt"
+              },
+              {
+                "key": "D",
+                "text": "Không phải là tín hiệu xin ngắt từ bên ngoài"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 115,
+            "text": "Máy tính đa năng (General Purpose Computer) khác với máy tính chuyên dụng (Special-Purpose Computer) ở điểm nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy tính đa năng nhanh hơn máy tính chuyên dụng"
+              },
+              {
+                "key": "B",
+                "text": "Máy tính đa năng có thể thực hiện nhiều loại tác vụ khác nhau tùy theo phần mềm nạp vào"
+              },
+              {
+                "key": "C",
+                "text": "Máy tính đa năng tốn nhiều điện hơn máy tính chuyên dụng"
+              },
+              {
+                "key": "D",
+                "text": "Máy tính đa năng chỉ dùng cho mục đích khoa học"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 121,
+            "text": "Thiết bị vào/ra (I/O Devices) trong kiến trúc Von Neumann có chức năng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lưu trữ dữ liệu lâu dài"
+              },
+              {
+                "key": "B",
+                "text": "Thực hiện các phép toán số học"
+              },
+              {
+                "key": "C",
+                "text": "Truyền/nhận thông tin giữa máy tính và thế giới bên ngoài"
+              },
+              {
+                "key": "D",
+                "text": "Điều khiển hoạt động của ALU"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 127,
+            "text": "Chip Intel Pentium đầu tiên ra đời vào năm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1977"
+              },
+              {
+                "key": "B",
+                "text": "1971"
+              },
+              {
+                "key": "C",
+                "text": "1993"
+              },
+              {
+                "key": "D",
+                "text": "1990"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 133,
+            "text": "Tốc độ đồng hồ hệ thống được đo bằng đơn vị gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bit/s"
+              },
+              {
+                "key": "B",
+                "text": "Baud"
+              },
+              {
+                "key": "C",
+                "text": "Byte"
+              },
+              {
+                "key": "D",
+                "text": "Hz"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 139,
+            "text": "Trong kiến trúc chip xử lý 16 bits, các bus dữ liệu có độ rộng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "16 bits"
+              },
+              {
+                "key": "B",
+                "text": "8 bits"
+              },
+              {
+                "key": "C",
+                "text": "20 bits"
+              },
+              {
+                "key": "D",
+                "text": "24 bits"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 145,
+            "text": "PCIe (PCI Express) là ví dụ về loại bus nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bus song song (Parallel Bus) tốc độ thấp"
+              },
+              {
+                "key": "B",
+                "text": "Bus nối tiếp (Serial Bus) tốc độ cao"
+              },
+              {
+                "key": "C",
+                "text": "Bus không đồng bộ cho thiết bị chậm"
+              },
+              {
+                "key": "D",
+                "text": "Bus nội bộ CPU"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 151,
+            "text": "Cơ chế Trọng tài Bus (Bus Arbitration) giải quyết vấn đề gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tăng tốc độ truyền dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Quyết định thành phần nào được phép dùng bus khi nhiều thành phần yêu cầu cùng lúc"
+              },
+              {
+                "key": "C",
+                "text": "Giảm độ trễ của bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Điều phối hoạt động của CPU và DMA"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 157,
+            "text": "Trong các khối sau, khối nào không thuộc hệ thống hỗ trợ vào ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ điều khiển ổ đĩa"
+              },
+              {
+                "key": "B",
+                "text": "Bộ phối ghép màn hình"
+              },
+              {
+                "key": "C",
+                "text": "Bộ điều khiển bàn phím"
+              },
+              {
+                "key": "D",
+                "text": "Các thanh ghi đa năng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 163,
+            "text": "Đặc điểm của thiết bị lưu trữ ngoài là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tốc độ truy cập nhanh"
+              },
+              {
+                "key": "B",
+                "text": "Dung lượng nhỏ"
+              },
+              {
+                "key": "C",
+                "text": "Không mất dữ liệu khi mất nguồn"
+              },
+              {
+                "key": "D",
+                "text": "Giá thành cao"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 169,
+            "text": "Nguyên tắc lưu trữ của thiết bị lưu trữ ngoài thường là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ bán dẫn"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ từ, quang hoặc quang từ"
+              },
+              {
+                "key": "C",
+                "text": "Hiện tượng từ trễ"
+              },
+              {
+                "key": "D",
+                "text": "Hiệu ứng dòng Fucô"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 175,
+            "text": "Khi nói đĩa mềm loại 3.5 inches thì giá trị 3.5 inches là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Diện tích của phần đĩa từ trong đĩa mềm"
+              },
+              {
+                "key": "B",
+                "text": "Đường kính của phần đĩa từ trong đĩa mềm"
+              },
+              {
+                "key": "C",
+                "text": "Chu vi của đĩa mềm"
+              },
+              {
+                "key": "D",
+                "text": "Chiều rộng của đĩa mềm"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 181,
+            "text": "Thiết bị vào/ra được chia thành mấy loại chính?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "2 (Vào và Ra)"
+              },
+              {
+                "key": "B",
+                "text": "3 (Vào, Ra, và Lưu trữ)"
+              },
+              {
+                "key": "C",
+                "text": "4 (Vào, Ra, Lưu trữ, và Mạng)"
+              },
+              {
+                "key": "D",
+                "text": "5 loại"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 187,
+            "text": "Tín hiệu nào sau đây của 8288 nếu ở mức tích cực sẽ cho phép đọc dữ liệu từ bộ nhớ vào CPU?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "IORC"
+              },
+              {
+                "key": "B",
+                "text": "DEN"
+              },
+              {
+                "key": "C",
+                "text": "MRDC"
+              },
+              {
+                "key": "D",
+                "text": "MWDC"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 193,
+            "text": "Tín hiệu nào sau đây của 8288 nếu ở mức tích cực sẽ cho phép ghi dữ liệu từ CPU vào bộ nhớ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "IORC"
+              },
+              {
+                "key": "B",
+                "text": "DEN"
+              },
+              {
+                "key": "C",
+                "text": "MRDC"
+              },
+              {
+                "key": "D",
+                "text": "MWDC"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 199,
+            "text": "Tín hiệu nào sau đây của 8288 nếu ở mức tích cực sẽ cho phép ghi dữ liệu từ CPU vào cổng vào ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "IORC"
+              },
+              {
+                "key": "B",
+                "text": "IOWC"
+              },
+              {
+                "key": "C",
+                "text": "MRDC"
+              },
+              {
+                "key": "D",
+                "text": "MWDC"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 205,
+            "text": "Tín hiệu nào sau đây của 8288 nếu ở mức tích cực sẽ cho phép đọc dữ liệu từ cổng vào ra vào CPU?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "IORC"
+              },
+              {
+                "key": "B",
+                "text": "DEN"
+              },
+              {
+                "key": "C",
+                "text": "MRDC"
+              },
+              {
+                "key": "D",
+                "text": "MWDC"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 211,
+            "text": "Hệ thống BUS AGP 4x sử dụng tần số:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "133 MHz"
+              },
+              {
+                "key": "B",
+                "text": "66 MHz"
+              },
+              {
+                "key": "C",
+                "text": "200 MHz"
+              },
+              {
+                "key": "D",
+                "text": "266 MHz"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 217,
+            "text": "Hệ thống BUS AGP 8x có độ rộng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "8 bit"
+              },
+              {
+                "key": "B",
+                "text": "16 bit"
+              },
+              {
+                "key": "C",
+                "text": "32 bit"
+              },
+              {
+                "key": "D",
+                "text": "128 bit"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 223,
+            "text": "Hệ thống BUS AGP 1x sử dụng băng thông:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "266 MBps"
+              },
+              {
+                "key": "B",
+                "text": "533 MBps"
+              },
+              {
+                "key": "C",
+                "text": "1066 MBps"
+              },
+              {
+                "key": "D",
+                "text": "2133 MBps"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 229,
+            "text": "Hệ thống BUS AGP 2x sử dụng băng thông:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "266 MBps"
+              },
+              {
+                "key": "B",
+                "text": "533 MBps"
+              },
+              {
+                "key": "C",
+                "text": "1066 MBps"
+              },
+              {
+                "key": "D",
+                "text": "2133 MBps"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 235,
+            "text": "Hệ thống BUS AGP 4x sử dụng băng thông:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "266 MBps"
+              },
+              {
+                "key": "B",
+                "text": "533 MBps"
+              },
+              {
+                "key": "C",
+                "text": "1066 MBps"
+              },
+              {
+                "key": "D",
+                "text": "2133 MBps"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 241,
+            "text": "Hệ thống BUS AGP 8x sử dụng băng thông:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "266 MBps"
+              },
+              {
+                "key": "B",
+                "text": "533 MBps"
+              },
+              {
+                "key": "C",
+                "text": "1066 MBps"
+              },
+              {
+                "key": "D",
+                "text": "2133 MBps"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 247,
+            "text": "Hệ thống BUS AGP 1x có số dữ liệu truyền 1 xung nhịp là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "4"
+              },
+              {
+                "key": "D",
+                "text": "8"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 253,
+            "text": "Hệ thống BUS AGP 2x có số dữ liệu truyền 1 xung nhịp là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "4"
+              },
+              {
+                "key": "D",
+                "text": "8"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 259,
+            "text": "Hệ thống BUS AGP 4x có số dữ liệu truyền 1 xung nhịp là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "4"
+              },
+              {
+                "key": "D",
+                "text": "8"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 265,
+            "text": "Hệ thống BUS AGP 8x có số dữ liệu truyền 1 xung nhịp là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "4"
+              },
+              {
+                "key": "D",
+                "text": "8"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 271,
+            "text": "Hệ thống BUS ISA ra đời năm nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1981"
+              },
+              {
+                "key": "B",
+                "text": "1982"
+              },
+              {
+                "key": "C",
+                "text": "1992"
+              },
+              {
+                "key": "D",
+                "text": "2002"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 277,
+            "text": "Tần số xung nhịp hoạt động trong BUS chuẩn ISA 8 bit là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4.77 MHz"
+              },
+              {
+                "key": "B",
+                "text": "6 MHz"
+              },
+              {
+                "key": "C",
+                "text": "7 MHz"
+              },
+              {
+                "key": "D",
+                "text": "8 MHz"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 283,
+            "text": "Tần số xung nhịp hoạt động trong BUS chuẩn ISA 16 bit là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4.77 MHz"
+              },
+              {
+                "key": "B",
+                "text": "6 MHz sau đó tăng lên 8 MHz"
+              },
+              {
+                "key": "C",
+                "text": "7 MHz"
+              },
+              {
+                "key": "D",
+                "text": "9 MHz"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 289,
+            "text": "Điện áp làm việc của BUS AGP là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1.5V hoặc 3.3V"
+              },
+              {
+                "key": "B",
+                "text": "4V"
+              },
+              {
+                "key": "C",
+                "text": "2V"
+              },
+              {
+                "key": "D",
+                "text": "6V"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 295,
+            "text": "Chức năng chính của hệ thống vào ra là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trao đổi thông tin giữa bên trong máy tính với bên ngoài"
+              },
+              {
+                "key": "B",
+                "text": "Trao đổi thông tin giữa các thành phần bên trong máy tính"
+              },
+              {
+                "key": "C",
+                "text": "Trao đổi thông tin giữa các thành phần bên trong CPU"
+              },
+              {
+                "key": "D",
+                "text": "Trao đổi thông tin giữa các module nhớ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          },
+          {
+            "startLine": 301,
+            "text": "Chức năng chính của thiết bị ngoại vi là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chuyển đổi dữ liệu giữa bên trong và bên ngoài máy tính"
+              },
+              {
+                "key": "B",
+                "text": "Chuyển đổi dữ liệu bên trong máy tính"
+              },
+              {
+                "key": "C",
+                "text": "Chuyển đổi dữ liệu bên ngoài máy tính"
+              },
+              {
+                "key": "D",
+                "text": "Chuyển đổi dữ liệu bên trong bộ nhớ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-51",
+            "clusterId": null
+          },
+          {
+            "startLine": 307,
+            "text": "Bàn phím thuộc loại thiết bị ngoại vi nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thiết bị ngoại vi giao tiếp người - máy"
+              },
+              {
+                "key": "B",
+                "text": "Thiết bị ngoại vi giao tiếp máy - máy"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị ngoại vi truyền thông"
+              },
+              {
+                "key": "D",
+                "text": "Cả 3 loại trên"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-52",
+            "clusterId": null
+          },
+          {
+            "startLine": 313,
+            "text": "Màn hình thuộc loại thiết bị ngoại vi nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thiết bị ngoại vi giao tiếp người - máy"
+              },
+              {
+                "key": "B",
+                "text": "Thiết bị ngoại vi giao tiếp máy - máy"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị ngoại vi truyền thông"
+              },
+              {
+                "key": "D",
+                "text": "Cả 3 loại trên"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-53",
+            "clusterId": null
+          },
+          {
+            "startLine": 319,
+            "text": "Hệ thống BUS nào nối CPU với bộ nhớ chính?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "BSB"
+              },
+              {
+                "key": "B",
+                "text": "FSB"
+              },
+              {
+                "key": "C",
+                "text": "AGP"
+              },
+              {
+                "key": "D",
+                "text": "PCI"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-54",
+            "clusterId": null
+          },
+          {
+            "startLine": 325,
+            "text": "Đối với kiểu nối ghép vào ra dạng nối tiếp, phát biểu nào sau đây là đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Truyền nhiều bit cùng một lúc"
+              },
+              {
+                "key": "B",
+                "text": "Tốc độ nhanh"
+              },
+              {
+                "key": "C",
+                "text": "Cần ít đường truyền dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Cần nhiều đường truyền dữ liệu"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 331,
+            "text": "Với phương pháp vào ra bằng ngắt, phát biểu nào sau đây là đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là phương pháp hoàn toàn xử lý bằng phần cứng"
+              },
+              {
+                "key": "B",
+                "text": "CPU là đối tượng chủ động trong trao đổi dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Là phương pháp xử lý bằng cả phần cứng lẫn phần mềm"
+              },
+              {
+                "key": "D",
+                "text": "Là phương pháp hoàn toàn xử lý bằng phần mềm"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 337,
+            "text": "Phương pháp điều khiển vào/ra nào mà CPU khi nhận được tín hiệu sẵn sàng của thiết bị ngoại vi nó sẽ phải tạm ngừng công việc đang thực hiện để trao đổi dữ liệu với thiết bị ngoại vi?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không có phương pháp nào cả"
+              },
+              {
+                "key": "B",
+                "text": "Phương pháp vào/ra bằng chương trình"
+              },
+              {
+                "key": "C",
+                "text": "Phương pháp vào/ra truy nhập bộ nhớ trực tiếp"
+              },
+              {
+                "key": "D",
+                "text": "Phương pháp vào/ra bằng ngắt"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 343,
+            "text": "Bus địa chỉ của DMAC 8237 gồm bao nhiêu bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "8"
+              },
+              {
+                "key": "B",
+                "text": "12"
+              },
+              {
+                "key": "C",
+                "text": "16"
+              },
+              {
+                "key": "D",
+                "text": "20"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-58",
+            "clusterId": null
+          },
+          {
+            "startLine": 349,
+            "text": "Việc truyền dữ liệu từ chuột tới máy tính thường theo nguyên tắc nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nối tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Song song"
+              },
+              {
+                "key": "C",
+                "text": "Song công"
+              },
+              {
+                "key": "D",
+                "text": "Bán song công"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-59",
+            "clusterId": null
+          },
+          {
+            "startLine": 355,
+            "text": "I/O Module (Module Vào/Ra) có chức năng chính là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thay thế CPU trong việc xử lý dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Làm trung gian điều khiển thiết bị ngoại vi, đệm dữ liệu và phát hiện lỗi"
+              },
+              {
+                "key": "C",
+                "text": "Tăng tốc độ bộ nhớ RAM"
+              },
+              {
+                "key": "D",
+                "text": "Quản lý lịch biểu CPU"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 361,
+            "text": "Nhược điểm lớn nhất của Programmed I/O (Lập trình I/O) là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Khó lập trình"
+              },
+              {
+                "key": "B",
+                "text": "Không hỗ trợ thiết bị tốc độ cao"
+              },
+              {
+                "key": "C",
+                "text": "CPU phải liên tục chờ thiết bị I/O, lãng phí tài nguyên CPU (CPU-intensive)"
+              },
+              {
+                "key": "D",
+                "text": "Không thể truyền dữ liệu lớn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 367,
+            "text": "DMA (Direct Memory Access) ra đời để giải quyết vấn đề gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tăng tốc độ CPU"
+              },
+              {
+                "key": "B",
+                "text": "Giải phóng CPU khỏi việc kiểm soát từng byte dữ liệu trong quá trình I/O"
+              },
+              {
+                "key": "C",
+                "text": "Tăng dung lượng bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "Kết nối nhiều thiết bị I/O hơn"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-62",
+            "clusterId": null
+          },
+          {
+            "startLine": 373,
+            "text": "Khi sử dụng DMA, dữ liệu được truyền:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Qua CPU rồi mới vào RAM"
+              },
+              {
+                "key": "B",
+                "text": "Trực tiếp giữa thiết bị I/O và RAM dưới sự điều khiển của DMA Controller"
+              },
+              {
+                "key": "C",
+                "text": "Qua Cache rồi mới vào RAM"
+              },
+              {
+                "key": "D",
+                "text": "Qua I/O Channel rồi mới vào CPU"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-63",
+            "clusterId": null
+          },
+          {
+            "startLine": 379,
+            "text": "FSB (Front Side Bus) có chức năng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kết nối CPU với ổ cứng"
+              },
+              {
+                "key": "B",
+                "text": "Kết nối CPU với Chipset Northbridge (và RAM)"
+              },
+              {
+                "key": "C",
+                "text": "Kết nối các thiết bị USB"
+              },
+              {
+                "key": "D",
+                "text": "Kết nối CPU với Card màn hình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 385,
+            "text": "Northbridge (Cầu Bắc) trong Chipset máy tính quản lý:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Các thiết bị I/O chậm như USB, âm thanh"
+              },
+              {
+                "key": "B",
+                "text": "RAM, Card đồ họa (AGP/PCIe) - các thành phần tốc độ cao"
+              },
+              {
+                "key": "C",
+                "text": "Ổ cứng SATA và BIOS"
+              },
+              {
+                "key": "D",
+                "text": "Bàn phím và chuột"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 391,
+            "text": "Southbridge (Cầu Nam) trong Chipset quản lý:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "RAM và Card đồ họa"
+              },
+              {
+                "key": "B",
+                "text": "Kết nối với CPU qua FSB"
+              },
+              {
+                "key": "C",
+                "text": "Các thiết bị I/O chậm hơn: Ổ cứng SATA, USB, Âm thanh, BIOS"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ Cache L2"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 397,
+            "text": "Bus không đồng bộ (Asynchronous Bus) khác với Bus đồng bộ ở:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bus không đồng bộ nhanh hơn luôn luôn"
+              },
+              {
+                "key": "B",
+                "text": "Bus không đồng bộ dùng tín hiệu bắt tay (handshaking), cho phép thiết bị tốc độ khác nhau giao tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Bus không đồng bộ chỉ truyền một hướng"
+              },
+              {
+                "key": "D",
+                "text": "Bus không đồng bộ không cần đường dây điều khiển"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 403,
+            "text": "Mã quét bàn phím có độ dài bao nhiêu bit?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "6 bit"
+              },
+              {
+                "key": "B",
+                "text": "8 bit"
+              },
+              {
+                "key": "C",
+                "text": "16 bit"
+              },
+              {
+                "key": "D",
+                "text": "24 bit"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 409,
+            "text": "Giao tiếp RS-232 là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một giao tiếp song song"
+              },
+              {
+                "key": "B",
+                "text": "Một giao tiếp nối tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Một giao tiếp máy in"
+              },
+              {
+                "key": "D",
+                "text": "Một giao tiếp đĩa cứng"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 415,
+            "text": "Máy in thuộc loại thiết bị ngoại vi nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thiết bị ngoại vi giao tiếp người - máy"
+              },
+              {
+                "key": "B",
+                "text": "Thiết bị ngoại vi giao tiếp máy - máy"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị ngoại vi truyền thông"
+              },
+              {
+                "key": "D",
+                "text": "Cả 3 loại trên"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 421,
+            "text": "Modem thuộc loại thiết bị ngoại vi nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thiết bị ngoại vi giao tiếp người - máy"
+              },
+              {
+                "key": "B",
+                "text": "Thiết bị ngoại vi giao tiếp máy - máy"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị ngoại vi truyền thông"
+              },
+              {
+                "key": "D",
+                "text": "Cả 3 loại trên"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 427,
+            "text": "Các thiết bị theo dõi và kiểm tra thuộc loại thiết bị ngoại vi nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thiết bị ngoại vi giao tiếp người - máy"
+              },
+              {
+                "key": "B",
+                "text": "Thiết bị ngoại vi giao tiếp máy - máy"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị ngoại vi truyền thông"
+              },
+              {
+                "key": "D",
+                "text": "Cả 3 loại trên"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 433,
+            "text": "Hệ thống BUS nào nối CPU với bộ nhớ đệm (cache)?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "BSB"
+              },
+              {
+                "key": "B",
+                "text": "FSB"
+              },
+              {
+                "key": "C",
+                "text": "AGP"
+              },
+              {
+                "key": "D",
+                "text": "PCI"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 439,
+            "text": "Hệ thống BUS nào dành riêng phục vụ card giao tiếp đồ hoạ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "BSB"
+              },
+              {
+                "key": "B",
+                "text": "FSB"
+              },
+              {
+                "key": "C",
+                "text": "AGP"
+              },
+              {
+                "key": "D",
+                "text": "PCI"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 445,
+            "text": "Cơ chế DMA cho phép thực hiện điều gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Truyền dữ liệu trực tiếp giữa bộ nhớ chính và các modul vào/ra"
+              },
+              {
+                "key": "B",
+                "text": "Truyền dữ liệu trực tiếp giữa các thiết bị ngoại vi"
+              },
+              {
+                "key": "C",
+                "text": "Truyền dữ liệu trực tiếp giữa bộ nhớ và các thanh ghi trong bộ vi xử lý"
+              },
+              {
+                "key": "D",
+                "text": "Truyền dữ liệu trực tiếp giữa các thành phần trong hệ thống bộ nhớ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-75",
+            "clusterId": null
+          }
+        ]
+      }
+    }
+  },
+  "result": {
+    "score": 0,
+    "maxScore": 10,
+    "earnedPoints": 0,
+    "totalPoints": 9.9975,
+    "correctCount": 0,
+    "totalCount": 75,
+    "parts": {
+      "mcq": {
+        "correct": 0,
+        "total": 75,
+        "earned": 0,
+        "points": 9.9975
+      }
+    },
+    "tfQuestions": [],
+    "items": [
+      {
+        "id": "mcq-1",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-2",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-3",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-4",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-5",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-6",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-7",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-8",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-9",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-10",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-11",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-12",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-13",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-14",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-15",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-16",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-17",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-18",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-19",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-20",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-21",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-22",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-23",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-24",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-25",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-26",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-27",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-28",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-29",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-30",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-31",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-32",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-33",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-34",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-35",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-36",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-37",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-38",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-39",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-40",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-41",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-42",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-43",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-44",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-45",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-46",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-47",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-48",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-49",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-50",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-51",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-52",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-53",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-54",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-55",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-56",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-57",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-58",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-59",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-60",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-61",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-62",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-63",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-64",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-65",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-66",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-67",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-68",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-69",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-70",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-71",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-72",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-73",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-74",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-75",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": null,
+        "correctAnswer": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "gradedAt": "2026-12-03T23:07:34.670Z",
+  "gradedBy": "auto",
+  "teacherComment": null,
+  "teacherCommentHistory": [],
+  "aiAnalyses": []
+}

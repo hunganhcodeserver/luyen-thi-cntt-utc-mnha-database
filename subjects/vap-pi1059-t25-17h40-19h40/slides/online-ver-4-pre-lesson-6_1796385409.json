@@ -1,0 +1,52 @@
+{
+  "type": "slide",
+  "slideId": "6b12aad2c98ac73ea62fa147",
+  "title": "[Online - Ver 4] Pre - Lesson 6",
+  "slug": "online-ver-4-pre-lesson-6",
+  "subjectSlug": "vap-pi1059-t25-17h40-19h40",
+  "description": "",
+  "parts": [
+    {
+      "path": "subjects/vap-pi1059-t25-17h40-19h40/slides/online-ver-4-pre-lesson-6_1796385409-1.pptx",
+      "enc": 22000620,
+      "plain": 22000000
+    },
+    {
+      "path": "subjects/vap-pi1059-t25-17h40-19h40/slides/online-ver-4-pre-lesson-6_1796385409-2.pptx",
+      "enc": 22000620,
+      "plain": 22000000
+    },
+    {
+      "path": "subjects/vap-pi1059-t25-17h40-19h40/slides/online-ver-4-pre-lesson-6_1796385409-3.pptx",
+      "enc": 22000620,
+      "plain": 22000000
+    },
+    {
+      "path": "subjects/vap-pi1059-t25-17h40-19h40/slides/online-ver-4-pre-lesson-6_1796385409-4.pptx",
+      "enc": 22000620,
+      "plain": 22000000
+    },
+    {
+      "path": "subjects/vap-pi1059-t25-17h40-19h40/slides/online-ver-4-pre-lesson-6_1796385409-5.pptx",
+      "enc": 6767921,
+      "plain": 6767693
+    }
+  ],
+  "fileExt": "pptx",
+  "fileSize": 94767693,
+  "originalName": "[Online - Ver 4] Pre - Lesson 6.pptx",
+  "encrypted": true,
+  "encryption": "aes-256-gcm",
+  "order": 0,
+  "isPublished": true,
+  "visibility": "public",
+  "allowedUserIds": [],
+  "allowedGroupIds": [],
+  "isDeleted": false,
+  "deletedAt": null,
+  "deletedBy": null,
+  "createdBy": "6ab3d694415010bf620349e5",
+  "updatedBy": "6ab3d694415010bf620349e5",
+  "createdAt": "2026-12-04T11:58:10.967Z",
+  "updatedAt": "2026-12-04T11:58:10.967Z"
+}

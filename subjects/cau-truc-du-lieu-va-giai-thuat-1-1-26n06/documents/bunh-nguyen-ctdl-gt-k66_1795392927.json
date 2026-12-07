@@ -1,0 +1,101 @@
+{
+  "type": "document",
+  "documentId": "6b0385a82558d162fd786726",
+  "title": "Bunh Nguyen_CTDL&GT K66",
+  "slug": "bunh-nguyen-ctdl-gt-k66",
+  "subjectSlug": "cau-truc-du-lieu-va-giai-thuat-1-1-26n06",
+  "description": "",
+  "parts": [
+    {
+      "path": "subjects/cau-truc-du-lieu-va-giai-thuat-1-1-26n06/documents/bunh-nguyen-ctdl-gt-k66_1796142824.pdf",
+      "enc": 900398,
+      "plain": 900338
+    }
+  ],
+  "fileExt": "pdf",
+  "fileSize": 2539553,
+  "originalName": "A_LyThuyet_Cau2.pdf",
+  "encrypted": true,
+  "encryption": "aes-256-gcm",
+  "order": 0,
+  "isPublished": true,
+  "visibility": "users",
+  "allowedUserIds": [],
+  "isDeleted": false,
+  "deletedAt": null,
+  "deletedBy": null,
+  "createdBy": "6ab3d694415010bf620349e5",
+  "updatedBy": "6ab3d694415010bf620349e5",
+  "createdAt": "2026-11-23T00:15:36.536Z",
+  "updatedAt": "2026-12-01T16:33:58.247Z",
+  "files": [
+    {
+      "id": "ff79b8c3e",
+      "name": "A_LyThuyet_Cau2.pdf",
+      "ext": "pdf",
+      "size": 900338,
+      "parts": [
+        {
+          "path": "subjects/cau-truc-du-lieu-va-giai-thuat-1-1-26n06/documents/bunh-nguyen-ctdl-gt-k66_1796142824.pdf",
+          "enc": 900398,
+          "plain": 900338
+        }
+      ]
+    },
+    {
+      "id": "fcd93f9c3",
+      "name": "Buoi17_Bai4_Câu4.pdf",
+      "ext": "pdf",
+      "size": 92912,
+      "parts": [
+        {
+          "path": "subjects/cau-truc-du-lieu-va-giai-thuat-1-1-26n06/documents/bunh-nguyen-ctdl-gt-k66_1795860552.pdf",
+          "enc": 92972,
+          "plain": 92912
+        }
+      ]
+    },
+    {
+      "id": "f1ed24f9e",
+      "name": "BunhNguyen_Buoi11-Stack_Stack_C2_watermark.pdf",
+      "ext": "pdf",
+      "size": 120197,
+      "parts": [
+        {
+          "path": "subjects/cau-truc-du-lieu-va-giai-thuat-1-1-26n06/documents/bunh-nguyen-ctdl-gt-k66_1795453448.pdf",
+          "enc": 120257,
+          "plain": 120197
+        }
+      ]
+    },
+    {
+      "id": "f7c02ebf8",
+      "name": "Buoi17_Bai4_Câu4.pdf",
+      "ext": "pdf",
+      "size": 92912,
+      "parts": [
+        {
+          "path": "subjects/cau-truc-du-lieu-va-giai-thuat-1-1-26n06/documents/bunh-nguyen-ctdl-gt-k66_1795392927.pdf",
+          "enc": 92972,
+          "plain": 92912
+        }
+      ]
+    },
+    {
+      "id": "f67bdb1dc",
+      "name": "Bunh Nguyen_BaiTap_DE_THI_1.pdf",
+      "ext": "pdf",
+      "size": 1333194,
+      "parts": [
+        {
+          "path": "subjects/cau-truc-du-lieu-va-giai-thuat-1-1-26n06/documents/bunh-nguyen-ctdl-gt-k66_1795393907.pdf",
+          "enc": 1333254,
+          "plain": 1333194
+        }
+      ]
+    }
+  ],
+  "allowedGroupIds": [
+    "6b0462d04d05372406b42a24"
+  ]
+}
