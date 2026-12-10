@@ -15,9 +15,16 @@
           "originIn": 5493,
           "originOut": 3399,
           "req": 2
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 11914,
+          "originIn": 42678,
+          "originOut": 5296,
+          "req": 5
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "luyen-thi-cntt-utc-mnha": {
       "days": {
@@ -34,9 +41,16 @@
           "originIn": 41714281,
           "originOut": 12250914,
           "req": 462
+        },
+        "2026-12-09": {
+          "in": 2939541,
+          "out": 13293879,
+          "originIn": 165337409,
+          "originOut": 52158864,
+          "req": 1294
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "data-node-4": {
       "days": {
@@ -53,9 +67,16 @@
           "originIn": 2847,
           "originOut": 0,
           "req": 2
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 2083,
+          "originIn": 2849,
+          "originOut": 0,
+          "req": 2
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "data-node-6": {
       "days": {
@@ -72,9 +93,16 @@
           "originIn": 2847,
           "originOut": 0,
           "req": 2
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 2083,
+          "originIn": 2849,
+          "originOut": 0,
+          "req": 2
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "data-node-2": {
       "days": {
@@ -91,9 +119,16 @@
           "originIn": 2847,
           "originOut": 0,
           "req": 2
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 2083,
+          "originIn": 2849,
+          "originOut": 0,
+          "req": 2
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "data-node-8": {
       "days": {
@@ -110,9 +145,16 @@
           "originIn": 2847,
           "originOut": 0,
           "req": 2
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 2083,
+          "originIn": 2849,
+          "originOut": 0,
+          "req": 2
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "data-node-1": {
       "days": {
@@ -129,9 +171,16 @@
           "originIn": 4315012,
           "originOut": 1898292,
           "req": 28
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 3689338,
+          "originIn": 28617462,
+          "originOut": 13123535,
+          "req": 136
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "data-node-5": {
       "days": {
@@ -148,9 +197,16 @@
           "originIn": 2847,
           "originOut": 0,
           "req": 2
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 2083,
+          "originIn": 2849,
+          "originOut": 0,
+          "req": 2
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     },
     "data-node-7": {
       "days": {
@@ -167,14 +223,21 @@
           "originIn": 2847,
           "originOut": 0,
           "req": 2
+        },
+        "2026-12-09": {
+          "in": 0,
+          "out": 2083,
+          "originIn": 2849,
+          "originOut": 0,
+          "req": 2
         }
       },
-      "updatedAt": "2026-12-09T00:07:50.901Z"
+      "updatedAt": "2026-12-10T00:07:50.826Z"
     }
   },
   "v": 2,
   "week": 49,
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-09T00:07:50.901Z"
+  "updatedAt": "2026-12-10T00:07:50.826Z"
 }
