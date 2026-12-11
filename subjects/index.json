@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T03:09:57.421Z",
+  "updatedAt": "2026-12-11T03:10:18.363Z",
   "subjects": [
     {
       "_id": "6ab3df063c59c9d02fe14887",
@@ -341,6 +341,26 @@
       "deletedForever": false,
       "createdAt": "2026-12-11T03:09:57.317Z",
       "updatedAt": "2026-12-11T03:09:57.317Z"
+    },
+    {
+      "_id": "6b1b699a5b4778295b4712ab",
+      "name": "Công nghệ Java-1-2-26(N04)",
+      "code": "IT1.113.3",
+      "slug": "cong-nghe-java-1-2-26n04",
+      "description": "",
+      "order": 0,
+      "githubFolder": null,
+      "promptId": null,
+      "quizPromptId": null,
+      "isPublished": true,
+      "userKey": null,
+      "createdBy": "6ab3d694415010bf620349e5",
+      "updatedBy": "6ab3d694415010bf620349e5",
+      "deletedAt": null,
+      "deletedBy": null,
+      "deletedForever": false,
+      "createdAt": "2026-12-11T03:10:18.238Z",
+      "updatedAt": "2026-12-11T03:10:18.238Z"
     }
   ]
 }
