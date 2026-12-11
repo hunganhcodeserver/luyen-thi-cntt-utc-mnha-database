@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T03:10:18.363Z",
+  "updatedAt": "2026-12-11T03:10:41.653Z",
   "subjects": [
     {
       "_id": "6ab3df063c59c9d02fe14887",
@@ -361,6 +361,26 @@
       "deletedForever": false,
       "createdAt": "2026-12-11T03:10:18.238Z",
       "updatedAt": "2026-12-11T03:10:18.238Z"
+    },
+    {
+      "_id": "6b1b69b15b4778295b4712ac",
+      "name": "Cơ sở dữ liệu-1-2-26(N04)",
+      "code": "IT1.110.3",
+      "slug": "co-so-du-lieu-1-2-26n04",
+      "description": "",
+      "order": 0,
+      "githubFolder": null,
+      "promptId": null,
+      "quizPromptId": null,
+      "isPublished": true,
+      "userKey": null,
+      "createdBy": "6ab3d694415010bf620349e5",
+      "updatedBy": "6ab3d694415010bf620349e5",
+      "deletedAt": null,
+      "deletedBy": null,
+      "deletedForever": false,
+      "createdAt": "2026-12-11T03:10:41.559Z",
+      "updatedAt": "2026-12-11T03:10:41.559Z"
     }
   ]
 }
