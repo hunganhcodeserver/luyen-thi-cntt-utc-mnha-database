@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-17T02:38:45.181Z",
+  "updatedAt": "2026-12-11T03:09:57.421Z",
   "subjects": [
     {
       "_id": "6ab3df063c59c9d02fe14887",
@@ -321,6 +321,26 @@
       "deletedForever": false,
       "createdAt": "2026-11-17T02:38:45.041Z",
       "updatedAt": "2026-11-17T02:38:45.041Z"
+    },
+    {
+      "_id": "6b1b69855b4778295b4712aa",
+      "name": "Phân tích thiết kế thuật toán-1-2-26(N03)",
+      "code": "IT1.111.3",
+      "slug": "phan-tich-thiet-ke-thuat-toan-1-2-26n03",
+      "description": "",
+      "order": 0,
+      "githubFolder": null,
+      "promptId": null,
+      "quizPromptId": null,
+      "isPublished": true,
+      "userKey": null,
+      "createdBy": "6ab3d694415010bf620349e5",
+      "updatedBy": "6ab3d694415010bf620349e5",
+      "deletedAt": null,
+      "deletedBy": null,
+      "deletedForever": false,
+      "createdAt": "2026-12-11T03:09:57.317Z",
+      "updatedAt": "2026-12-11T03:09:57.317Z"
     }
   ]
 }
