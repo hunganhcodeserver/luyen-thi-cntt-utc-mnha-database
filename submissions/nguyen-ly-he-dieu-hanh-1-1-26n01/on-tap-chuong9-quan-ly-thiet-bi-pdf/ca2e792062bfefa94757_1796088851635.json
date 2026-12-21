@@ -1,0 +1,2347 @@
+{
+  "type": "quiz",
+  "submissionId": "6b0e2413ea1cab2b792a915e",
+  "userId": "6ab3d694415010bf620349e5",
+  "lessonId": "6b0a526094c2b1d81221ce5c",
+  "lessonTitle": "Ôn tập Chuong9_Quan_ly_thiet_bi.pdf",
+  "subjectSlug": "nguyen-ly-he-dieu-hanh-1-1-26n01",
+  "lessonSlug": "on-tap-chuong9-quan-ly-thiet-bi-pdf",
+  "submittedAt": "2026-12-01T01:34:11.434Z",
+  "answers": {
+    "mcq-1": [
+      "B"
+    ],
+    "mcq-2": [
+      "B"
+    ],
+    "mcq-3": [
+      "A"
+    ],
+    "mcq-4": [
+      "B"
+    ],
+    "mcq-5": [
+      "C"
+    ],
+    "mcq-6": [
+      "A"
+    ],
+    "mcq-7": [
+      "C"
+    ],
+    "mcq-8": [
+      "C"
+    ],
+    "mcq-9": [
+      "B"
+    ],
+    "mcq-10": [
+      "D"
+    ],
+    "mcq-11": [
+      "D"
+    ],
+    "mcq-12": [
+      "A"
+    ],
+    "mcq-13": [
+      "C"
+    ],
+    "mcq-14": [
+      "A"
+    ],
+    "mcq-15": [
+      "D"
+    ],
+    "mcq-16": [
+      "A"
+    ],
+    "mcq-17": [
+      "D"
+    ],
+    "mcq-18": [
+      "B"
+    ],
+    "mcq-19": [
+      "C"
+    ],
+    "mcq-20": [
+      "A"
+    ],
+    "mcq-21": [
+      "B"
+    ],
+    "mcq-22": [
+      "B"
+    ],
+    "mcq-23": [
+      "A"
+    ],
+    "mcq-24": [
+      "D"
+    ],
+    "mcq-25": [
+      "D"
+    ],
+    "mcq-26": [
+      "D"
+    ],
+    "mcq-27": [
+      "A"
+    ],
+    "mcq-28": [
+      "C"
+    ],
+    "mcq-29": [
+      "C"
+    ],
+    "mcq-30": [
+      "C"
+    ],
+    "mcq-31": [
+      "D"
+    ],
+    "mcq-32": [
+      "A"
+    ],
+    "mcq-33": [
+      "D"
+    ],
+    "mcq-34": [
+      "A"
+    ],
+    "mcq-35": [
+      "B"
+    ],
+    "mcq-36": [
+      "D"
+    ],
+    "mcq-37": [
+      "A"
+    ],
+    "mcq-38": [
+      "B"
+    ],
+    "mcq-39": [
+      "C"
+    ],
+    "mcq-40": [
+      "B"
+    ],
+    "mcq-41": [
+      "B"
+    ],
+    "mcq-42": [
+      "B"
+    ],
+    "mcq-43": [
+      "C"
+    ],
+    "mcq-44": [
+      "A"
+    ],
+    "mcq-45": [
+      "C"
+    ],
+    "mcq-46": [
+      "C"
+    ],
+    "mcq-47": [
+      "B"
+    ],
+    "mcq-48": [
+      "D"
+    ],
+    "mcq-49": [
+      "A"
+    ],
+    "mcq-50": [
+      "A"
+    ]
+  },
+  "quizSnapshot": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.2,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Vì sao hệ điều hành phải quản lý thiết bị vào/ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vì thiết bị vào/ra là phần cứng nên không thể gặp lỗi khi hoạt động"
+              },
+              {
+                "key": "B",
+                "text": "Vì thiết bị khác nhau về lệnh, tốc độ; chậm hơn CPU, dùng chung, có thể lỗi"
+              },
+              {
+                "key": "C",
+                "text": "Vì thiết bị vào/ra nhanh hơn CPU nên cần phải làm chậm bớt lại"
+              },
+              {
+                "key": "D",
+                "text": "Vì mỗi thiết bị vào/ra chỉ được một chương trình duy nhất sử dụng"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Hệ điều hành che giấu khác biệt phần cứng và điều phối các yêu cầu vào/ra.",
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 8,
+            "text": "Theo hình các lớp trong hệ thống vào/ra, lớp nằm ngay giữa \"Trình điều khiển thiết bị\" và \"Thiết bị vật lý\" là:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838147431.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Ứng dụng"
+              },
+              {
+                "key": "B",
+                "text": "Bộ điều khiển thiết bị"
+              },
+              {
+                "key": "C",
+                "text": "Giao diện hệ điều hành"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ đệm của ứng dụng"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Thứ tự từ trên xuống: ứng dụng, giao diện hệ điều hành, trình điều khiển, bộ điều khiển thiết bị, thiết bị vật lý.",
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 16,
+            "text": "Một yêu cầu đọc dữ liệu đi qua các bước nào theo thứ tự?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ứng dụng gọi read → HĐH kiểm tra → driver tạo lệnh → thiết bị thực hiện → ứng dụng nhận dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Driver tạo lệnh → ứng dụng gọi read → HĐH kiểm tra → thiết bị thực hiện → ứng dụng nhận dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Ứng dụng đọc trực tiếp ổ đĩa → thiết bị thực hiện → HĐH kiểm tra → driver tạo lệnh → nhận dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Thiết bị thực hiện → driver tạo lệnh → ứng dụng gọi read → HĐH kiểm tra → ứng dụng nhận dữ liệu"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Hệ điều hành không tự đọc trực tiếp ổ đĩa mà giao việc cho driver và bộ điều khiển.",
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 23,
+            "text": "Bộ điều khiển thiết bị (device controller) là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chương trình phần mềm chạy trong chế độ người dùng và gọi lệnh thiết bị"
+              },
+              {
+                "key": "B",
+                "text": "Mạch điện tử giữa CPU và thiết bị, nhận lệnh, giữ trạng thái, truyền dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Phần cơ khí dùng để quay đĩa hoặc đưa giấy vào máy in của thiết bị"
+              },
+              {
+                "key": "D",
+                "text": "Một thuật toán lập lịch dùng để sắp xếp các yêu cầu truy cập đĩa"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "CPU thường làm việc với bộ điều khiển thay vì điều khiển mọi chi tiết của thiết bị.",
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 30,
+            "text": "Trong ba thanh ghi của bộ điều khiển, thanh ghi nào cho biết thiết bị đang bận, đã xong hoặc gặp lỗi?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thanh ghi điều khiển"
+              },
+              {
+                "key": "B",
+                "text": "Thanh ghi dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Thanh ghi trạng thái"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi địa chỉ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Thanh ghi dữ liệu chứa byte/từ đang gửi hoặc nhận; thanh ghi điều khiển nhận lệnh đọc, ghi, bắt đầu, dừng.",
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 37,
+            "text": "Hạn chế chính của cách thăm dò liên tục (polling) là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU mất thời gian hỏi đi hỏi lại dù thiết bị chưa xong"
+              },
+              {
+                "key": "B",
+                "text": "Cần phải có ngắt phần cứng đặc biệt để thực hiện được"
+              },
+              {
+                "key": "C",
+                "text": "Không thể áp dụng được cho các thiết bị có tốc độ nhanh"
+              },
+              {
+                "key": "D",
+                "text": "Thiết bị không thể hoàn thành được thao tác vào/ra"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Polling đơn giản, phù hợp thiết bị rất nhanh hoặc hệ thống đơn giản ít công việc khác.",
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 44,
+            "text": "Trong cách trao đổi bằng ngắt, sau khi CPU gửi lệnh cho thiết bị thì:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU đứng chờ, không làm gì khác cho tới khi thiết bị thực hiện xong"
+              },
+              {
+                "key": "B",
+                "text": "Thiết bị tự chuyển dữ liệu vào RAM mà không phát tín hiệu nào cho CPU"
+              },
+              {
+                "key": "C",
+                "text": "CPU làm việc khác; khi thiết bị xong, nó phát tín hiệu ngắt cho CPU"
+              },
+              {
+                "key": "D",
+                "text": "CPU liên tục đọc thanh ghi trạng thái để biết thiết bị xong chưa"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Ngắt giúp CPU không phải đứng chờ hoặc kiểm tra liên tục.",
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 51,
+            "text": "Theo hình, thành phần nào tự chuyển cả khối dữ liệu giữa thiết bị và RAM mà CPU không phải xử lý từng byte?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838189159.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ RAM"
+              },
+              {
+                "key": "B",
+                "text": "Bộ xử lý CPU"
+              },
+              {
+                "key": "C",
+                "text": "Bộ điều khiển DMA"
+              },
+              {
+                "key": "D",
+                "text": "Thiết bị ngoại vi"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "CPU chỉ ra lệnh và nhận thông báo; phần truyền dữ liệu chính do DMA đảm nhiệm.",
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 59,
+            "text": "DMA phù hợp nhất với trường hợp nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thiết bị không có bộ điều khiển"
+              },
+              {
+                "key": "B",
+                "text": "Truyền khối dữ liệu lớn với tốc độ cao"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị đơn giản chỉ truyền vài byte"
+              },
+              {
+                "key": "D",
+                "text": "Dữ liệu nhỏ, sự kiện không đều"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "DMA giúp giảm gánh nặng cho CPU khi truyền nhiều dữ liệu.",
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 66,
+            "text": "Với dữ liệu nhỏ và các sự kiện xảy ra không đều, cách trao đổi với thiết bị phù hợp nhất là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chép từng byte bằng tay"
+              },
+              {
+                "key": "B",
+                "text": "DMA"
+              },
+              {
+                "key": "C",
+                "text": "Polling liên tục"
+              },
+              {
+                "key": "D",
+                "text": "Ngắt"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Không có cách nào luôn tốt nhất; hệ điều hành chọn theo loại thiết bị và lượng dữ liệu.",
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 73,
+            "text": "Trong memory-mapped I/O, thanh ghi thiết bị:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không có địa chỉ riêng nên CPU không thể truy cập trực tiếp được"
+              },
+              {
+                "key": "B",
+                "text": "Có không gian địa chỉ riêng và dùng lệnh vào/ra chuyên dụng của CPU"
+              },
+              {
+                "key": "C",
+                "text": "Chỉ truy cập được thông qua bộ điều khiển DMA chứ không qua CPU"
+              },
+              {
+                "key": "D",
+                "text": "Nằm chung không gian địa chỉ với RAM; CPU dùng lệnh đọc/ghi thông thường"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Cổng vào/ra riêng thì thiết bị có không gian địa chỉ riêng và CPU dùng lệnh chuyên dụng.",
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 80,
+            "text": "Sự khác nhau giữa vào/ra đồng bộ và bất đồng bộ là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đồng bộ: gọi trả về khi xong; bất đồng bộ: trả về sớm, kết quả báo sau"
+              },
+              {
+                "key": "B",
+                "text": "Hai khái niệm này giống hệt nhau, chỉ khác nhau ở cách gọi tên của chúng"
+              },
+              {
+                "key": "C",
+                "text": "Đồng bộ dùng cho thiết bị nhanh; bất đồng bộ dùng cho thiết bị chậm"
+              },
+              {
+                "key": "D",
+                "text": "Đồng bộ dùng cơ chế DMA còn bất đồng bộ dùng cơ chế polling"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "\"Đồng bộ\" nói về thời điểm chương trình nhận kết quả, không phải tốc độ của thiết bị.",
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 87,
+            "text": "Khi tiến trình gọi vào/ra kiểu blocking mà chưa có dữ liệu, điều gì xảy ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU bị đứng hoàn toàn và không làm được việc gì cho đến khi có dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Hệ điều hành kết thúc tiến trình đã gọi vào/ra vì chưa có dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Tiến trình chuyển sang trạng thái chờ, CPU chạy tiếp tiến trình khác"
+              },
+              {
+                "key": "D",
+                "text": "Lời gọi trả về ngay lập tức kèm theo một mã lỗi cho tiến trình"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Blocking không có nghĩa là CPU bị đứng; chỉ tiến trình yêu cầu bị chờ.",
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 94,
+            "text": "Bộ đệm (buffer) trong quản lý vào/ra có tác dụng chính là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cân bằng tốc độ thiết bị – ứng dụng, giữ tạm dữ liệu khi bên nhận chưa sẵn sàng"
+              },
+              {
+                "key": "B",
+                "text": "Mã hóa dữ liệu khi truyền giữa thiết bị và ứng dụng để đảm bảo bảo mật"
+              },
+              {
+                "key": "C",
+                "text": "Thay thế hoàn toàn vai trò của trình điều khiển thiết bị trong hệ thống"
+              },
+              {
+                "key": "D",
+                "text": "Tăng tốc độ quay của đĩa để dữ liệu được đọc ra nhanh hơn nhiều lần"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Nhờ bộ đệm, ứng dụng và thiết bị không cần hoạt động đúng cùng tốc độ.",
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 101,
+            "text": "Kỹ thuật hai bộ đệm (double buffering) hoạt động như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dùng chung một vùng luân phiên cho cả thiết bị và chương trình"
+              },
+              {
+                "key": "B",
+                "text": "Dữ liệu được sao chép ra đĩa hai lần để phòng khi mất dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Hai vùng cùng nhận dữ liệu và cùng xử lý đồng thời một khối"
+              },
+              {
+                "key": "D",
+                "text": "Khi một vùng đang được xử lý thì vùng còn lại có thể nhận dữ liệu mới"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Một bộ đệm thì có lúc thiết bị và chương trình phải chờ nhau.",
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 108,
+            "text": "Bộ đệm vòng phù hợp nhất với loại dữ liệu nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dữ liệu cấu hình hệ thống ít khi thay đổi nội dung"
+              },
+              {
+                "key": "B",
+                "text": "Tệp văn bản nhỏ chỉ cần đọc một lần duy nhất"
+              },
+              {
+                "key": "C",
+                "text": "Dữ liệu chỉ cần ghi một lần rồi không dùng lại"
+              },
+              {
+                "key": "D",
+                "text": "Luồng dữ liệu liên tục như âm thanh và mạng"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Nhiều vùng nối thành vòng; cần quản lý chỉ số đọc/ghi.",
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 115,
+            "text": "Điểm khác nhau giữa buffer và cache là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Buffer giữ bản sao để truy cập nhanh; cache giữ dữ liệu tạm trên đường truyền"
+              },
+              {
+                "key": "B",
+                "text": "Cache chỉ được dùng cho bộ xử lý, còn buffer chỉ được dùng cho ổ đĩa"
+              },
+              {
+                "key": "C",
+                "text": "Buffer và cache luôn là hai vùng nhớ vật lý hoàn toàn tách biệt nhau"
+              },
+              {
+                "key": "D",
+                "text": "Buffer giữ dữ liệu tạm trên đường truyền; cache giữ bản sao dùng lại cho lần sau"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Một vùng nhớ có thể vừa là buffer vừa là cache trong một số hệ thống.",
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 122,
+            "text": "Spooling giúp gì cho thiết bị khó chia sẻ như máy in?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cho phép nhiều chương trình cùng điều khiển trực tiếp máy in tại một lúc"
+              },
+              {
+                "key": "B",
+                "text": "Xếp công việc in vào vùng chờ, chương trình gửi xong chạy tiếp, dịch vụ in xử lý sau"
+              },
+              {
+                "key": "C",
+                "text": "Làm cho máy in in nhanh hơn gấp nhiều lần so với tốc độ thiết kế của nó"
+              },
+              {
+                "key": "D",
+                "text": "Mã hóa nội dung cần in để người khác không thể đọc được trên đường truyền"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Spooling biến thiết bị khó chia sẻ thành dịch vụ dùng chung thông qua hàng đợi.",
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 129,
+            "text": "Theo bảng ví dụ ba sinh viên gửi lệnh in, tại thời điểm 10:00:06 (C vừa gửi 6 trang), trạng thái hàng đợi là:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838614503.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "B → C → A"
+              },
+              {
+                "key": "B",
+                "text": "C → B → A"
+              },
+              {
+                "key": "C",
+                "text": "A → B → C"
+              },
+              {
+                "key": "D",
+                "text": "A → C → B"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "A in xong lúc 10:01:10 thì hàng đợi còn B → C; B in xong lúc 10:01:25 thì còn C.",
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 137,
+            "text": "Các bước CPU xử lý một tín hiệu ngắt theo thứ tự là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lưu trạng thái → xác định nguồn ngắt → chạy hàm xử lý → khôi phục và chạy tiếp"
+              },
+              {
+                "key": "B",
+                "text": "Chạy hàm xử lý → lưu trạng thái → khôi phục → xác định nguồn ngắt và chạy tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Khôi phục → lưu trạng thái → chạy hàm xử lý → xác định nguồn ngắt và chạy tiếp"
+              },
+              {
+                "key": "D",
+                "text": "Xác định nguồn ngắt → khôi phục → chạy hàm xử lý → lưu trạng thái và chạy tiếp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Phần xử lý đầu tiên cần ngắn; công việc dài chuyển sang luồng hoặc hàng đợi xử lý sau.",
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 144,
+            "text": "Khi thiết bị gặp lỗi tạm thời (ví dụ nhiễu mạng, thiết bị đang bận), hệ điều hành thường:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bỏ qua và không báo gì"
+              },
+              {
+                "key": "B",
+                "text": "Thử lại nếu an toàn"
+              },
+              {
+                "key": "C",
+                "text": "Dừng toàn bộ hệ thống ngay"
+              },
+              {
+                "key": "D",
+                "text": "Xóa dữ liệu của thiết bị"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Lỗi cần người dùng (hết giấy) thì yêu cầu xử lý; lỗi nghiêm trọng (mất kết nối) thì hủy yêu cầu và báo lỗi.",
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 151,
+            "text": "Bốn mục tiêu của quản lý thiết bị là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bí mật, toàn vẹn, sẵn sàng và nhất quán"
+              },
+              {
+                "key": "B",
+                "text": "Hiệu quả, công bằng, an toàn và dễ sử dụng"
+              },
+              {
+                "key": "C",
+                "text": "Độc quyền, giữ và chờ, không chiếm đoạt, chờ vòng"
+              },
+              {
+                "key": "D",
+                "text": "Nhanh, rẻ, nhỏ và nhẹ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Một chính sách tốt phải cân bằng tốc độ, công bằng và độ tin cậy.",
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 158,
+            "text": "Theo bảng thiết bị trong hình, danh sách tiến trình đang chờ như \"P2 → P5 → P1\" được lưu ở trường nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838592286.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Hàng đợi yêu cầu"
+              },
+              {
+                "key": "B",
+                "text": "Thông số phần cứng"
+              },
+              {
+                "key": "C",
+                "text": "Trạng thái"
+              },
+              {
+                "key": "D",
+                "text": "Driver phụ trách"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Thông số phần cứng lưu địa chỉ thanh ghi, IRQ, kênh DMA (ví dụ IRQ 11).",
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 166,
+            "text": "Vòng đời một yêu cầu thiết bị theo thứ tự là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Xếp hàng → yêu cầu → kiểm tra quyền → thu hồi → cấp thiết bị → thực hiện"
+              },
+              {
+                "key": "B",
+                "text": "Kiểm tra quyền → thực hiện → yêu cầu → xếp hàng → cấp thiết bị → thu hồi"
+              },
+              {
+                "key": "C",
+                "text": "Yêu cầu → cấp thiết bị → kiểm tra quyền → xếp hàng → thực hiện → thu hồi"
+              },
+              {
+                "key": "D",
+                "text": "Yêu cầu → kiểm tra quyền → xếp hàng → cấp thiết bị → thực hiện → thu hồi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Nếu thiết bị bận thì yêu cầu vào hàng đợi; thiết bị rỗi thì chọn yêu cầu tiếp theo theo chính sách.",
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 173,
+            "text": "Với lập lịch thiết bị theo mức ưu tiên, nguy cơ cần phòng tránh là gì, và biện pháp nào được dùng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lỗi trang; giải quyết bằng cách thay trang theo thuật toán FIFO"
+              },
+              {
+                "key": "B",
+                "text": "Phân mảnh ngoài; giải quyết bằng cách kết khối (compaction)"
+              },
+              {
+                "key": "C",
+                "text": "Bế tắc; giải quyết bằng cách thu hồi thiết bị ngay lập tức"
+              },
+              {
+                "key": "D",
+                "text": "Chết đói yêu cầu ưu tiên thấp; tăng dần ưu tiên cho yêu cầu chờ lâu"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Cơ chế tăng dần ưu tiên (aging) giúp mọi yêu cầu cuối cùng cũng được phục vụ.",
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 180,
+            "text": "Địa chỉ khối luận lý LBA khác CHS ở điểm nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hai cách đánh địa chỉ này giống nhau, chỉ khác tên gọi trong tài liệu"
+              },
+              {
+                "key": "B",
+                "text": "LBA mô tả theo trụ–mặt–sector; CHS đánh số các khối liên tiếp 0, 1, 2, ..."
+              },
+              {
+                "key": "C",
+                "text": "LBA chỉ dùng cho băng từ còn CHS chỉ dùng cho đĩa từ truyền thống"
+              },
+              {
+                "key": "D",
+                "text": "LBA đánh số khối liên tiếp 0, 1, 2, ...; CHS gắn với trụ–mặt–sector của đĩa"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "LBA tách giao diện của hệ điều hành khỏi cấu trúc vật lý cụ thể của ổ đĩa.",
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 187,
+            "text": "Thời gian truy cập của đĩa từ gồm những thành phần nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thời gian tìm rãnh, chờ quay, truyền dữ liệu và chờ hàng đợi"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian nạp trang, thay trang và ghi lại trang dirty"
+              },
+              {
+                "key": "C",
+                "text": "Thời gian thăm dò, xử lý ngắt và thực hiện chuyển DMA"
+              },
+              {
+                "key": "D",
+                "text": "Thời gian nén, mã hóa và giải mã dữ liệu đĩa"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Lập lịch đĩa chủ yếu giảm quãng đường tìm rãnh và thời gian chờ trong hàng đợi.",
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 194,
+            "text": "Băng từ phù hợp nhất với mục đích nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Truy cập ngẫu nhiên nhanh cho các cơ sở dữ liệu lớn"
+              },
+              {
+                "key": "B",
+                "text": "Làm bộ nhớ đệm tốc độ cao cho các tiến trình"
+              },
+              {
+                "key": "C",
+                "text": "Sao lưu và lưu trữ dài hạn, truy cập tuần tự"
+              },
+              {
+                "key": "D",
+                "text": "Chạy hệ điều hành và các ứng dụng hằng ngày"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Băng từ có dung lượng lớn, chi phí trên mỗi TB thấp nhưng truy cập ngẫu nhiên chậm.",
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 201,
+            "text": "Cốt lõi của SCSI là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Một mức RAID dùng để tăng độ tin cậy của đĩa"
+              },
+              {
+                "key": "B",
+                "text": "Một thuật toán lập lịch đĩa dùng cho đầu đọc"
+              },
+              {
+                "key": "C",
+                "text": "Tập lệnh cùng mô hình initiator–target–LUN"
+              },
+              {
+                "key": "D",
+                "text": "Một loại đầu cắm vật lý duy nhất cho mọi thiết bị"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "SCSI có thể vận chuyển qua SCSI song song, SAS hoặc iSCSI qua mạng IP.",
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 208,
+            "text": "Thuật toán lập lịch đĩa FCFS có đặc điểm nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Di chuyển như thang máy theo hai chiều qua lại"
+              },
+              {
+                "key": "B",
+                "text": "Chọn yêu cầu có vị trí gần đầu đọc hiện tại nhất"
+              },
+              {
+                "key": "C",
+                "text": "Đơn giản, không thiên vị nhưng di chuyển đầu đọc nhiều"
+              },
+              {
+                "key": "D",
+                "text": "Chỉ phục vụ theo một chiều rồi quay nhanh về đầu đĩa"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Một yêu cầu chậm có thể làm các yêu cầu nhỏ đến sau phải chờ lâu.",
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 215,
+            "text": "Đầu đọc bắt đầu tại rãnh 53, hàng đợi 98, 183, 37, 122, 14, 124, 65, 67 được phục vụ theo thứ tự đến (như hình). Tổng số rãnh đầu đọc di chuyển là:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838300610.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "208"
+              },
+              {
+                "key": "B",
+                "text": "236"
+              },
+              {
+                "key": "C",
+                "text": "382"
+              },
+              {
+                "key": "D",
+                "text": "640"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "|53−98|+|98−183|+|183−37|+|37−122|+|122−14|+|14−124|+|124−65|+|65−67| = 45+85+146+85+108+110+59+2 = 640.",
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 223,
+            "text": "Đầu đọc bắt đầu tại rãnh 53, hàng đợi 98, 183, 37, 122, 14, 124, 65, 67. Theo hình, luôn chọn yêu cầu gần vị trí hiện tại nhất thì tổng số rãnh di chuyển là:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838437677.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "236"
+              },
+              {
+                "key": "B",
+                "text": "322"
+              },
+              {
+                "key": "C",
+                "text": "331"
+              },
+              {
+                "key": "D",
+                "text": "640"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Thứ tự 53 → 65 → 67 → 37 → 14 → 98 → 122 → 124 → 183: 12+2+30+23+84+24+2+59 = 236.",
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 231,
+            "text": "Nhược điểm của SSTF là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Di chuyển đầu đọc nhiều hơn FCFS trong mọi tình huống"
+              },
+              {
+                "key": "B",
+                "text": "Cần biết trước tương lai của hàng đợi yêu cầu đĩa"
+              },
+              {
+                "key": "C",
+                "text": "Không thể áp dụng được cho các đĩa từ có đầu đọc cơ khí"
+              },
+              {
+                "key": "D",
+                "text": "Yêu cầu ở xa có thể phải chờ rất lâu, dẫn tới chết đói"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "SSTF giảm quãng đường nhưng không công bằng với yêu cầu ở xa.",
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 238,
+            "text": "Thuật toán SCAN (thang máy) hoạt động như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đi một hướng phục vụ yêu cầu trên đường, đến cuối phạm vi thì đổi hướng"
+              },
+              {
+                "key": "B",
+                "text": "Phục vụ một chiều rồi quay về đầu đĩa mà không phục vụ yêu cầu nào"
+              },
+              {
+                "key": "C",
+                "text": "Phục vụ các yêu cầu theo đúng thứ tự mà chúng đã đến hàng đợi"
+              },
+              {
+                "key": "D",
+                "text": "Chọn yêu cầu có vị trí gần đầu đọc hiện tại nhất để phục vụ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "SCAN ổn định, giới hạn thời gian chờ tốt hơn SSTF khi tải cao.",
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 245,
+            "text": "Trong hình thuật toán SCAN với đầu đọc bắt đầu tại rãnh 53 đi về phía rãnh nhỏ trước, đầu đọc đổi hướng tại rãnh nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838454013.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Rãnh 14"
+              },
+              {
+                "key": "B",
+                "text": "Rãnh 0"
+              },
+              {
+                "key": "C",
+                "text": "Rãnh 199"
+              },
+              {
+                "key": "D",
+                "text": "Rãnh 37"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "SCAN đi đến cuối phạm vi (rãnh 0) rồi mới đổi hướng sang phía rãnh lớn.",
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 253,
+            "text": "Theo hình thuật toán C-SCAN (đi từ rãnh 53 lên rãnh 199 rồi quay về rãnh 0), nếu tính cả đoạn quay về thì tổng số rãnh di chuyển là:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838456783.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "236"
+              },
+              {
+                "key": "B",
+                "text": "322"
+              },
+              {
+                "key": "C",
+                "text": "331"
+              },
+              {
+                "key": "D",
+                "text": "382"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "53 → 199 là 146; quay về 0 là 199; 0 → 37 là 37; tổng = 382.",
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 261,
+            "text": "Điểm khác nhau giữa LOOK/C-LOOK và SCAN/C-SCAN là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "LOOK/C-LOOK chỉ đi tới yêu cầu xa nhất, không đến mép đĩa nếu không cần"
+              },
+              {
+                "key": "B",
+                "text": "LOOK/C-LOOK đi tới tận mép đĩa trước khi đổi hướng phục vụ yêu cầu"
+              },
+              {
+                "key": "C",
+                "text": "LOOK/C-LOOK phục vụ các yêu cầu theo thứ tự đến trong hàng đợi"
+              },
+              {
+                "key": "D",
+                "text": "LOOK/C-LOOK chỉ có thể được sử dụng cho các ổ SSD thế hệ mới"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "LOOK và C-LOOK giảm quãng đường thừa so với SCAN và C-SCAN.",
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 268,
+            "text": "Vì sao thuật toán lập lịch tối ưu cho HDD không nhất thiết mang lại lợi ích tương tự trên SSD/NVMe?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vì SSD không có hàng đợi để lưu các yêu cầu đang chờ"
+              },
+              {
+                "key": "B",
+                "text": "Vì SSD không có đầu đọc cơ khí, độ trễ ít phụ thuộc vị trí khối"
+              },
+              {
+                "key": "C",
+                "text": "Vì SSD không lưu dữ liệu theo từng khối như ổ đĩa từ"
+              },
+              {
+                "key": "D",
+                "text": "Vì SSD chậm hơn HDD rất nhiều nên không cần lập lịch"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "SSD vẫn cần quản lý hàng đợi, TRIM, wear leveling và garbage collection.",
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 275,
+            "text": "Ba kỹ thuật cơ bản trong RAID là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "FCFS, SCAN và LOOK"
+              },
+              {
+                "key": "B",
+                "text": "Polling, ngắt và DMA"
+              },
+              {
+                "key": "C",
+                "text": "Striping, mirroring và parity"
+              },
+              {
+                "key": "D",
+                "text": "Buffering, caching và spooling"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Chia dải để song song; ghi bản sao; lưu thông tin kiểm tra để khôi phục.",
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 282,
+            "text": "Trong hình RAID 1 (Mirroring), khối dữ liệu A1 được lưu như thế nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838493928.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Chỉ lưu trên Đĩa 1"
+              },
+              {
+                "key": "B",
+                "text": "Được ghi giống nhau trên cả hai đĩa"
+              },
+              {
+                "key": "C",
+                "text": "Được chia đôi, mỗi đĩa giữ một nửa"
+              },
+              {
+                "key": "D",
+                "text": "Lưu trên Đĩa 2 và thông tin kiểm tra trên Đĩa 1"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "RAID 1 chịu hỏng một đĩa trong cặp nhưng dung lượng sử dụng khoảng 50%.",
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 290,
+            "text": "Đặc điểm của RAID 0 là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có một khối parity và chịu được hỏng một đĩa trong mảng"
+              },
+              {
+                "key": "B",
+                "text": "Đọc/ghi song song, dùng hết dung lượng nhưng không chịu lỗi"
+              },
+              {
+                "key": "C",
+                "text": "Có hai khối parity và chịu được hỏng hai đĩa trong mảng"
+              },
+              {
+                "key": "D",
+                "text": "Có bản sao tức thời nên chịu được hỏng một đĩa trong cặp"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Hỏng một đĩa có thể mất cả mảng.",
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 297,
+            "text": "Theo hình RAID 5 với 4 đĩa D1–D4, parity của dải B (P(B)) nằm trên đĩa nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838496356.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "D2"
+              },
+              {
+                "key": "B",
+                "text": "D3"
+              },
+              {
+                "key": "C",
+                "text": "D4"
+              },
+              {
+                "key": "D",
+                "text": "D1"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "P(A) ở D4, P(B) ở D3, P(C) ở D2: parity được phân bố luân phiên.",
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 305,
+            "text": "Mảng RAID 5 gồm 4 đĩa, mỗi đĩa 2 TB. Dung lượng sử dụng là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "2 TB"
+              },
+              {
+                "key": "B",
+                "text": "4 TB"
+              },
+              {
+                "key": "C",
+                "text": "6 TB"
+              },
+              {
+                "key": "D",
+                "text": "8 TB"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Dung lượng RAID 5 = (N − 1) × S = 3 × 2 TB = 6 TB.",
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 312,
+            "text": "Theo hình RAID 10, hai đĩa trong cùng một cặp mirror chứa dữ liệu như thế nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795838531863.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Dữ liệu giống nhau, còn các cặp mirror được striping với nhau"
+              },
+              {
+                "key": "B",
+                "text": "Một đĩa chứa dữ liệu, đĩa còn lại chứa parity của dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Dữ liệu khác nhau hoàn toàn, mỗi đĩa giữ một nửa tệp"
+              },
+              {
+                "key": "D",
+                "text": "Cả hai đĩa chỉ chứa thông tin kiểm tra lỗi, không có dữ liệu"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "RAID 10 kết hợp chịu lỗi của RAID 1 với hiệu năng song song của RAID 0; tối thiểu 4 đĩa, dung lượng dùng khoảng 50%.",
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 320,
+            "text": "Điều nào sau đây RAID KHÔNG bảo vệ được?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Gián đoạn do phải thay ổ và phục hồi dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Hỏng một ổ đĩa vật lý nằm trong mảng RAID"
+              },
+              {
+                "key": "C",
+                "text": "Xóa nhầm, ghi đè dữ liệu và mã độc tống tiền"
+              },
+              {
+                "key": "D",
+                "text": "Nhu cầu duy trì dịch vụ liên tục không gián đoạn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "RAID không thay thế sao lưu; cần kết hợp sao lưu định kỳ, bản sao ngoại tuyến và ở vị trí khác.",
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 327,
+            "text": "Các nhiệm vụ chính của trình điều khiển thiết bị (driver) gồm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lập lịch CPU, quản lý bộ nhớ ảo và quản lý các tiến trình của hệ thống"
+              },
+              {
+                "key": "B",
+                "text": "Biên dịch chương trình ứng dụng sang mã máy và liên kết các thư viện"
+              },
+              {
+                "key": "C",
+                "text": "Khởi tạo, gửi lệnh, nhận kết quả, xử lý ngắt, quản lý hàng đợi/DMA, báo lỗi"
+              },
+              {
+                "key": "D",
+                "text": "Quản lý thư mục, quyền truy cập tệp và cấu trúc của hệ thống tệp tin"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Driver chuyển lỗi phần cứng thành mã lỗi dễ hiểu cho hệ điều hành.",
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 334,
+            "text": "Điểm khác nhau giữa thiết bị khối và thiết bị ký tự là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thiết bị khối: truy cập tuần tự theo byte; thiết bị ký tự: truy cập ngẫu nhiên theo khối"
+              },
+              {
+                "key": "B",
+                "text": "Thiết bị khối: truyền theo khối, thường ngẫu nhiên; ký tự: theo dòng byte, thường tuần tự"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị khối không có cache nên truy cập chậm hơn thiết bị ký tự trong mọi trường hợp"
+              },
+              {
+                "key": "D",
+                "text": "Thiết bị khối truyền theo từng ký tự; thiết bị ký tự truyền theo từng khối dữ liệu"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Card mạng thường có mô hình driver riêng vì làm việc theo gói tin.",
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 341,
+            "text": "So sánh driver chạy trong nhân và ngoài nhân:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hai kiểu này hoàn toàn giống nhau về hiệu năng lẫn độ an toàn của hệ thống"
+              },
+              {
+                "key": "B",
+                "text": "Trong nhân: cách ly tốt, an toàn hơn; ngoài nhân: nhanh hơn do ít chuyển ngữ cảnh"
+              },
+              {
+                "key": "C",
+                "text": "Driver chạy ngoài nhân không có khả năng truy cập trực tiếp vào phần cứng của máy"
+              },
+              {
+                "key": "D",
+                "text": "Trong nhân: nhanh nhưng lỗi có thể sập hệ thống; ngoài nhân: cách ly nhưng tốn giao tiếp"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Lựa chọn phụ thuộc kiến trúc hệ điều hành, yêu cầu hiệu năng và an toàn.",
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 348,
+            "text": "Độc lập thiết bị (device independence) nghĩa là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dùng thao tác chung như open, read, write; driver xử lý chi tiết nên dễ thay phần cứng"
+              },
+              {
+                "key": "B",
+                "text": "Mỗi thiết bị vào/ra chỉ hoạt động được với một chương trình duy nhất đã cài"
+              },
+              {
+                "key": "C",
+                "text": "Thiết bị có thể hoạt động bình thường mà không cần có driver điều khiển nào"
+              },
+              {
+                "key": "D",
+                "text": "Chương trình ghi rõ loại máy in và địa chỉ phần cứng ngay trong mã nguồn"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Đây là mục tiêu quan trọng của lớp vào/ra trong hệ điều hành.",
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 355,
+            "text": "Trong Plug and Play, bước đầu tiên để hệ điều hành tìm driver phù hợp là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hệ điều hành cấp IRQ và địa chỉ rồi mới đọc mã nhận dạng"
+              },
+              {
+                "key": "B",
+                "text": "Người dùng tự gõ đường dẫn driver"
+              },
+              {
+                "key": "C",
+                "text": "Hệ điều hành khởi động lại máy"
+              },
+              {
+                "key": "D",
+                "text": "Thiết bị cung cấp mã nhận dạng để hệ điều hành đọc"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Sau đó: tìm driver phù hợp → cấp IRQ/địa chỉ/DMA → khởi tạo và đưa vào sử dụng; nếu không có driver chính xác có thể dùng driver chung.",
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          }
+        ]
+      }
+    }
+  },
+  "result": {
+    "score": 9.6,
+    "maxScore": 10,
+    "earnedPoints": 9.6,
+    "totalPoints": 10,
+    "correctCount": 48,
+    "totalCount": 50,
+    "parts": {
+      "mcq": {
+        "correct": 48,
+        "total": 50,
+        "earned": 9.6,
+        "points": 10
+      }
+    },
+    "tfQuestions": [],
+    "items": [
+      {
+        "id": "mcq-1",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-2",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-3",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-4",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-5",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-6",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-7",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-8",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-9",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-10",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-11",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-12",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-13",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-14",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-15",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-16",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-17",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-18",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-19",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-20",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-21",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-22",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-23",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-24",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-25",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-26",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-27",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-28",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-29",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-30",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-31",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-32",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-33",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-34",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-35",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-36",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-37",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-38",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-39",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-40",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-41",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-42",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-43",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-44",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-45",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-46",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-47",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-48",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-49",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-50",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      }
+    ]
+  },
+  "gradedAt": "2026-12-01T01:34:11.434Z",
+  "gradedBy": "auto",
+  "teacherComment": null,
+  "teacherCommentHistory": [],
+  "aiAnalyses": []
+}

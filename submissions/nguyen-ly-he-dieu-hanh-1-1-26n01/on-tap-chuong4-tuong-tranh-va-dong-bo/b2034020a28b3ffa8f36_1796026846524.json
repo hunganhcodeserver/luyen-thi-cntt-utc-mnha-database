@@ -1,0 +1,2371 @@
+{
+  "type": "quiz",
+  "submissionId": "6b0d31deaad21b6fef80927c",
+  "userId": "6ad95d7496d728c11983c369",
+  "lessonId": "ac3c83285dc81ae525f00665",
+  "lessonTitle": "Ôn tập Chuong4_Tuong_tranh_va_dong_bo",
+  "subjectSlug": "nguyen-ly-he-dieu-hanh-1-1-26n01",
+  "lessonSlug": "on-tap-chuong4-tuong-tranh-va-dong-bo",
+  "submittedAt": "2026-11-30T08:20:46.276Z",
+  "answers": {
+    "mcq-1": [
+      "B"
+    ],
+    "mcq-2": [
+      "C"
+    ],
+    "mcq-3": [
+      "C"
+    ],
+    "mcq-4": [
+      "B"
+    ],
+    "mcq-5": [
+      "C"
+    ],
+    "mcq-6": [
+      "C"
+    ],
+    "mcq-7": [
+      "B"
+    ],
+    "mcq-8": [
+      "C"
+    ],
+    "mcq-9": [
+      "A"
+    ],
+    "mcq-10": [
+      "C"
+    ],
+    "mcq-11": [
+      "A"
+    ],
+    "mcq-12": [
+      "A"
+    ],
+    "mcq-13": [
+      "C"
+    ],
+    "mcq-14": [
+      "A"
+    ],
+    "mcq-15": [
+      "C"
+    ],
+    "mcq-16": [
+      "A"
+    ],
+    "mcq-17": [
+      "B"
+    ],
+    "mcq-18": [
+      "C"
+    ],
+    "mcq-19": [
+      "B"
+    ],
+    "mcq-20": [
+      "B"
+    ],
+    "mcq-21": [
+      "A"
+    ],
+    "mcq-22": [
+      "B"
+    ],
+    "mcq-23": [
+      "A"
+    ],
+    "mcq-24": [
+      "D"
+    ],
+    "mcq-25": [
+      "C"
+    ],
+    "mcq-26": [
+      "B"
+    ],
+    "mcq-27": [
+      "C"
+    ],
+    "mcq-28": [
+      "B"
+    ],
+    "mcq-29": [
+      "C"
+    ],
+    "mcq-30": [
+      "A"
+    ],
+    "mcq-31": [
+      "C"
+    ],
+    "mcq-32": [
+      "A"
+    ],
+    "mcq-33": [
+      "B"
+    ],
+    "mcq-34": [
+      "B"
+    ],
+    "mcq-35": [
+      "A"
+    ],
+    "mcq-36": [
+      "B"
+    ],
+    "mcq-37": [
+      "A"
+    ],
+    "mcq-38": [
+      "B"
+    ],
+    "mcq-39": [
+      "C"
+    ],
+    "mcq-40": [
+      "B"
+    ],
+    "mcq-41": [
+      "B"
+    ],
+    "mcq-42": [
+      "A"
+    ],
+    "mcq-43": [
+      "B"
+    ],
+    "mcq-44": [
+      "B"
+    ],
+    "mcq-45": [
+      "C"
+    ],
+    "mcq-46": [
+      "B"
+    ],
+    "mcq-47": [
+      "D"
+    ],
+    "mcq-48": [
+      "B"
+    ],
+    "mcq-49": [
+      "B"
+    ],
+    "mcq-50": [
+      "D"
+    ]
+  },
+  "quizSnapshot": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.2,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Hình minh hoạ một CPU luân phiên chạy các công việc P1, P2, P1, P3, P2 theo thời gian. Tương tranh (concurrency) được hiểu đúng nhất là gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922466436.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhiều CPU cùng xử lý nhiều công việc thật sự đồng thời tại một thời điểm"
+              },
+              {
+                "key": "B",
+                "text": "Một CPU chuyển đổi qua lại giữa các công việc nên tạo cảm giác chạy cùng lúc"
+              },
+              {
+                "key": "C",
+                "text": "Một công việc được tách thành nhiều phần và các phần chạy hoàn toàn độc lập"
+              },
+              {
+                "key": "D",
+                "text": "Mỗi công việc được hệ điều hành gán cho một CPU riêng để chạy cùng lúc"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 8,
+            "text": "Hình minh hoạ hai công việc P1 và P2 được xử lý trên hai CPU khác nhau. Song song (parallelism) khác tương tranh ở điểm nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922460349.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Song song chỉ có thể xảy ra trên hệ thống chỉ có một CPU duy nhất"
+              },
+              {
+                "key": "B",
+                "text": "Song song là cách chạy bắt buộc các công việc không được dùng chung dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Song song là nhiều CPU hoặc nhiều lõi thực sự thực hiện công việc cùng lúc"
+              },
+              {
+                "key": "D",
+                "text": "Song song là cách chạy không cần hệ điều hành điều phối các công việc"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 15,
+            "text": "Điều kiện tranh chấp (race condition) là tình huống nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kết quả cuối cùng phụ thuộc vào thứ tự chạy xen kẽ của các tiến trình"
+              },
+              {
+                "key": "B",
+                "text": "Hai tiến trình chờ nhau giải phóng tài nguyên và cùng bị treo vô thời hạn"
+              },
+              {
+                "key": "C",
+                "text": "Một tiến trình không được CPU cấp thời gian chạy trong một thời gian dài"
+              },
+              {
+                "key": "D",
+                "text": "Hai tiến trình truy cập hai biến độc lập nên không ảnh hưởng lẫn nhau"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 21,
+            "text": "Giả sử count ban đầu bằng 5 và hai tiến trình A, B cùng thực hiện count = count + 1 mà không đồng bộ. Hình cho thấy diễn biến xen kẽ đến bước 4. Nếu tiếp theo cả hai tiến trình lần lượt ghi kết quả đã tính vào bộ nhớ thì giá trị cuối cùng của count là bao nhiêu?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922492025.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "5"
+              },
+              {
+                "key": "B",
+                "text": "6"
+              },
+              {
+                "key": "C",
+                "text": "7"
+              },
+              {
+                "key": "D",
+                "text": "8"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Cả hai cùng đọc 5, cùng tính 6 rồi cùng ghi 6 nên một lần cập nhật bị mất.",
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 29,
+            "text": "Ở mức CPU, lệnh count = count + 1 thường được thực hiện qua bao nhiêu bước chính?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1 bước: thực hiện trực tiếp trên bộ nhớ trong một lệnh duy nhất"
+              },
+              {
+                "key": "B",
+                "text": "2 bước: đọc giá trị từ bộ nhớ rồi ghi giá trị mới trở lại bộ nhớ"
+              },
+              {
+                "key": "C",
+                "text": "3 bước: đọc từ bộ nhớ, tăng trong thanh ghi, ghi lại bộ nhớ"
+              },
+              {
+                "key": "D",
+                "text": "5 bước: nạp lệnh, giải mã, đọc, tính toán rồi ghi kết quả vào bộ nhớ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 35,
+            "text": "Hình mô tả hai tiến trình A và B cùng muốn vào một vùng mã để truy cập dữ liệu dùng chung. Vùng tới hạn (critical section) là gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922523678.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Đoạn mã có truy cập hoặc làm thay đổi tài nguyên dùng chung"
+              },
+              {
+                "key": "B",
+                "text": "Đoạn mã chỉ chứa các lệnh nhập/xuất dữ liệu với thiết bị ngoại vi"
+              },
+              {
+                "key": "C",
+                "text": "Vùng nhớ được hệ điều hành bảo vệ, không tiến trình nào được truy cập"
+              },
+              {
+                "key": "D",
+                "text": "Phần mã có thời gian thực thi lâu nhất trong toàn bộ chương trình"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 42,
+            "text": "Thứ tự bốn phần liên quan của một tiến trình là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vùng tới hạn → Vùng vào → Vùng ra → Phần còn lại"
+              },
+              {
+                "key": "B",
+                "text": "Vùng vào → Vùng tới hạn → Vùng ra → Phần còn lại"
+              },
+              {
+                "key": "C",
+                "text": "Phần còn lại → Vùng ra → Vùng tới hạn → Vùng vào"
+              },
+              {
+                "key": "D",
+                "text": "Vùng vào → Vùng ra → Vùng tới hạn → Phần còn lại"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 48,
+            "text": "Việc đồng bộ chủ yếu tập trung vào phần nào của tiến trình?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Phần còn lại, nơi tiến trình thực hiện các tính toán riêng"
+              },
+              {
+                "key": "B",
+                "text": "Vùng tới hạn, nơi tiến trình thao tác trực tiếp lên dữ liệu chung"
+              },
+              {
+                "key": "C",
+                "text": "Vùng vào và vùng ra, nơi tiến trình xin và trả quyền truy cập"
+              },
+              {
+                "key": "D",
+                "text": "Toàn bộ mã chương trình từ lệnh đầu tiên đến lệnh cuối cùng"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 54,
+            "text": "Ba yêu cầu của một giải pháp đúng cho bài toán vùng tới hạn là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mutual exclusion, progress, bounded waiting"
+              },
+              {
+                "key": "B",
+                "text": "Mutual exclusion, deadlock, starvation"
+              },
+              {
+                "key": "C",
+                "text": "Progress, priority, fairness"
+              },
+              {
+                "key": "D",
+                "text": "Bounded waiting, throughput, latency"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 60,
+            "text": "Yêu cầu \"Không cản trở vô lý\" (progress) có nghĩa là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Không có hai tiến trình nào cùng nằm trong vùng tới hạn một lúc"
+              },
+              {
+                "key": "B",
+                "text": "Mỗi tiến trình được vào vùng tới hạn sau một số lần chờ hữu hạn"
+              },
+              {
+                "key": "C",
+                "text": "Khi vùng tới hạn đang trống, tiến trình có nhu cầu phải có cơ hội vào"
+              },
+              {
+                "key": "D",
+                "text": "Tiến trình có độ ưu tiên cao hơn sẽ được vào vùng tới hạn trước"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 66,
+            "text": "Yêu cầu \"Không chờ mãi\" (bounded waiting) có nghĩa là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mỗi tiến trình được vào vùng tới hạn sau một số lần chờ hữu hạn"
+              },
+              {
+                "key": "B",
+                "text": "Tiến trình có nhu cầu vào vùng tới hạn sẽ được vào ngay lập tức"
+              },
+              {
+                "key": "C",
+                "text": "Tại mỗi thời điểm chỉ một tiến trình được ở trong vùng tới hạn"
+              },
+              {
+                "key": "D",
+                "text": "Thời gian ở trong vùng tới hạn của mỗi tiến trình phải rất ngắn"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 72,
+            "text": "Hình cho thấy giải pháp luân phiên nghiêm ngặt dùng biến turn cho hai tiến trình P0 và P1. Giải pháp này vi phạm yêu cầu nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922619139.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Yêu cầu độc quyền truy xuất (mutual exclusion)"
+              },
+              {
+                "key": "B",
+                "text": "Yêu cầu không cản trở vô lý (progress)"
+              },
+              {
+                "key": "C",
+                "text": "Cả ba yêu cầu của giải pháp vùng tới hạn"
+              },
+              {
+                "key": "D",
+                "text": "Không vi phạm yêu cầu nào trong ba yêu cầu"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "P0 phải chờ P1 dù vùng tới hạn đang trống và P1 chưa cần vào.",
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 80,
+            "text": "Giải pháp Peterson cho hai tiến trình sử dụng những biến điều khiển nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chỉ dùng một biến turn để xác định tiến trình được vào"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ dùng mảng flag[] để thể hiện nhu cầu vào của mỗi tiến trình"
+              },
+              {
+                "key": "C",
+                "text": "Dùng mảng flag[] kết hợp với biến turn để điều phối hai tiến trình"
+              },
+              {
+                "key": "D",
+                "text": "Dùng mảng number[] kết hợp với biến turn để điều phối hai tiến trình"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 86,
+            "text": "Cho mã giả Peterson của tiến trình i như hình (tiến trình còn lại là j), trong đó điều kiện của vòng while bị ẩn. Trong Peterson, tiến trình i phải chờ khi nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922654885.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "flag[i] == false và turn == i"
+              },
+              {
+                "key": "B",
+                "text": "flag[j] == true và turn == j"
+              },
+              {
+                "key": "C",
+                "text": "flag[j] == false và turn == i"
+              },
+              {
+                "key": "D",
+                "text": "flag[i] == true và turn == i"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 93,
+            "text": "Cho mã giả Peterson của tiến trình i như hình, trong đó lệnh sau vùng tới hạn bị ẩn. Khi ra khỏi vùng tới hạn, tiến trình i thực hiện hành động nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922681547.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Đặt turn = i để giành lại quyền ưu tiên"
+              },
+              {
+                "key": "B",
+                "text": "Đặt flag[j] = true để báo tiến trình j được vào"
+              },
+              {
+                "key": "C",
+                "text": "Đặt flag[i] = false để báo tiến trình i đã xong"
+              },
+              {
+                "key": "D",
+                "text": "Không thực hiện lệnh nào vì vòng chờ tự xử lý"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 100,
+            "text": "Phát biểu nào về giải pháp Peterson là ĐÚNG?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Áp dụng cho hai tiến trình và giả định các thao tác đọc/ghi biến là nguyên tử"
+              },
+              {
+                "key": "B",
+                "text": "Áp dụng trực tiếp được cho n tiến trình bất kỳ mà không cần chỉnh sửa"
+              },
+              {
+                "key": "C",
+                "text": "Không có hiện tượng chờ bận vì tiến trình bị chặn lại ở hàng đợi"
+              },
+              {
+                "key": "D",
+                "text": "Cho phép cả hai tiến trình cùng vượt qua vòng chờ khi flag đều true"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 107,
+            "text": "Tiến trình nào được vào vùng tới hạn đầu tiên?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922906017.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "P0"
+              },
+              {
+                "key": "B",
+                "text": "P1"
+              },
+              {
+                "key": "C",
+                "text": "P2"
+              },
+              {
+                "key": "D",
+                "text": "P3"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 114,
+            "text": "Tiến trình nào được vào vùng tới hạn cuối cùng?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922810670.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "P0"
+              },
+              {
+                "key": "B",
+                "text": "P1"
+              },
+              {
+                "key": "C",
+                "text": "P2"
+              },
+              {
+                "key": "D",
+                "text": "P3"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 121,
+            "text": "Vì sao cần hỗ trợ từ phần cứng cho đồng bộ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vì các giải pháp phần mềm không thể đảm bảo độc quyền truy xuất"
+              },
+              {
+                "key": "B",
+                "text": "Vì thao tác đọc/ghi biến điều khiển có thể bị xen kẽ, mã phần mềm phức tạp"
+              },
+              {
+                "key": "C",
+                "text": "Vì phần cứng giúp tăng tốc độ thực thi của mọi chương trình đang chạy"
+              },
+              {
+                "key": "D",
+                "text": "Vì hệ điều hành không có khái niệm tiến trình để quản lý đồng bộ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 127,
+            "text": "Lệnh Test-and-Set trả về giá trị nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Giá trị mới của khóa, và giá trị này luôn là true sau khi gọi"
+              },
+              {
+                "key": "B",
+                "text": "Giá trị cũ của khóa, đồng thời đặt khóa thành true trong một thao tác"
+              },
+              {
+                "key": "C",
+                "text": "Số lượng tiến trình đang chờ để vào vùng tới hạn tại thời điểm gọi"
+              },
+              {
+                "key": "D",
+                "text": "Địa chỉ ô nhớ của khóa mà lệnh vừa được thực hiện trên đó"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 133,
+            "text": "Quan sát mã lệnh TestAndSet và cách dùng trong hình. Khi dùng while (TestAndSet(&lock)) { } với lock = false ban đầu, điều gì xảy ra với tiến trình đầu tiên gọi lệnh?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922928496.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhận old = false nên thoát vòng lặp và được vào vùng tới hạn"
+              },
+              {
+                "key": "B",
+                "text": "Nhận old = true nên phải ở lại vòng lặp chờ đến khi khóa mở"
+              },
+              {
+                "key": "C",
+                "text": "Bị chặn vĩnh viễn vì giá trị khóa chưa được đặt lại bởi ai"
+              },
+              {
+                "key": "D",
+                "text": "Làm giá trị của lock trở về false rồi tiếp tục vòng lặp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 140,
+            "text": "Lệnh Compare-and-Swap (CAS) hoạt động thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ghi giá trị mới vào địa chỉ bất kể giá trị hiện tại là gì"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ ghi giá trị mới nếu giá trị hiện tại bằng giá trị mong đợi"
+              },
+              {
+                "key": "C",
+                "text": "Chỉ đọc giá trị tại địa chỉ mà không thực hiện thao tác ghi nào"
+              },
+              {
+                "key": "D",
+                "text": "Hoán đổi giá trị biến của hai tiến trình đang cùng truy cập"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 146,
+            "text": "Hình mô tả cách bảo vệ vùng tới hạn bằng tắt ngắt. Hạn chế của việc tắt ngắt để bảo vệ vùng tới hạn trên hệ nhiều CPU là gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922943960.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Tắt ngắt ở một CPU không ngăn được các CPU khác truy cập dữ liệu chung"
+              },
+              {
+                "key": "B",
+                "text": "Tắt ngắt làm tăng số lượng CPU cần thiết để chạy các tiến trình"
+              },
+              {
+                "key": "C",
+                "text": "Tắt ngắt khiến dữ liệu lưu trong bộ nhớ chính bị mất đi"
+              },
+              {
+                "key": "D",
+                "text": "Tắt ngắt chỉ áp dụng được cho các tiến trình có độ ưu tiên thấp"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 153,
+            "text": "Spinlock phù hợp nhất trong trường hợp nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vùng tới hạn kéo dài trong nhiều giây liên tục"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian giữ khóa rất ngắn, chỉ vài chu kỳ lệnh"
+              },
+              {
+                "key": "C",
+                "text": "Tiến trình phải chờ thiết bị vào/ra có tốc độ chậm"
+              },
+              {
+                "key": "D",
+                "text": "Số lượng tiến trình lớn và mỗi tiến trình chờ rất lâu"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 159,
+            "text": "Hình mô tả tiến trình P0 đang giữ khóa, còn P1 liên tục kiểm tra khóa bằng vòng lặp while (lock) { kiểm tra lại }. Nhược điểm chính của spinlock là gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795922959958.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Không đảm bảo được độc quyền truy xuất vùng tới hạn"
+              },
+              {
+                "key": "B",
+                "text": "Cần chuyển trạng thái tiến trình liên tục trong lúc chờ"
+              },
+              {
+                "key": "C",
+                "text": "Tốn thời gian CPU trong lúc tiến trình đang chờ khóa"
+              },
+              {
+                "key": "D",
+                "text": "Chỉ có thể chạy được trên hệ thống chỉ có một CPU"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 166,
+            "text": "Quy tắc dễ nhớ khi chọn giữa chờ bận và chờ ngủ là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chờ rất ngắn thì block (chờ ngủ); chờ lâu thì spin (chờ bận)"
+              },
+              {
+                "key": "B",
+                "text": "Chờ rất ngắn thì spin (chờ bận); chờ có thể lâu thì block (chờ ngủ)"
+              },
+              {
+                "key": "C",
+                "text": "Dùng spin cho mọi trường hợp để tránh chi phí chuyển ngữ cảnh"
+              },
+              {
+                "key": "D",
+                "text": "Dùng block cho mọi trường hợp để tiết kiệm thời gian CPU"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 172,
+            "text": "Hình mô tả ba tiến trình P0, P1, P2 cùng gọi lock() để xin vào vùng tới hạn qua một mutex. Mẫu sử dụng đúng của mutex là gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923042980.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "unlock() → thao tác dữ liệu chung → lock()"
+              },
+              {
+                "key": "B",
+                "text": "lock() → lock() → thao tác dữ liệu chung"
+              },
+              {
+                "key": "C",
+                "text": "lock() → thao tác dữ liệu chung → unlock()"
+              },
+              {
+                "key": "D",
+                "text": "thao tác dữ liệu chung → lock() → unlock()"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 179,
+            "text": "Semaphore chỉ được thay đổi thông qua hai thao tác nguyên tử nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "read và write"
+              },
+              {
+                "key": "B",
+                "text": "wait và signal"
+              },
+              {
+                "key": "C",
+                "text": "lock và open"
+              },
+              {
+                "key": "D",
+                "text": "push và pop"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 185,
+            "text": "Khi một tiến trình gọi wait(S) mà S = 0 thì điều gì xảy ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tiến trình được vào ngay, S giảm xuống -1 rồi tự trở về 0"
+              },
+              {
+                "key": "B",
+                "text": "Tiến trình bị hệ điều hành hủy bỏ vì không còn tài nguyên"
+              },
+              {
+                "key": "C",
+                "text": "Tiến trình bị chặn và được đưa vào hàng đợi của semaphore"
+              },
+              {
+                "key": "D",
+                "text": "Giá trị S được đặt lại bằng 1 rồi tiến trình tiếp tục chạy"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 191,
+            "text": "Semaphore nhị phân có giá trị trong khoảng nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chỉ nhận giá trị 0 hoặc 1"
+              },
+              {
+                "key": "B",
+                "text": "Nhận giá trị từ 0 đến N tùy ý"
+              },
+              {
+                "key": "C",
+                "text": "Chỉ nhận các giá trị là số âm"
+              },
+              {
+                "key": "D",
+                "text": "Nhận mọi giá trị từ 1 trở lên"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 199,
+            "text": "Sau khi hai tiến trình gọi wait(S) (chưa có signal), giá trị của S là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0"
+              },
+              {
+                "key": "B",
+                "text": "1"
+              },
+              {
+                "key": "C",
+                "text": "2"
+              },
+              {
+                "key": "D",
+                "text": "3"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": "mcq-c2"
+          },
+          {
+            "startLine": 205,
+            "text": "Nếu bốn tiến trình lần lượt gọi wait(S) mà chưa có signal(S), có bao nhiêu tiến trình phải chờ?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0"
+              },
+              {
+                "key": "B",
+                "text": "1"
+              },
+              {
+                "key": "C",
+                "text": "2"
+              },
+              {
+                "key": "D",
+                "text": "4"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Ba tiến trình đầu lấy được máy in (S giảm về 0), tiến trình thứ tư phải chờ.",
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": "mcq-c2"
+          },
+          {
+            "startLine": 212,
+            "text": "Vì sao wait() và signal() phải là các thao tác nguyên tử?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Để các thao tác chạy nhanh hơn trên mọi hệ thống"
+              },
+              {
+                "key": "B",
+                "text": "Để không tiến trình khác chen vào giữa lúc đang cập nhật S"
+              },
+              {
+                "key": "C",
+                "text": "Để tránh việc phải sử dụng bộ nhớ cho giá trị S"
+              },
+              {
+                "key": "D",
+                "text": "Để tiến trình gọi wait() không phải chờ đợi gì cả"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 218,
+            "text": "Cho mã giả bảo vệ biến count bằng semaphore nhị phân như hình (giá trị khởi tạo của mutex bị ẩn). Giá trị khởi tạo đúng là bao nhiêu?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923095710.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "0"
+              },
+              {
+                "key": "B",
+                "text": "1"
+              },
+              {
+                "key": "C",
+                "text": "2"
+              },
+              {
+                "key": "D",
+                "text": "-1"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 225,
+            "text": "Theo nguyên tắc dùng semaphore/mutex, signal() (hoặc unlock) nên được đặt ở đâu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chỉ đặt ở đường thoát bình thường của vùng tới hạn"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ đặt khi toàn bộ chương trình đã kết thúc"
+              },
+              {
+                "key": "C",
+                "text": "Đặt ở mọi đường ra khỏi vùng tới hạn, kể cả khi có lỗi"
+              },
+              {
+                "key": "D",
+                "text": "Đặt trước khi gọi wait() để chuẩn bị cho lần vào sau"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 231,
+            "text": "Hình mô tả một monitor chứa dữ liệu dùng chung và các hàm thao tác, được hai luồng P0 và P1 gọi. Đặc điểm cốt lõi của monitor là gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923151435.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Cho phép nhiều luồng cùng thực hiện bên trong monitor một lúc"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ một luồng được thực hiện bên trong monitor tại một thời điểm"
+              },
+              {
+                "key": "C",
+                "text": "Monitor không chứa dữ liệu dùng chung giữa các luồng"
+              },
+              {
+                "key": "D",
+                "text": "Monitor chỉ dùng để trao đổi dữ liệu giữa các máy khác nhau"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 238,
+            "text": "wait trên biến điều kiện (condition variable) khác wait trên semaphore ở điểm nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dùng để chờ một điều kiện logic cụ thể bên trong monitor"
+              },
+              {
+                "key": "B",
+                "text": "Không chặn tiến trình gọi mà cho tiếp tục chạy ngay lập tức"
+              },
+              {
+                "key": "C",
+                "text": "Chỉ có thể sử dụng kết hợp với spinlock để chờ bận"
+              },
+              {
+                "key": "D",
+                "text": "Không cho phép đánh thức các tiến trình đang chờ khác"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 244,
+            "text": "Hình mô tả hai tiến trình trao đổi thông tin qua hàng đợi thông điệp bằng send/receive. Ưu điểm của truyền thông điệp (message passing) là gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923180676.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Không tốn chi phí sao chép dữ liệu khi trao đổi giữa các tiến trình"
+              },
+              {
+                "key": "B",
+                "text": "Giảm chia sẻ dữ liệu trực tiếp, phù hợp với tiến trình ở các máy khác nhau"
+              },
+              {
+                "key": "C",
+                "text": "Tốc độ thực thi nhanh hơn mutex trong mọi tình huống sử dụng"
+              },
+              {
+                "key": "D",
+                "text": "Không cần dùng hàng đợi để lưu giữ các thông điệp đang chờ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 251,
+            "text": "Để quản lý N tài nguyên giống nhau, công cụ phù hợp nhất là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mutex (khóa loại trừ tương hỗ)"
+              },
+              {
+                "key": "B",
+                "text": "Spinlock (khóa quay chờ bận)"
+              },
+              {
+                "key": "C",
+                "text": "Semaphore đếm (counting semaphore)"
+              },
+              {
+                "key": "D",
+                "text": "Barrier (rào chắn đồng bộ)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 257,
+            "text": "Quan sát hình mô tả bài toán Producer – Consumer với buffer có giới hạn. Khi nào Producer phải chờ?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923270220.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Khi buffer rỗng và không còn dữ liệu nào để lấy ra"
+              },
+              {
+                "key": "B",
+                "text": "Khi buffer đầy và không còn ô trống để đặt dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Khi Consumer đang ở trạng thái ngủ chờ dữ liệu"
+              },
+              {
+                "key": "D",
+                "text": "Khi giá trị của mutex đang bằng 0"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 264,
+            "text": "Quan sát mã Producer và Consumer dùng semaphore trong hình (buffer có N ô, mutex = 1). Trong giải pháp này, empty và full được khởi tạo thế nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923296565.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "empty = 0, full = N"
+              },
+              {
+                "key": "B",
+                "text": "empty = N, full = 0"
+              },
+              {
+                "key": "C",
+                "text": "empty = 1, full = 1"
+              },
+              {
+                "key": "D",
+                "text": "empty = N, full = N"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 271,
+            "text": "Quan sát mã Producer và Consumer trong hình. Vì sao thứ tự các lệnh wait trong Producer – Consumer rất quan trọng?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923309849.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Vì đảo thứ tự (wait(mutex) trước wait(empty)/wait(full)) có thể gây khóa chéo"
+              },
+              {
+                "key": "B",
+                "text": "Vì thứ tự các lệnh wait quyết định kích thước của buffer"
+              },
+              {
+                "key": "C",
+                "text": "Vì wait(mutex) bắt buộc phải được đặt sau lệnh signal"
+              },
+              {
+                "key": "D",
+                "text": "Vì thứ tự các lệnh wait không ảnh hưởng đến tính đúng đắn"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 278,
+            "text": "Hình mô tả bài toán Readers – Writers trên một cơ sở dữ liệu dùng chung. Phát biểu nào là ĐÚNG?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923434201.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Tại mỗi thời điểm chỉ một reader được phép đọc dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Nhiều reader được đọc cùng lúc, còn writer phải truy cập độc quyền"
+              },
+              {
+                "key": "C",
+                "text": "Writer được phép ghi đồng thời với các reader đang đọc"
+              },
+              {
+                "key": "D",
+                "text": "Hai writer được phép cùng ghi vào cơ sở dữ liệu một lúc"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 285,
+            "text": "Quan sát hình bài toán năm triết gia dùng đũa. Bế tắc xảy ra khi nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923436249.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Mỗi triết gia chỉ cần dùng một chiếc đũa để ăn"
+              },
+              {
+                "key": "B",
+                "text": "Mọi triết gia cùng cầm đũa bên trái rồi chờ đũa bên phải"
+              },
+              {
+                "key": "C",
+                "text": "Chỉ có hai triết gia muốn ăn tại cùng một thời điểm"
+              },
+              {
+                "key": "D",
+                "text": "Số đũa trên bàn nhiều hơn số lượng triết gia"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 292,
+            "text": "Cách nào sau đây giúp tránh bế tắc trong bài toán triết gia?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cho cả năm triết gia cùng lấy đũa bên trái trước"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ cho tối đa 4 triết gia cùng cố lấy đũa"
+              },
+              {
+                "key": "C",
+                "text": "Cho phép triết gia giữ đũa trong thời gian vô hạn"
+              },
+              {
+                "key": "D",
+                "text": "Bỏ bớt một chiếc đũa ra khỏi bàn ăn"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 298,
+            "text": "Quan sát hình minh hoạ barrier với 4 luồng. Barrier được dùng khi nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923473939.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Khi cần cấp quyền độc quyền truy xuất cho một biến dùng chung"
+              },
+              {
+                "key": "B",
+                "text": "Khi công việc chia nhiều giai đoạn và mọi luồng phải đến đủ mới đi tiếp"
+              },
+              {
+                "key": "C",
+                "text": "Khi cần truyền dữ liệu qua lại giữa hai máy khác nhau trên mạng"
+              },
+              {
+                "key": "D",
+                "text": "Khi cần tắt ngắt để bảo vệ một đoạn mã quan trọng của hệ thống"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 305,
+            "text": "Tình huống reader mới đến liên tục khiến writer không bao giờ được chạy là ví dụ của hiện tượng nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Deadlock"
+              },
+              {
+                "key": "B",
+                "text": "Livelock"
+              },
+              {
+                "key": "C",
+                "text": "Race condition"
+              },
+              {
+                "key": "D",
+                "text": "Starvation"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 311,
+            "text": "Hiện tượng livelock được mô tả đúng nhất là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Các tiến trình chờ nhau và đứng yên, không thay đổi trạng thái nào cả"
+              },
+              {
+                "key": "B",
+                "text": "Tiến trình vẫn đổi trạng thái nhưng không tiến tới kết quả, ví dụ liên tục nhường nhau"
+              },
+              {
+                "key": "C",
+                "text": "Một tiến trình bị hệ điều hành chấm dứt đột ngột khi đang chạy"
+              },
+              {
+                "key": "D",
+                "text": "Một tiến trình chiếm dụng CPU quá lâu khiến các tiến trình khác phải đợi"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 317,
+            "text": "Nguyên tắc nào sau đây giúp tránh bế tắc khi một luồng cần lấy nhiều khóa?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lấy các khóa theo một thứ tự ngẫu nhiên tùy từng luồng"
+              },
+              {
+                "key": "B",
+                "text": "Lấy nhiều khóa theo cùng một thứ tự thống nhất ở mọi luồng"
+              },
+              {
+                "key": "C",
+                "text": "Giữ khóa càng lâu càng tốt để tránh phải lấy lại"
+              },
+              {
+                "key": "D",
+                "text": "Gọi các hàm I/O chậm trong lúc vẫn đang giữ khóa"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 323,
+            "text": "Cho mã giả Peterson của tiến trình i như hình, trong đó hai lệnh đầu bị ẩn. Tiến trình i thực hiện hai lệnh đầu tiên nào trước khi vào vòng chờ?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923548787.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "turn = i; flag[i] = false;"
+              },
+              {
+                "key": "B",
+                "text": "flag[i] = true; turn = j;"
+              },
+              {
+                "key": "C",
+                "text": "flag[j] = true; turn = i;"
+              },
+              {
+                "key": "D",
+                "text": "flag[i] = false; turn = j;"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Tiến trình i báo muốn vào bằng <code>flag[i] = true</code>, rồi nhường ưu tiên cho tiến trình kia bằng <code>turn = j</code>.",
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          }
+        ],
+        "clusters": [
+          {
+            "id": "mcq-c1",
+            "from": 17,
+            "to": 18,
+            "text": "Thuật toán \"lấy số thứ tự\" cho bốn tiến trình (xem hình): <b>P0 lấy số 12, P1 lấy số 8, P2 lấy số 15, P3 lấy số 10</b>. Dùng dữ kiện này trả lời hai câu sau.",
+            "image": null,
+            "questionIds": [
+              "mcq-17",
+              "mcq-18"
+            ]
+          },
+          {
+            "id": "mcq-c2",
+            "from": 31,
+            "to": 32,
+            "text": "Hệ thống có <b>3 máy in dùng chung</b>, được quản lý bằng semaphore đếm S khởi tạo bằng 3 (xem hình). Dùng dữ kiện này trả lời hai câu sau.",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795923081384.enc",
+            "questionIds": [
+              "mcq-31",
+              "mcq-32"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "result": {
+    "score": 8,
+    "maxScore": 10,
+    "earnedPoints": 8,
+    "totalPoints": 10,
+    "correctCount": 40,
+    "totalCount": 50,
+    "parts": {
+      "mcq": {
+        "correct": 40,
+        "total": 50,
+        "earned": 8,
+        "points": 10
+      }
+    },
+    "tfQuestions": [],
+    "items": [
+      {
+        "id": "mcq-1",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-2",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-3",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-4",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-5",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-6",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-7",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-8",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-9",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-10",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-11",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-12",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-13",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-14",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-15",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-16",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-17",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-18",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-19",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-20",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-21",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-22",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-23",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-24",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-25",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-26",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-27",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-28",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-29",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-30",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-31",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-32",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-33",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-34",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-35",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-36",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-37",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-38",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-39",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-40",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-41",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-42",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-43",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-44",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-45",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-46",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-47",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-48",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-49",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.2,
+        "points": 0.2,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-50",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.2,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      }
+    ]
+  },
+  "gradedAt": "2026-11-30T08:20:46.276Z",
+  "gradedBy": "auto",
+  "teacherComment": null,
+  "teacherCommentHistory": [],
+  "aiAnalyses": []
+}

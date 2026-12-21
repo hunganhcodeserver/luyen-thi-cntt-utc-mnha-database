@@ -1,0 +1,1558 @@
+{
+  "type": "quiz",
+  "title": "Ôn tập Chuong3_Tien_trinh",
+  "contentHtml": null,
+  "quiz": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.2,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Điểm khác biệt cốt lõi giữa chương trình và tiến trình là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tiến trình là tệp mã lệnh nằm trên đĩa, còn chương trình là lần thực thi của nó"
+              },
+              {
+                "key": "B",
+                "text": "Chương trình là tệp mã lệnh thụ động; tiến trình là một lần thực thi có trạng thái riêng"
+              },
+              {
+                "key": "C",
+                "text": "Chương trình có bộ đếm lệnh và thanh ghi riêng, còn tiến trình thì không có"
+              },
+              {
+                "key": "D",
+                "text": "Hai khái niệm có cùng ý nghĩa, chỉ khác nhau ở cách gọi tên thông dụng"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Chương trình là thực thể <b>thụ động</b> (tệp trên thiết bị lưu trữ). Tiến trình là thực thể <b>chủ động</b>, có bộ đếm lệnh (PC), thanh ghi, vùng nhớ, tệp mở và tài nguyên được cấp.",
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 8,
+            "text": "Một tệp chương trình nằm trên đĩa trở thành tiến trình vào thời điểm nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Khi mã nguồn được viết xong"
+              },
+              {
+                "key": "B",
+                "text": "Khi mã nguồn được biên dịch thành tệp thực thi"
+              },
+              {
+                "key": "C",
+                "text": "Khi được nạp vào bộ nhớ và bắt đầu được CPU thực thi"
+              },
+              {
+                "key": "D",
+                "text": "Khi tệp được sao chép sang thiết bị lưu trữ khác"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Biên dịch chỉ tạo ra tệp thực thi (vẫn là chương trình). Chỉ khi được <b>nạp vào bộ nhớ và CPU bắt đầu thực thi</b> thì nó mới là tiến trình.",
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 15,
+            "text": "Một hàm đệ quy gọi chính nó quá sâu, mỗi lần gọi lại cấp thêm tham số, biến cục bộ và địa chỉ trả về. Vùng nhớ nào của tiến trình bị cạn trước tiên?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Stack (ngăn xếp)"
+              },
+              {
+                "key": "B",
+                "text": "Text (mã lệnh)"
+              },
+              {
+                "key": "C",
+                "text": "Data (dữ liệu toàn cục)"
+              },
+              {
+                "key": "D",
+                "text": "Heap (vùng cấp phát động)"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Stack giữ <b>tham số, biến cục bộ và địa chỉ trả về</b> của mỗi lần gọi hàm. Đệ quy quá sâu gây tràn stack (stack overflow).",
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 22,
+            "text": "Biến toàn cục (khai báo ngoài mọi hàm) và biến tĩnh của chương trình được lưu ở vùng nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Text"
+              },
+              {
+                "key": "B",
+                "text": "Data"
+              },
+              {
+                "key": "C",
+                "text": "Heap"
+              },
+              {
+                "key": "D",
+                "text": "Stack"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Vùng <b>Data</b> chứa biến toàn cục và biến tĩnh. Text chứa mã lệnh, heap chứa bộ nhớ cấp phát động, stack chứa biến cục bộ.",
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 29,
+            "text": "Chương trình gọi malloc() (hoặc new) để xin thêm bộ nhớ trong lúc chạy. Vùng nhớ được cấp nằm ở đâu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Stack"
+              },
+              {
+                "key": "B",
+                "text": "Text"
+              },
+              {
+                "key": "C",
+                "text": "Data"
+              },
+              {
+                "key": "D",
+                "text": "Heap"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Bộ nhớ <b>cấp phát động</b> nằm ở <b>heap</b>. Theo sơ đồ vùng nhớ, heap tăng lên còn stack giảm xuống, vùng địa chỉ chưa dùng nằm giữa hai vùng này.",
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 36,
+            "text": "Người dùng mở cùng một chương trình hai lần, tạo ra hai tiến trình. Điều nào sau đây đúng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hai tiến trình dùng chung cùng một PID và cùng một bộ đếm lệnh"
+              },
+              {
+                "key": "B",
+                "text": "Hai tiến trình dùng chung stack và các thanh ghi của cùng một CPU"
+              },
+              {
+                "key": "C",
+                "text": "Có thể dùng chung mã chỉ đọc, nhưng PID, PC, thanh ghi, stack là riêng"
+              },
+              {
+                "key": "D",
+                "text": "Mỗi tiến trình bắt buộc phải có một bản sao mã lệnh trong bộ nhớ vật lý riêng"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Mã lệnh chỉ đọc có thể dùng chung, nhưng <b>trạng thái thực thi</b> (PID, PC, thanh ghi, stack, dữ liệu đang thay đổi) là riêng của từng tiến trình.",
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 43,
+            "text": "Người dùng mở hai cửa sổ của cùng một ứng dụng và chúng hoạt động độc lập. Về mặt hệ điều hành, điều nào có thể xảy ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Có thể đây là hai tiến trình với hai chuỗi thực thi riêng biệt"
+              },
+              {
+                "key": "B",
+                "text": "Chỉ có thể là một tiến trình duy nhất đang được hệ thống thực thi"
+              },
+              {
+                "key": "C",
+                "text": "Đó phải là hai chương trình khác nhau được cài trên cùng máy"
+              },
+              {
+                "key": "D",
+                "text": "Hai PCB khác nhau cùng sử dụng chung một PID của hệ thống"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Một chương trình có thể tạo <b>nhiều tiến trình độc lập</b>. Mỗi tiến trình có PID, không gian địa chỉ và bảng tệp mở riêng.",
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 50,
+            "text": "Một tiến trình vừa gửi yêu cầu đọc đĩa và đang chờ dữ liệu, trong khi CPU đang rỗi. Tiến trình này ở trạng thái nào và vì sao chưa thể chạy?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ready, vì chưa được bộ lập lịch cấp CPU"
+              },
+              {
+                "key": "B",
+                "text": "Running, vì nó đang giữ CPU"
+              },
+              {
+                "key": "C",
+                "text": "Waiting, vì còn chờ I/O hoàn tất"
+              },
+              {
+                "key": "D",
+                "text": "Terminated, vì đã gửi xong yêu cầu"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "<b>Waiting</b> nghĩa là chưa thể chạy dù CPU rỗi vì còn chờ I/O, tín hiệu hoặc sự kiện. Ready khác ở chỗ: đã đủ tài nguyên, chỉ còn chờ CPU.",
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 57,
+            "text": "Tiến trình ở trạng thái Ready thuộc trường hợp nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đang chiếm một lõi CPU và thực thi các lệnh của mình"
+              },
+              {
+                "key": "B",
+                "text": "Đang chờ thiết bị I/O phản hồi cho yêu cầu đã gửi"
+              },
+              {
+                "key": "C",
+                "text": "Vừa mới được tạo, chưa được hệ thống chấp nhận để chạy"
+              },
+              {
+                "key": "D",
+                "text": "Đã đủ tài nguyên cần thiết, chỉ còn chờ bộ lập lịch cấp CPU"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "<b>Ready</b> = sẵn sàng, chỉ thiếu CPU. Nếu còn thiếu cả sự kiện hoặc I/O thì đó là Waiting.",
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 64,
+            "text": "Sự kiện dispatch của bộ lập lịch làm tiến trình chuyển trạng thái như thế nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918584834.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Running → Ready"
+              },
+              {
+                "key": "B",
+                "text": "Ready → Running"
+              },
+              {
+                "key": "C",
+                "text": "Waiting → Ready"
+              },
+              {
+                "key": "D",
+                "text": "New → Ready"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Bộ lập lịch chọn một tiến trình trong Ready queue và cấp CPU: <b>Ready → Running</b>.",
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 72,
+            "text": "Khi một tiến trình mới tạo xong được hệ điều hành thừa nhận (admitted) vào hệ thống, nó chuyển sang trạng thái nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918605693.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "New → Ready"
+              },
+              {
+                "key": "B",
+                "text": "Ready → Running"
+              },
+              {
+                "key": "C",
+                "text": "Running → Terminated"
+              },
+              {
+                "key": "D",
+                "text": "Waiting → Running"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "New là giai đoạn đang được tạo. Sau khi được thừa nhận (admitted) tiến trình vào <b>Ready</b> để chờ CPU.",
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 80,
+            "text": "Tiến trình đang chạy thì bị ngắt (interrupt) hoặc bị tước quyền (hết lượt CPU). Nó chuyển sang trạng thái nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918636577.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Waiting"
+              },
+              {
+                "key": "B",
+                "text": "Terminated"
+              },
+              {
+                "key": "C",
+                "text": "New"
+              },
+              {
+                "key": "D",
+                "text": "Ready"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Tiến trình vẫn đủ điều kiện chạy, chỉ bị lấy mất CPU nên quay lại hàng đợi <b>Ready</b>, không phải Waiting.",
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 88,
+            "text": "Đang chạy, tiến trình gọi yêu cầu I/O. Nó chuyển trạng thái như thế nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918658674.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Running → Waiting"
+              },
+              {
+                "key": "B",
+                "text": "Running → Ready"
+              },
+              {
+                "key": "C",
+                "text": "Ready → Waiting"
+              },
+              {
+                "key": "D",
+                "text": "Running → Terminated"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Yêu cầu I/O (hoặc chờ sự kiện) làm tiến trình bị chặn: <b>Running → Waiting</b>.",
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 96,
+            "text": "Khi I/O hoàn tất, tiến trình đang Waiting chuyển sang trạng thái nào và vì sao?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918693648.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Running, vì I/O vừa xong nên được ưu tiên chạy ngay"
+              },
+              {
+                "key": "B",
+                "text": "Ready, vì còn phải chờ bộ lập lịch cấp CPU rồi mới chạy"
+              },
+              {
+                "key": "C",
+                "text": "Terminated, vì công việc I/O mà nó chờ đã hoàn thành"
+              },
+              {
+                "key": "D",
+                "text": "Giữ nguyên Waiting đến khi có tiến trình khác kết thúc"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Sự kiện hoàn tất chỉ làm tiến trình <b>đủ điều kiện chạy</b>. Nó quay về <b>Ready queue</b> và CPU có thể đang bận tiến trình khác.",
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 104,
+            "text": "Máy có 1 lõi CPU, đang có 5 tiến trình đã sẵn sàng. Tại một thời điểm, tối đa bao nhiêu tiến trình ở trạng thái Running?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "2"
+              },
+              {
+                "key": "C",
+                "text": "5"
+              },
+              {
+                "key": "D",
+                "text": "0"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Mỗi lõi chỉ chạy tối đa <b>một luồng</b> tại một thời điểm. Các tiến trình còn lại ở Ready hoặc Waiting.",
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 111,
+            "text": "Tiến trình thực thi xong hoặc bị kết thúc. Nó chuyển trạng thái nào và qua sự kiện nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918720642.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Ready → Terminated, qua dispatch"
+              },
+              {
+                "key": "B",
+                "text": "Waiting → Terminated, qua interrupt"
+              },
+              {
+                "key": "C",
+                "text": "Running → Terminated, qua exit"
+              },
+              {
+                "key": "D",
+                "text": "New → Terminated, qua admitted"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Tiến trình đang chạy gọi <b>exit</b> (hoặc bị kết thúc) để chuyển Running → Terminated.",
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 119,
+            "text": "Thứ tự đúng các bước hệ điều hành thực hiện khi tạo một tiến trình mới là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đưa vào Ready queue → Cấp PID và PCB → Thiết lập không gian địa chỉ → Cấp tài nguyên"
+              },
+              {
+                "key": "B",
+                "text": "Cấp PID và PCB → Thiết lập không gian địa chỉ → Kế thừa/cấp tài nguyên → Đưa vào Ready queue"
+              },
+              {
+                "key": "C",
+                "text": "Thiết lập không gian địa chỉ → Đưa vào Ready queue → Cấp PID và PCB → Cấp tài nguyên"
+              },
+              {
+                "key": "D",
+                "text": "Cấp tài nguyên → Đưa vào Ready queue → Cấp PID và PCB → Thiết lập không gian địa chỉ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Hệ điều hành phải tạo <b>thực thể quản lý (PID, PCB)</b> trước, rồi dựng không gian địa chỉ, cấp tài nguyên, và cuối cùng mới đưa tiến trình vào Ready queue.",
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 126,
+            "text": "Sau khi tạo tiến trình con, quan hệ thực thi giữa tiến trình cha và con như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cha và con có thể chạy đồng thời, hoặc cha chờ con tùy chương trình"
+              },
+              {
+                "key": "B",
+                "text": "Con phải chạy xong hoàn toàn thì cha mới được tiếp tục chạy"
+              },
+              {
+                "key": "C",
+                "text": "Cha bị hệ điều hành hủy ngay sau khi tiến trình con được tạo"
+              },
+              {
+                "key": "D",
+                "text": "Cha và con dùng chung một PID để chia sẻ tài nguyên với nhau"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Thứ tự thực thi cha - con <b>không cố định</b> nếu không có đồng bộ. Mỗi tiến trình vẫn có PID riêng.",
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 133,
+            "text": "Cơ chế copy-on-write giúp ích gì khi tạo tiến trình con?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Sao chép toàn bộ bộ nhớ vật lý của cha ngay khi tạo con"
+              },
+              {
+                "key": "B",
+                "text": "Ngăn không cho tiến trình con ghi vào vùng nhớ của mình"
+              },
+              {
+                "key": "C",
+                "text": "Trì hoãn việc sao chép vật lý cho đến khi có thao tác ghi"
+              },
+              {
+                "key": "D",
+                "text": "Cho phép tiến trình cha và con dùng chung một PID"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Con thường nhận ảnh ban đầu của cha. Copy-on-write <b>chỉ sao chép trang nhớ khi có ghi</b>, nhờ đó tiết kiệm thời gian và bộ nhớ.",
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 140,
+            "text": "Trường PPID trong PCB dùng để làm gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Xác định chính tiến trình hiện tại trong bảng tiến trình"
+              },
+              {
+                "key": "B",
+                "text": "Ghi nhận tiến trình cha, hỗ trợ biểu diễn cây tiến trình"
+              },
+              {
+                "key": "C",
+                "text": "Lưu độ ưu tiên lập lịch của tiến trình trong hàng đợi"
+              },
+              {
+                "key": "D",
+                "text": "Lưu địa chỉ trả về của hàm đang được gọi trong stack"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "<b>PID</b> xác định tiến trình; <b>PPID</b> trỏ tới tiến trình cha, từ đó nhân dựng được cây tiến trình.",
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 147,
+            "text": "Trong UNIX/Linux, tiến trình cha gọi hàm nào để nhận trạng thái kết thúc của tiến trình con?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "fork()"
+              },
+              {
+                "key": "B",
+                "text": "exec() hoặc execve()"
+              },
+              {
+                "key": "C",
+                "text": "wait() hoặc waitpid()"
+              },
+              {
+                "key": "D",
+                "text": "exit() hoặc _exit()"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "fork() tạo con, exec() nạp chương trình mới, exit() kết thúc tiến trình. Cha dùng <b>wait()/waitpid()</b> để nhận trạng thái và hoàn tất việc thu hồi thông tin của con.",
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 154,
+            "text": "Khi một tiến trình kết thúc, thứ tự đúng các thao tác của hệ thống là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Gọi exit() → Thu hồi PCB và tài nguyên → Ghi trạng thái kết thúc → Đánh thức tiến trình chờ"
+              },
+              {
+                "key": "B",
+                "text": "Ghi trạng thái kết thúc → Gọi exit() → Đánh thức tiến trình chờ → Thu hồi PCB và tài nguyên"
+              },
+              {
+                "key": "C",
+                "text": "Gọi exit() → Đánh thức tiến trình chờ → Ghi trạng thái kết thúc → Thu hồi PCB và tài nguyên"
+              },
+              {
+                "key": "D",
+                "text": "Gọi exit() → Ghi trạng thái kết thúc → Đánh thức tiến trình chờ → Thu hồi PCB và tài nguyên"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Tiến trình gọi exit() (hoặc trả về từ main), hệ thống ghi trạng thái kết thúc, đánh thức tiến trình đang chờ (cha), rồi thu hồi PCB và tài nguyên.",
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 161,
+            "text": "Tiến trình con đã kết thúc nhưng tiến trình cha chưa gọi wait(). Con đang ở tình trạng nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Zombie: còn giữ bản ghi tối thiểu về PID và trạng thái"
+              },
+              {
+                "key": "B",
+                "text": "Orphan: bị bỏ rơi vì tiến trình cha đã kết thúc"
+              },
+              {
+                "key": "C",
+                "text": "Waiting: đang chờ một thao tác vào/ra hoàn tất"
+              },
+              {
+                "key": "D",
+                "text": "Ready: đang chờ được bộ lập lịch cấp CPU để chạy"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "<b>Zombie</b> đã kết thúc nhưng chưa được cha thu hồi nên vẫn chiếm một mục trong bảng tiến trình.",
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 168,
+            "text": "Tình huống nào dẫn đến tiến trình orphan?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Con kết thúc nhưng cha chưa gọi wait()"
+              },
+              {
+                "key": "B",
+                "text": "Cha kết thúc trước khi con kết thúc"
+              },
+              {
+                "key": "C",
+                "text": "Con gọi exec() để nạp chương trình mới"
+              },
+              {
+                "key": "D",
+                "text": "Tiến trình chờ I/O quá lâu"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "<b>Orphan</b>: cha chết trước con. Hệ thống nhận nuôi tiến trình con hoặc áp dụng cơ chế kết thúc theo dây chuyền.",
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 175,
+            "text": "Shell chạy lệnh ngoài <code>ls -l</code>: nhánh tiến trình con thực hiện chuỗi thao tác nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918789474.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "wait() → exec(ls) → exit()"
+              },
+              {
+                "key": "B",
+                "text": "exec(ls) → fork() → wait()"
+              },
+              {
+                "key": "C",
+                "text": "fork() → exec(ls) → exit()"
+              },
+              {
+                "key": "D",
+                "text": "exit() → fork() → exec(ls)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Con được tạo bằng <b>fork()</b>, sau đó <b>exec(ls)</b> thay ảnh tiến trình bằng chương trình ls, chạy xong thì <b>exit()</b>.",
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 183,
+            "text": "Trong ví dụ shell chạy <code>ls -l</code>, sau khi tạo tiến trình con, shell (tiến trình cha) làm gì?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918828377.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Gọi exec(ls) để thay ảnh bộ nhớ của chính nó bằng chương trình ls"
+              },
+              {
+                "key": "B",
+                "text": "Kết thúc ngay lập tức sau khi đã tạo xong tiến trình con"
+              },
+              {
+                "key": "C",
+                "text": "Chuyển sang trạng thái Zombie rồi chờ tiến trình con chạy xong"
+              },
+              {
+                "key": "D",
+                "text": "Gọi wait(), nhận trạng thái kết thúc của con rồi hiện dấu nhắc"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Shell vẫn là tiến trình cha: <b>wait() → nhận trạng thái → hiện prompt mới</b>. Nếu shell không exec thì nó mới còn giữ được vòng lặp nhận lệnh.",
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 191,
+            "text": "PCB của một tiến trình được lưu ở đâu và ai truy cập trực tiếp?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Trong vùng Text của chương trình, và chính tiến trình tự đọc nó ra"
+              },
+              {
+                "key": "B",
+                "text": "Trong heap của tiến trình, do ứng dụng tự cấp phát và quản lý"
+              },
+              {
+                "key": "C",
+                "text": "Trong vùng nhớ của nhân, chỉ nhân truy cập trực tiếp để quản lý tiến trình"
+              },
+              {
+                "key": "D",
+                "text": "Trên stack của tiến trình, do tiến trình tự cập nhật mỗi khi chạy"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "PCB là bản ghi trong <b>vùng nhớ của nhân</b>, không phải một phần mã lệnh của chương trình người dùng.",
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 198,
+            "text": "Nhân cần biết một tiến trình đang mở những tệp nào và được cấp thiết bị nào. Thông tin này thuộc nhóm nào trong PCB?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "I/O và tệp"
+              },
+              {
+                "key": "B",
+                "text": "Định danh"
+              },
+              {
+                "key": "C",
+                "text": "Ngữ cảnh CPU"
+              },
+              {
+                "key": "D",
+                "text": "Lập lịch"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Nhóm <b>I/O và tệp</b> gồm thiết bị được cấp, thao tác đang chờ, bảng mô tả tệp và danh sách tệp đang mở.",
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 205,
+            "text": "Nhân muốn kiểm tra quyền của người sở hữu và dựng cây tiến trình cha - con. Nó dựa vào nhóm thông tin nào trong PCB?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Ngữ cảnh CPU (PC, SP, thanh ghi)"
+              },
+              {
+                "key": "B",
+                "text": "Định danh (PID, PPID, UID/GID)"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ (bảng trang, bảng đoạn)"
+              },
+              {
+                "key": "D",
+                "text": "Lập lịch (độ ưu tiên, con trỏ hàng đợi)"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "<b>PID, PPID, UID/GID</b> giúp nhân tra cứu tiến trình, kiểm tra quyền và tổ chức cây tiến trình.",
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 212,
+            "text": "Để tiến trình bị tạm dừng có thể tiếp tục đúng chỗ đã dừng, PCB phải lưu thông tin nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mã định danh PID và PPID của tiến trình cùng tiến trình cha"
+              },
+              {
+                "key": "B",
+                "text": "Danh sách các tệp mà tiến trình đang mở tại thời điểm dừng"
+              },
+              {
+                "key": "C",
+                "text": "Độ ưu tiên lập lịch và thời gian CPU mà tiến trình đã dùng"
+              },
+              {
+                "key": "D",
+                "text": "Bộ đếm chương trình (PC), con trỏ stack (SP) và các thanh ghi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "<b>Ngữ cảnh CPU</b> (PC chỉ lệnh kế tiếp, SP, thanh ghi đa dụng và thanh ghi trạng thái) cho phép khôi phục chính xác điểm thực thi.",
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 219,
+            "text": "Thanh ghi base/limit, bảng trang và bảng đoạn trong PCB dùng để làm gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Mô tả không gian địa chỉ mà tiến trình được phép sử dụng"
+              },
+              {
+                "key": "B",
+                "text": "Xác định độ ưu tiên của tiến trình trong hàng đợi lập lịch"
+              },
+              {
+                "key": "C",
+                "text": "Lưu danh sách các tệp mà tiến trình đang mở"
+              },
+              {
+                "key": "D",
+                "text": "Ghi lại tổng thời gian CPU mà tiến trình đã sử dụng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Đây là <b>thông tin bộ nhớ</b> của PCB, cho nhân biết tiến trình được truy cập vùng địa chỉ nào.",
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 226,
+            "text": "Nhân muốn biết một tiến trình đã dùng bao nhiêu thời gian CPU và có vượt giới hạn tài nguyên hay không. Nó đọc nhóm thông tin nào trong PCB?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Nhóm thông tin định danh"
+              },
+              {
+                "key": "B",
+                "text": "Nhóm ngữ cảnh CPU"
+              },
+              {
+                "key": "C",
+                "text": "Nhóm kế toán và bảo vệ"
+              },
+              {
+                "key": "D",
+                "text": "Nhóm thông tin bộ nhớ"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Nhóm <b>kế toán và bảo vệ</b> gồm thời gian sử dụng, giới hạn tài nguyên, thông tin chủ sở hữu, quyền và tín hiệu.",
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 233,
+            "text": "Ready queue chứa những PCB nào?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918885192.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Các PCB đang chờ thiết bị I/O"
+              },
+              {
+                "key": "B",
+                "text": "Các PCB chỉ còn chờ được cấp CPU"
+              },
+              {
+                "key": "C",
+                "text": "Các PCB đã kết thúc"
+              },
+              {
+                "key": "D",
+                "text": "PCB của tiến trình đang chạy trên CPU"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Ready queue gồm các tiến trình đã đủ điều kiện, chỉ chờ CPU. Tiến trình chờ I/O nằm trong <b>Device queue</b>.",
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 241,
+            "text": "Khi thao tác I/O hoàn tất, PCB của tiến trình trong Device queue được chuyển đến đâu?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918900615.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU để chạy ngay lập tức"
+              },
+              {
+                "key": "B",
+                "text": "Terminated"
+              },
+              {
+                "key": "C",
+                "text": "Cuối một Device queue khác"
+              },
+              {
+                "key": "D",
+                "text": "Ready queue"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Sự kiện hoàn tất đưa PCB về <b>Ready queue</b>; tiến trình phải chờ bộ lập lịch cấp CPU.",
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 249,
+            "text": "Khi chuyển đổi ngữ cảnh, nhân lưu trạng thái của tiến trình đang chạy vào đâu?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918917593.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Vào stack của tiến trình mới sắp được chạy"
+              },
+              {
+                "key": "B",
+                "text": "Vào PCB tương ứng của tiến trình đang bị thay ra"
+              },
+              {
+                "key": "C",
+                "text": "Vào heap của tiến trình đang bị tạm dừng"
+              },
+              {
+                "key": "D",
+                "text": "Vào Ready queue cùng với các tiến trình khác"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Nhân lưu PC, SP, thanh ghi và trạng thái vào <b>PCB của tiến trình cũ</b>, rồi nạp trạng thái từ PCB của tiến trình được chọn.",
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 257,
+            "text": "Sau khi được lập lịch lại, tiến trình P0 phải quan sát được điều gì để kết quả thực thi không bị sai?",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795918919084.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Trạng thái như vừa tạm dừng đúng điểm cũ, các thanh ghi được khôi phục"
+              },
+              {
+                "key": "B",
+                "text": "Một bộ thanh ghi mới và bắt đầu lại từ lệnh đầu tiên của chương trình"
+              },
+              {
+                "key": "C",
+                "text": "Trạng thái của tiến trình P1 vừa chạy trước đó, được giữ nguyên trên CPU"
+              },
+              {
+                "key": "D",
+                "text": "Stack của P1 được dùng thay thế cho stack của P0 để tiếp tục chạy"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Chuyển đổi ngữ cảnh phải <b>bảo toàn chuỗi thực thi</b>: lưu đủ trạng thái kiến trúc để tiến trình tiếp tục đúng chỗ.",
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 265,
+            "text": "Vì sao thời gian chuyển đổi ngữ cảnh được coi là chi phí quản lý?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vì đây là lúc ứng dụng đang thực hiện công việc có ích cho người dùng"
+              },
+              {
+                "key": "B",
+                "text": "Vì đây là khoảng thời gian tiến trình phải chờ thao tác I/O hoàn tất"
+              },
+              {
+                "key": "C",
+                "text": "Vì hệ thống đang đổi trạng thái nên chưa thực hiện công việc hữu ích"
+              },
+              {
+                "key": "D",
+                "text": "Vì đây là thời gian tiến trình phải nằm chờ trong Ready queue"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Trong lúc lưu/nạp ngữ cảnh, CPU không chạy mã của ứng dụng nào. Chuyển quá thường xuyên làm tăng phần thời gian dành cho quản lý.",
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 272,
+            "text": "Vì sao chuyển đổi giữa các luồng cùng một tiến trình thường nhẹ hơn chuyển đổi giữa các tiến trình?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Vì luồng không cần lưu các thanh ghi khi chuyển đổi ngữ cảnh"
+              },
+              {
+                "key": "B",
+                "text": "Vì luồng không cần có stack riêng để lưu lời gọi hàm của nó"
+              },
+              {
+                "key": "C",
+                "text": "Vì các luồng luôn được chạy trên nhiều lõi hơn các tiến trình"
+              },
+              {
+                "key": "D",
+                "text": "Vì các luồng chia sẻ không gian địa chỉ nên ít trạng thái phải đổi"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Đổi không gian địa chỉ làm giảm hiệu quả TLB và cache. Các luồng cùng tiến trình dùng chung không gian địa chỉ nên chi phí gián tiếp này nhỏ hơn.",
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 279,
+            "text": "Trong lập lịch CPU, hai tiêu chí nào cần cực đại hóa?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tính tận dụng CPU và thông lượng"
+              },
+              {
+                "key": "B",
+                "text": "Thời gian chờ và thời gian phản ứng"
+              },
+              {
+                "key": "C",
+                "text": "Thời gian quay vòng và thời gian chờ"
+              },
+              {
+                "key": "D",
+                "text": "Thời gian phản ứng và thời gian quay vòng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "<b>Cực đại hóa</b>: tận dụng CPU, thông lượng. <b>Cực tiểu hóa</b>: thời gian quay vòng, thời gian chờ, thời gian phản ứng.",
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 286,
+            "text": "Thuật toán FCFS chọn tiến trình kế tiếp dựa trên tiêu chí nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thời gian burst nhỏ nhất trong số các tiến trình đang chờ"
+              },
+              {
+                "key": "B",
+                "text": "Thứ tự đến (AT tăng dần), không so sánh thời gian burst"
+              },
+              {
+                "key": "C",
+                "text": "Độ ưu tiên cao nhất trong số các tiến trình đang chờ"
+              },
+              {
+                "key": "D",
+                "text": "Thời gian còn lại ngắn nhất trong số các tiến trình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "FCFS phục vụ theo <b>thứ tự đến</b>, không chiếm đoạt: đã chạy thì chạy hết CPU burst.",
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 293,
+            "text": "Công thức tính thời gian chờ (WT) của một tiến trình là gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "WT = CT + AT + BT"
+              },
+              {
+                "key": "B",
+                "text": "WT = BT - AT"
+              },
+              {
+                "key": "C",
+                "text": "WT = CT - AT - BT"
+              },
+              {
+                "key": "D",
+                "text": "WT = CT - BT"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "CT - AT là thời gian quay vòng; trừ thêm BT (thời gian thực sự chạy) ra phần <b>thời gian chờ</b>. Ví dụ FCFS, P2: CT = 11, AT = 2, BT = 4 nên WT = 5.",
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 301,
+            "text": "Với FCFS, thời gian chờ trung bình Ttb là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4.25"
+              },
+              {
+                "key": "B",
+                "text": "3.75"
+              },
+              {
+                "key": "C",
+                "text": "4.75"
+              },
+              {
+                "key": "D",
+                "text": "5.25"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Gantt: P1 (0–7), P2 (7–11), P3 (11–12), P4 (12–16).<br>WT = 0, 5, 7, 7 nên Ttb = 19/4 = <b>4.75</b>.",
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 308,
+            "text": "Với SJF không chiếm đoạt, khi P1 xong ở t = 7 (P2, P3, P4 đều đã đến), tiến trình nào được chọn chạy tiếp và vì sao?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "P2, vì đến sớm nhất"
+              },
+              {
+                "key": "B",
+                "text": "P4, vì đến muộn nhất"
+              },
+              {
+                "key": "C",
+                "text": "P1, vì chạy tiếp cho nhanh"
+              },
+              {
+                "key": "D",
+                "text": "P3, vì BT = 1 nhỏ nhất"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "SJF chọn trong các tiến trình <b>đã đến và chưa hoàn thành</b> tiến trình có BT nhỏ nhất: P3 (BT = 1).",
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 315,
+            "text": "Với SJF không chiếm đoạt, thời gian chờ trung bình Ttb là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "3"
+              },
+              {
+                "key": "B",
+                "text": "4"
+              },
+              {
+                "key": "C",
+                "text": "4.75"
+              },
+              {
+                "key": "D",
+                "text": "7"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Gantt: P1 (0–7), P3 (7–8), P2 (8–12), P4 (12–16).<br>WT = 0, 6, 3, 7 nên Ttb = 16/4 = <b>4</b>.",
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 322,
+            "text": "Với SJF chiếm đoạt (SRTF), tại t = 2 P2 (BT = 4) đến trong khi P1 còn 5 đơn vị. Chuyện gì xảy ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "P1 bị tạm dừng, P2 chạy vì thời gian còn lại ngắn hơn"
+              },
+              {
+                "key": "B",
+                "text": "P1 tiếp tục chạy, P2 phải chờ cho đến khi P1 xong"
+              },
+              {
+                "key": "C",
+                "text": "P2 bị hủy vì đến muộn hơn P1 trong hàng đợi"
+              },
+              {
+                "key": "D",
+                "text": "Cả hai tiến trình chạy cùng lúc trên một lõi CPU"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "SRTF so sánh <b>thời gian còn lại</b> mỗi khi có tiến trình mới đến. P2 (4) &lt; P1 còn lại (5) nên P1 bị chiếm đoạt.",
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 329,
+            "text": "Với SJF chiếm đoạt (SRTF), thời gian chờ trung bình Ttb là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4"
+              },
+              {
+                "key": "B",
+                "text": "4.75"
+              },
+              {
+                "key": "C",
+                "text": "3"
+              },
+              {
+                "key": "D",
+                "text": "7"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Gantt: P1 (0–2), P2 (2–4), P3 (4–5), P2 (5–7), P4 (7–11), P1 (11–16).<br>WT = 9, 1, 0, 2 nên Ttb = 12/4 = <b>3</b>.",
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 336,
+            "text": "Với Round Robin q = 3, tại t = 3 tiến trình P1 chạy hết quantum nhưng còn 4 đơn vị. Chuyện gì xảy ra?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "P1 kết thúc và giải phóng CPU cho tiến trình kế tiếp"
+              },
+              {
+                "key": "B",
+                "text": "P1 về cuối hàng đợi, P2 (đã đến lúc t = 2) chạy tiếp"
+              },
+              {
+                "key": "C",
+                "text": "P1 tiếp tục chạy thêm 3 đơn vị thời gian nữa"
+              },
+              {
+                "key": "D",
+                "text": "P1 chuyển sang trạng thái Waiting để chờ sự kiện"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Hết quantum mà chưa xong, tiến trình <b>về cuối hàng đợi sẵn sàng</b>. Gantt: P1 (0–3), P2 (3–6), P1 (6–9)...",
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 343,
+            "text": "Với Round Robin q = 3, thời gian chờ của P3 (AT = 4, BT = 1, chạy xong ở t = 10) là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1"
+              },
+              {
+                "key": "B",
+                "text": "3"
+              },
+              {
+                "key": "C",
+                "text": "10"
+              },
+              {
+                "key": "D",
+                "text": "5"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "WT = CT − AT − BT = 10 − 4 − 1 = <b>5</b>. Chỉ cần lấy CT ở lần cuối cùng tiến trình xuất hiện trên Gantt.",
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 350,
+            "text": "Với Round Robin q = 3, thời gian chờ trung bình Ttb là bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "3"
+              },
+              {
+                "key": "B",
+                "text": "4.75"
+              },
+              {
+                "key": "C",
+                "text": "7"
+              },
+              {
+                "key": "D",
+                "text": "4"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "Gantt: P1 (0–3), P2 (3–6), P1 (6–9), P3 (9–10), P4 (10–13), P2 (13–14), P1 (14–15), P4 (15–16).<br>WT = 8, 8, 5, 7 nên Ttb = 28/4 = <b>7</b>.",
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": "mcq-c1"
+          },
+          {
+            "startLine": 357,
+            "text": "So sánh bốn thuật toán trên cùng bộ dữ liệu, thuật toán nào cho Ttb nhỏ nhất?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "SJF chiếm đoạt (SRTF), Ttb = 3"
+              },
+              {
+                "key": "B",
+                "text": "FCFS, Ttb = 4.75"
+              },
+              {
+                "key": "C",
+                "text": "SJF không chiếm đoạt, Ttb = 4"
+              },
+              {
+                "key": "D",
+                "text": "Round Robin (q = 3), Ttb = 7"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Ttb: FCFS 4.75, SJF không chiếm đoạt 4, <b>SRTF 3</b>, RR 7. Lưu ý RR công bằng và hợp hệ thống tương tác nhưng kết quả phụ thuộc q.",
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": "mcq-c1"
+          }
+        ],
+        "clusters": [
+          {
+            "id": "mcq-c1",
+            "from": 42,
+            "to": 50,
+            "text": "Cho bảng tiến trình (AT: thời điểm đến, BT: thời gian burst):<br><b>P1</b> (AT=0, BT=7)<br><b>P2</b> (AT=2, BT=4)<br><b>P3</b> (AT=4, BT=1)<br><b>P4</b> (AT=5, BT=4)<br>Dùng dữ kiện này trả lời các câu sau, với <b>WT = CT − AT − BT</b>.",
+            "image": null,
+            "questionIds": [
+              "mcq-42",
+              "mcq-43",
+              "mcq-44",
+              "mcq-45",
+              "mcq-46",
+              "mcq-47",
+              "mcq-48",
+              "mcq-49",
+              "mcq-50"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "lessonId": "db75e7aa8ff4b1ee4523c946",
+  "slug": "on-tap-chuong3-tien-trinh",
+  "subjectSlug": "nguyen-ly-he-dieu-hanh-1-1-26n01",
+  "duration": 75,
+  "promptId": null,
+  "analysisAiKeyIds": [],
+  "isPublished": true,
+  "isDeleted": false,
+  "createdAt": "2026-10-10T17:59:28.266Z",
+  "updatedAt": "2026-11-30T06:14:28.554Z",
+  "description": "",
+  "sampleSolution": "",
+  "order": 0,
+  "model": null,
+  "aiKeyId": null,
+  "createdBy": null,
+  "updatedBy": null,
+  "deletedAt": null,
+  "deletedBy": null,
+  "visibility": "public",
+  "allowedUserIds": [],
+  "allowedGroupIds": []
+}
