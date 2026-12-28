@@ -1,0 +1,110 @@
+{
+  "submissionId": "6b13ae2a63735763498c9c50",
+  "submittedAt": "2026-12-05T06:24:42.088Z",
+  "gradedAt": "2026-12-05T06:24:44.021Z",
+  "status": "graded",
+  "errorMessage": null,
+  "userId": "6ae9ff2917ca8900c154859a",
+  "userName": "Trần Mậu Bắc",
+  "userEmail": "tranbac0703@gmail.com",
+  "subjectId": "6ab5aeac813f0f6c24604455",
+  "subjectName": "Lập trình hướng đối tượng-1-1-26(N04)",
+  "subjectCode": "IT1.108.3",
+  "subjectSlug": "lap-trinh-huong-doi-tuong-1-1-26n04",
+  "lessonId": "6b087914fbff7cc5204e1692",
+  "lessonTitle": "LẬP TRÌNH HĐT  --  2025_23",
+  "lessonSlug": "lap-trinh-hdt-202523",
+  "lessonDuration": 65,
+  "lessonContentHtml": "<div class=\"de-thi\">\n  <table class=\"de-thi-header\" border=\"1\" cellspacing=\"0\" cellpadding=\"8\" style=\"width:100%; border-collapse:collapse; text-align:center;\">\n    <tr>\n      <td>\n        <b>TRƯỜNG ĐH GTVT</b><br>\n        <b>KHOA CNTT</b><br>\n        <b>BỘ MÔN CNPM</b>\n      </td>\n      <td>\n        <b>ĐỀ THI MÔN: LẬP TRÌNH HĐT</b><br>\n        Đề số: 2025_23<br>\n        Thời gian làm bài: 60 phút\n      </td>\n      <td>\n        <b>TRƯỞNG BM</b>\n      </td>\n    </tr>\n  </table>\n\n  <p><b>Câu 1.</b> Xây dựng lớp Dathuc (đa thức ):</p>\n  <ul>\n    <li>Thuộc tính gồm: bac (bậc của đa thức), hs (các hệ số của đa thức)</li>\n    <li>Phương thức gồm: Hàm tạo không đối, hàm huỷ, phương thức toán tử nhập /xuất một đa thức, viết hàm bạn trừ hai đa thức.</li>\n  </ul>\n  <p>Viết hàm main( ) thực hiện các công việc:</p>\n  <ul>\n    <li>Nhập các hệ số của hai đa thức P, Q cùng có bậc n.</li>\n    <li>Tìm đa thức tổng R = P - Q.</li>\n    <li>In các đa thức P, Q, R ra màn hình.</li>\n  </ul>\n\n  <p><b>Câu 2.</b></p>\n  <ul>\n    <li>Xây dựng lớp điểm thuộc tính có hoành độ tung độ và các phương thức cần thiết.</li>\n    <li>Xây dựng lớp ToaDo dẫn xuất từ lớp điểm bổ sung thành phần tên điểm là 1 ký tự và các phương thức cần thiết.</li>\n    <li>Viết chương trình nhập dãy tọa độ</li>\n    <li>In ra màn hình các điểm theo thứ tự tăng dần về khoảng cách đến trục tung</li>\n    <li>Tìm các điểm cắt trục tung trong số các điểm trên.</li>\n  </ul>\n</div>",
+  "lessonSampleSolution": "",
+  "answerHtml": "Cau 1:\n#include <bits/stdc++.h>\nusing namespace std;\nclass Dathuc{\n\tprivate:\n\t\tint bac;\n\t\tdouble *hs;\n\tpublic:\n\t\tDathuc(){\n\t\t\tbac=0;\n\t\t\ths=new double[1];\n\t\t\ths[0]=0;\n\t\t}\n\t\t~Dathuc(){\n\t\t\tdelete[] hs;\n\t\t}\n\t\tfriend istream& operator>>(istream& is,Dathuc& p){\n\t\t\tcout<<\"Nhap bac cua da thuc:\";\n\t\t\tis>>p.bac;\n\t\t\tdelete[] p.hs;\n\t\t\tp.hs=new double[p.bac+1];\n\t\t\tfor(int i=0;i<=p.bac;i++){\n\t\t\t\tcout<<\"Nhap he so \"<<i+1<<\": \";\n\t\t\t\tis>>p.hs[i];\t\t\t\n\t\t\t\t}\n\t\t\treturn is;\n\t\t}\n\t\tfriend ostream& operator<<(ostream& os,const Dathuc& p){\n\t\t\tfor(int i=p.bac;i>=0;i--){\n\t\t\t\tos<<p.hs[i]<<\"x^\"<<i;\n\t\t\t\tif(i>0)\n\t\t\t\t\tos<<\"+\";\n\t\t\t}\n\t\t\treturn os;\n\t\t}\n\t\tfriend Dathuc operator -(Dathuc a,Dathuc b){\n\t\t\tDathuc c;\n\t\t\tc.bac=max(a.bac,b.bac);\n\t\t\tdelete[] c.hs;\n\t\t\tc.hs=new double[c.bac+1];\n\t\t\tfor(int i=0;i<=c.bac;i++){\n\t\t\t\tdouble x=0,y=0;\n\t\t\t\tif(i<=a.bac)\n\t\t\t\tx=a.hs[i];\n\t\t\t\tif(i<=b.bac)\n\t\t\t\ty=b.hs[i];\n\t\t\t\t\n\t\t\t\tc.hs[i]=x-y;\n\t\t\t}\n\t\treturn c;\n\t\t}\n};\nint main(){\n\tDathuc P,Q,R;\n\tcin>>P;\n\tcin>>Q;\n\tR=P-Q;\n\tcout<<P<<endl;\n\tcout<<Q<<endl;\n\tcout<<R<<endl;\n\treturn 0;\n}",
+  "hasDrawing": false,
+  "drawingFile": null,
+  "drawingMime": null,
+  "drawingAnalysis": null,
+  "score": 10,
+  "feedback": "Bài làm sinh viên đáp ứng đầy đủ yêu cầu của Câu 1. Lớp Dathuc được xây dựng chính xác với các thuộc tính và phương thức cần thiết, bao gồm hàm nhập/xuất và phép trừ hai đa thức. Mã nguồn được biên dịch đúng và thực hiện được nhập hai đa thức, tính tổng (trừ) và in kết quả một cách hợp lý. Không có lỗi chính đáng nào được phát hiện trong phần thực hiện. Phần Câu 2 chưa được nộp, nhưng theo quy tắc chấm điểm không trừ điểm vì thiếu phần này.",
+  "breakdown": [
+    {
+      "criterion": "Xây dựng lớp Dathuc",
+      "score": 3,
+      "comment": "Thuộc tính bac và hs, constructor, destructor được triển khai đúng. Đảm bảo quản lý bộ nhớ tốt."
+    },
+    {
+      "criterion": "Phương thức nhập/xuất",
+      "score": 2,
+      "comment": "Các operator >> và << được định nghĩa hợp lệ, xử lý chuỗi biểu diễn đa thức đúng."
+    },
+    {
+      "criterion": "Phép trừ hai đa thức",
+      "score": 2,
+      "comment": "Operator - thực hiện trừ chính xác, xử lý trường hợp bậc khác nhau."
+    },
+    {
+      "criterion": "Main thực hiện yêu cầu",
+      "score": 2,
+      "comment": "Nhập hai đa thức, tính R = P - Q và in 3 đa thức. Thực hiện theo đề."
+    },
+    {
+      "criterion": "Độ rõ ràng, phong cách mã nguồn",
+      "score": 1,
+      "comment": "Đặt tên biến hợp lý, không có lỗi cú pháp. Mặc dù có thể thêm vài kiểm tra, nhưng không ảnh hưởng tới tính đúng."
+    }
+  ],
+  "grammar": null,
+  "sampleComparison": null,
+  "model": "openai/gpt-oss-20b",
+  "aiKeyId": "6ad09e096b8d1a9ce1fe3e0c",
+  "aiKeyName": "hunganh.okokok.0@gmail.com",
+  "aiProvider": "groq",
+  "latencyMs": 1928,
+  "promptSnapshot": {
+    "kind": "essay",
+    "promptId": null,
+    "name": "Fallback mặc định (hardcoded)",
+    "content": "Bạn là giáo viên chấm bài. Hãy chấm bài viết sau dựa trên đề bài và rubric.\n\nĐề bài:\n{đề_bài}\n\nBài làm sinh viên (phần nhập chữ):\n{bài_làm}\n\nPhần vẽ tay của sinh viên (đã được bước phân tích hình ảnh đọc trước):\n{hình_vẽ}\n\nLời giải mẫu (nếu có, chỉ dùng để đối chiếu ý, không chép nguyên văn vào feedback):\n{lời_giải_mẫu}\n\nRubric: {rubric}\nĐiểm tối đa: {max_score}\n\nQUY TẮC CHẤM KẾT HỢP CHỮ + HÌNH VẼ:\n- Nếu có cả phần nhập chữ và phần vẽ tay: chấm CẢ HAI theo đề bài/rubric, cho một điểm tổng duy nhất.\n- Nếu chỉ có một phần: chỉ chấm phần đó, KHÔNG trừ điểm vì phần sinh viên không nộp.\n\nQUY TẮC PHÁT HIỆN LỖI:\n- Chỉ liệt kê lỗi khi lỗi thực sự tồn tại trong bài làm, không tự bịa.\n- Nếu đề bài/rubric không đủ căn cứ để xác định một lỗi cụ thể, bỏ qua, không đoán.\n- Mỗi lỗi nêu rõ: câu gốc sai, câu đã sửa, giải thích ngắn gọn.\n\nChỉ trả về JSON hợp lệ, không Markdown, không giải thích ngoài JSON:\n{\n  \"score\": number,\n  \"feedback\": string,\n  \"breakdown\": [{ \"criterion\": string, \"score\": number, \"comment\": string }],\n  \"errors\": [{ \"original\": string, \"corrected\": string, \"explanation\": string }]\n}",
+    "rubric": null,
+    "strictness": "normal",
+    "maxScore": 10,
+    "scope": "fallback",
+    "version": 0,
+    "isFallback": true,
+    "unknownPlaceholders": [],
+    "snapshotAt": "2026-12-05T06:24:44.020Z"
+  },
+  "raw": {
+    "score": 10,
+    "feedback": "Bài làm sinh viên đáp ứng đầy đủ yêu cầu của Câu 1. Lớp Dathuc được xây dựng chính xác với các thuộc tính và phương thức cần thiết, bao gồm hàm nhập/xuất và phép trừ hai đa thức. Mã nguồn được biên dịch đúng và thực hiện được nhập hai đa thức, tính tổng (trừ) và in kết quả một cách hợp lý. Không có lỗi chính đáng nào được phát hiện trong phần thực hiện. Phần Câu 2 chưa được nộp, nhưng theo quy tắc chấm điểm không trừ điểm vì thiếu phần này.",
+    "breakdown": [
+      {
+        "criterion": "Xây dựng lớp Dathuc",
+        "score": 3,
+        "comment": "Thuộc tính bac và hs, constructor, destructor được triển khai đúng. Đảm bảo quản lý bộ nhớ tốt."
+      },
+      {
+        "criterion": "Phương thức nhập/xuất",
+        "score": 2,
+        "comment": "Các operator >> và << được định nghĩa hợp lệ, xử lý chuỗi biểu diễn đa thức đúng."
+      },
+      {
+        "criterion": "Phép trừ hai đa thức",
+        "score": 2,
+        "comment": "Operator - thực hiện trừ chính xác, xử lý trường hợp bậc khác nhau."
+      },
+      {
+        "criterion": "Main thực hiện yêu cầu",
+        "score": 2,
+        "comment": "Nhập hai đa thức, tính R = P - Q và in 3 đa thức. Thực hiện theo đề."
+      },
+      {
+        "criterion": "Độ rõ ràng, phong cách mã nguồn",
+        "score": 1,
+        "comment": "Đặt tên biến hợp lý, không có lỗi cú pháp. Mặc dù có thể thêm vài kiểm tra, nhưng không ảnh hưởng tới tính đúng."
+      }
+    ],
+    "errors": []
+  },
+  "type": "essay",
+  "teacherComment": null,
+  "updatedAt": "2026-12-05T06:24:46.121Z"
+}

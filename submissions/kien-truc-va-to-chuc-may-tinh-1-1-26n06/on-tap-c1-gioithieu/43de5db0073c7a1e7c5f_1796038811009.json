@@ -1,0 +1,3497 @@
+{
+  "type": "quiz",
+  "submissionId": "6b0d609b2c466afc62785446",
+  "userId": "6aead4b4f79d905157aa042f",
+  "lessonId": "6b0a469389d8047b0d96cbd8",
+  "lessonTitle": "Ôn tập C1. Gioithieu",
+  "subjectSlug": "kien-truc-va-to-chuc-may-tinh-1-1-26n06",
+  "lessonSlug": "on-tap-c1-gioithieu",
+  "submittedAt": "2026-11-30T11:40:10.684Z",
+  "answers": {
+    "mcq-1": [
+      "B"
+    ],
+    "mcq-2": [
+      "B"
+    ],
+    "mcq-3": [
+      "D"
+    ],
+    "mcq-4": [
+      "A"
+    ],
+    "mcq-5": [
+      "B"
+    ],
+    "mcq-6": [
+      "C"
+    ],
+    "mcq-7": [
+      "B"
+    ],
+    "mcq-8": [
+      "A"
+    ],
+    "mcq-9": [
+      "A"
+    ],
+    "mcq-10": [
+      "C"
+    ],
+    "mcq-11": [
+      "A"
+    ],
+    "mcq-12": [
+      "D"
+    ],
+    "mcq-13": [
+      "B"
+    ],
+    "mcq-14": [
+      "B"
+    ],
+    "mcq-15": [
+      "B"
+    ],
+    "mcq-16": [
+      "A"
+    ],
+    "mcq-17": [
+      "B"
+    ],
+    "mcq-18": [
+      "D"
+    ],
+    "mcq-19": [
+      "A"
+    ],
+    "mcq-20": [
+      "A"
+    ],
+    "mcq-21": [
+      "C"
+    ],
+    "mcq-22": [
+      "B"
+    ],
+    "mcq-23": [
+      "D"
+    ],
+    "mcq-24": [
+      "B"
+    ],
+    "mcq-25": [
+      "A"
+    ],
+    "mcq-26": [
+      "D"
+    ],
+    "mcq-27": [
+      "C"
+    ],
+    "mcq-28": [
+      "B"
+    ],
+    "mcq-29": [
+      "B"
+    ],
+    "mcq-30": [
+      "A"
+    ],
+    "mcq-31": [
+      "B"
+    ],
+    "mcq-32": [
+      "C"
+    ],
+    "mcq-33": [
+      "B"
+    ],
+    "mcq-34": [
+      "C"
+    ],
+    "mcq-35": [
+      "C"
+    ],
+    "mcq-36": [
+      "C"
+    ],
+    "mcq-37": [
+      "C"
+    ],
+    "mcq-38": [
+      "D"
+    ],
+    "mcq-39": [
+      "A"
+    ],
+    "mcq-40": [
+      "C"
+    ],
+    "mcq-41": [
+      "C"
+    ],
+    "mcq-42": [
+      "C"
+    ],
+    "mcq-43": [
+      "C"
+    ],
+    "mcq-44": [
+      "C"
+    ],
+    "mcq-45": [
+      "C"
+    ],
+    "mcq-46": [
+      "D"
+    ],
+    "mcq-47": [
+      "B"
+    ],
+    "mcq-48": [
+      "A"
+    ],
+    "mcq-49": [
+      "B"
+    ],
+    "mcq-50": [
+      "A"
+    ],
+    "mcq-51": [
+      "B"
+    ],
+    "mcq-52": [
+      "D"
+    ],
+    "mcq-53": [
+      "B"
+    ],
+    "mcq-54": [
+      "C"
+    ],
+    "mcq-55": [
+      "A"
+    ],
+    "mcq-56": [
+      "C"
+    ],
+    "mcq-57": [
+      "D"
+    ],
+    "mcq-58": [
+      "C"
+    ],
+    "mcq-59": [
+      "B"
+    ],
+    "mcq-60": [
+      "B"
+    ],
+    "mcq-61": [
+      "C"
+    ],
+    "mcq-62": [
+      "D"
+    ],
+    "mcq-63": [
+      "A"
+    ],
+    "mcq-64": [
+      "D"
+    ],
+    "mcq-65": [
+      "A"
+    ],
+    "mcq-66": [
+      "B"
+    ],
+    "mcq-67": [
+      "C"
+    ],
+    "mcq-68": [
+      "D"
+    ],
+    "mcq-69": [
+      "D"
+    ],
+    "mcq-70": [
+      "B"
+    ],
+    "mcq-71": [
+      "B"
+    ],
+    "mcq-72": [
+      "B"
+    ],
+    "mcq-73": [
+      "A"
+    ],
+    "mcq-74": [
+      "D"
+    ],
+    "mcq-75": [
+      "A"
+    ]
+  },
+  "quizSnapshot": {
+    "version": 1,
+    "maxScore": 10,
+    "parts": {
+      "mcq": {
+        "pointsPerQuestion": 0.1333,
+        "questions": [
+          {
+            "startLine": 1,
+            "text": "Máy tính (computer) là thiết bị điện tử thực hiện các công việc nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thực hiện các phép tính số học và hiển thị kết quả lên màn hình"
+              },
+              {
+                "key": "B",
+                "text": "Nhận thông tin, xử lý theo dãy lệnh nhớ sẵn, xuất kết quả và lưu giữ"
+              },
+              {
+                "key": "C",
+                "text": "Lưu giữ thông tin lâu dài và truy xuất khi người dùng yêu cầu"
+              },
+              {
+                "key": "D",
+                "text": "Nhận thông tin vào và đưa ra mà không thực hiện bước xử lý nào"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-1",
+            "clusterId": null
+          },
+          {
+            "startLine": 7,
+            "text": "Dãy các lệnh nằm trong bộ nhớ để yêu cầu máy tính thực hiện một công việc cụ thể được gọi là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Dữ liệu"
+              },
+              {
+                "key": "B",
+                "text": "Chương trình (program)"
+              },
+              {
+                "key": "C",
+                "text": "Hệ điều hành"
+              },
+              {
+                "key": "D",
+                "text": "Bộ nhớ đệm"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Máy tính hoạt động theo chương trình.",
+            "multi": false,
+            "id": "mcq-2",
+            "clusterId": null
+          },
+          {
+            "startLine": 14,
+            "text": "Mô hình cơ bản của máy tính gồm các khối nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU, đĩa cứng, màn hình và bàn phím"
+              },
+              {
+                "key": "B",
+                "text": "Bàn phím, chuột, màn hình và máy in"
+              },
+              {
+                "key": "C",
+                "text": "CPU, ROM, nguồn điện và bo mạch chủ"
+              },
+              {
+                "key": "D",
+                "text": "Thiết bị vào, CPU và bộ nhớ chính, thiết bị ra"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-3",
+            "clusterId": null
+          },
+          {
+            "startLine": 20,
+            "text": "Theo cách phân loại truyền thống, máy tính gồm các loại nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy vi tính, máy tính nhỏ, máy tính lớn, siêu máy tính"
+              },
+              {
+                "key": "B",
+                "text": "Máy tính để bàn, máy chủ, máy nhúng, máy tính bảng"
+              },
+              {
+                "key": "C",
+                "text": "Máy tính xách tay, điện thoại, máy tính bảng, đồng hồ"
+              },
+              {
+                "key": "D",
+                "text": "Máy tính cá nhân, máy in, máy quét, máy chiếu"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-4",
+            "clusterId": null
+          },
+          {
+            "startLine": 26,
+            "text": "Theo cách phân loại hiện đại, loại máy tính nào được đặt ẩn trong thiết bị khác và thiết kế chuyên dụng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy chủ (Server)"
+              },
+              {
+                "key": "B",
+                "text": "Máy tính nhúng (Embedded Computers)"
+              },
+              {
+                "key": "C",
+                "text": "Máy tính để bàn (Desktop)"
+              },
+              {
+                "key": "D",
+                "text": "Siêu máy tính (Supercomputer)"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Ví dụ: bộ điều khiển trong máy giặt, điều hoà nhiệt độ.",
+            "multi": false,
+            "id": "mcq-5",
+            "clusterId": null
+          },
+          {
+            "startLine": 33,
+            "text": "Máy chủ (Server) có đặc điểm nào sau đây?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Giá thành thấp, chỉ vài chục USD một máy"
+              },
+              {
+                "key": "B",
+                "text": "Luôn được đặt ẩn bên trong các thiết bị khác"
+              },
+              {
+                "key": "C",
+                "text": "Tốc độ và dung lượng nhớ lớn, tin cậy cao; dùng trong mô hình Client/Server"
+              },
+              {
+                "key": "D",
+                "text": "Phục vụ riêng cho một người dùng tại một thời điểm"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-6",
+            "clusterId": null
+          },
+          {
+            "startLine": 39,
+            "text": "Cấu trúc máy tính của John von Neumann được gọi là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy tính IAS, dựa trên ý tưởng chương trình được lưu trữ"
+              },
+              {
+                "key": "B",
+                "text": "Máy tính ENIAC, dựa trên ý tưởng lập trình bằng chuyển mạch"
+              },
+              {
+                "key": "C",
+                "text": "Máy tính UNIVAC I, dựa trên ý tưởng thương mại hoá máy tính"
+              },
+              {
+                "key": "D",
+                "text": "Máy tính IBM 701, dựa trên ý tưởng xử lý khoa học"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-7",
+            "clusterId": null
+          },
+          {
+            "startLine": 45,
+            "text": "Theo nghĩa hẹp (định nghĩa trước đây), kiến trúc máy tính là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kiến trúc tập lệnh (Instruction Set Architecture – ISA)"
+              },
+              {
+                "key": "B",
+                "text": "Tổ chức máy tính (Computer Organization)"
+              },
+              {
+                "key": "C",
+                "text": "Công nghệ chế tạo phần cứng (Hardware Technology)"
+              },
+              {
+                "key": "D",
+                "text": "Hệ điều hành (Operating System)"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-8",
+            "clusterId": null
+          },
+          {
+            "startLine": 51,
+            "text": "Theo Hennessy/Patterson, kiến trúc máy tính bao gồm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kiến trúc tập lệnh, tổ chức máy tính và phần cứng"
+              },
+              {
+                "key": "B",
+                "text": "Kiến trúc tập lệnh, hệ điều hành và phần mềm ứng dụng"
+              },
+              {
+                "key": "C",
+                "text": "Tổ chức máy tính, phần mềm hệ thống và trình biên dịch"
+              },
+              {
+                "key": "D",
+                "text": "Phần cứng, hệ điều hành và ngôn ngữ lập trình"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-9",
+            "clusterId": null
+          },
+          {
+            "startLine": 57,
+            "text": "Trong ba thành phần của kiến trúc máy tính, thành phần nào thay đổi chậm nhất?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tổ chức máy tính (Organization)"
+              },
+              {
+                "key": "B",
+                "text": "Phần cứng (Hardware)"
+              },
+              {
+                "key": "C",
+                "text": "Cả ba thay đổi như nhau"
+              },
+              {
+                "key": "D",
+                "text": "Kiến trúc tập lệnh (ISA)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Kiến trúc tập lệnh thay đổi chậm; tổ chức và phần cứng thay đổi rất nhanh.",
+            "multi": false,
+            "id": "mcq-10",
+            "clusterId": null
+          },
+          {
+            "startLine": 64,
+            "text": "Thành phần nào của kiến trúc máy tính nghiên cứu thiết kế logic chi tiết và công nghệ đóng gói?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kiến trúc tập lệnh (ISA)"
+              },
+              {
+                "key": "B",
+                "text": "Tổ chức máy tính (Organization)"
+              },
+              {
+                "key": "C",
+                "text": "Phần cứng (Hardware)"
+              },
+              {
+                "key": "D",
+                "text": "Hệ điều hành (OS)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-11",
+            "clusterId": null
+          },
+          {
+            "startLine": 70,
+            "text": "Thành phần nào của kiến trúc máy tính nghiên cứu hệ thống nhớ, cấu trúc bus, thiết kế bên trong CPU ở mức cao?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kiến trúc tập lệnh (Instruction Set Architecture)"
+              },
+              {
+                "key": "B",
+                "text": "Phần cứng (Hardware Technology)"
+              },
+              {
+                "key": "C",
+                "text": "Hệ điều hành (Operating System)"
+              },
+              {
+                "key": "D",
+                "text": "Tổ chức máy tính (Computer Organization)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-12",
+            "clusterId": null
+          },
+          {
+            "startLine": 76,
+            "text": "Kiến trúc tập lệnh của máy tính bao gồm:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tập lệnh và hệ thống bus"
+              },
+              {
+                "key": "B",
+                "text": "Tập lệnh và các kiểu dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Bus hệ thống và bộ nhớ chính"
+              },
+              {
+                "key": "D",
+                "text": "CPU và đĩa cứng lưu trữ"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "Tập lệnh: tập hợp các chuỗi nhị phân mã hoá thao tác; kiểu dữ liệu: các kiểu dữ liệu máy xử lý được.",
+            "multi": false,
+            "id": "mcq-13",
+            "clusterId": null
+          },
+          {
+            "startLine": 83,
+            "text": "Bốn thành phần cơ bản của máy tính là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "CPU, bộ nhớ RAM, bộ nhớ ROM, đĩa cứng"
+              },
+              {
+                "key": "B",
+                "text": "CPU, bộ nhớ chính, hệ thống vào ra, liên kết hệ thống"
+              },
+              {
+                "key": "C",
+                "text": "Bàn phím, chuột, màn hình, máy in, loa"
+              },
+              {
+                "key": "D",
+                "text": "CPU, ALU, tập thanh ghi, bus địa chỉ, cache"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-14",
+            "clusterId": null
+          },
+          {
+            "startLine": 89,
+            "text": "Thành phần nào của máy tính điều khiển hoạt động của máy và xử lý dữ liệu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ chính (Main Memory)"
+              },
+              {
+                "key": "B",
+                "text": "Bộ xử lý trung tâm (CPU)"
+              },
+              {
+                "key": "C",
+                "text": "Hệ thống vào ra (I/O)"
+              },
+              {
+                "key": "D",
+                "text": "Liên kết hệ thống (Bus)"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-15",
+            "clusterId": null
+          },
+          {
+            "startLine": 95,
+            "text": "Thành phần nào chứa các chương trình và dữ liệu đang được sử dụng?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ chính (Main Memory)"
+              },
+              {
+                "key": "B",
+                "text": "Hệ thống vào ra (I/O)"
+              },
+              {
+                "key": "C",
+                "text": "Liên kết hệ thống (Bus)"
+              },
+              {
+                "key": "D",
+                "text": "Thanh ghi cờ (Flag Register)"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-16",
+            "clusterId": null
+          },
+          {
+            "startLine": 101,
+            "text": "Thành phần liên kết hệ thống (System Interconnection) có nhiệm vụ:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Xử lý và tính toán dữ liệu của chương trình"
+              },
+              {
+                "key": "B",
+                "text": "Kết nối, vận chuyển thông tin giữa các thành phần"
+              },
+              {
+                "key": "C",
+                "text": "Lưu trữ chương trình và dữ liệu đang chạy"
+              },
+              {
+                "key": "D",
+                "text": "Điều khiển và cấp nguồn điện cho hệ thống"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-17",
+            "clusterId": null
+          },
+          {
+            "startLine": 107,
+            "text": "Trong sơ đồ các thành phần cơ bản của máy tính, CPU và bộ nhớ chính được nối với hệ thống vào-ra thông qua:",
+            "image": "https://raw.githubusercontent.com/hunganhcodeserver/luyen-thi-cntt-utc-mnha-database-9/main/cache/image/1795835506086.enc",
+            "options": [
+              {
+                "key": "A",
+                "text": "Cổng giao tiếp USB"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ đệm cache"
+              },
+              {
+                "key": "C",
+                "text": "Mạng Internet"
+              },
+              {
+                "key": "D",
+                "text": "Bus liên kết hệ thống"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-18",
+            "clusterId": null
+          },
+          {
+            "startLine": 114,
+            "text": "Trong mô hình phân lớp của máy tính, lớp nào nằm sát ngay trên phần cứng và quản lý tài nguyên?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hệ điều hành"
+              },
+              {
+                "key": "B",
+                "text": "Phần mềm ứng dụng"
+              },
+              {
+                "key": "C",
+                "text": "Phần mềm trung gian"
+              },
+              {
+                "key": "D",
+                "text": "Người sử dụng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-19",
+            "clusterId": null
+          },
+          {
+            "startLine": 120,
+            "text": "Phần cứng (Hardware) của máy tính là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hệ thống vật lý của máy tính"
+              },
+              {
+                "key": "B",
+                "text": "Tập hợp các chương trình và dữ liệu"
+              },
+              {
+                "key": "C",
+                "text": "Hệ điều hành quản lý tài nguyên"
+              },
+              {
+                "key": "D",
+                "text": "Các phần mềm ứng dụng người dùng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-20",
+            "clusterId": null
+          },
+          {
+            "startLine": 126,
+            "text": "Máy tính thế hệ thứ nhất dùng linh kiện chính nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Transistor bán dẫn"
+              },
+              {
+                "key": "B",
+                "text": "Vi mạch SSI, MSI"
+              },
+              {
+                "key": "C",
+                "text": "Đèn điện tử chân không"
+              },
+              {
+                "key": "D",
+                "text": "Vi mạch VLSI, ULSI"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-21",
+            "clusterId": null
+          },
+          {
+            "startLine": 132,
+            "text": "Máy tính thế hệ thứ hai dùng linh kiện chính nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đèn điện tử chân không"
+              },
+              {
+                "key": "B",
+                "text": "Vi mạch VLSI, ULSI"
+              },
+              {
+                "key": "C",
+                "text": "Transistor bán dẫn"
+              },
+              {
+                "key": "D",
+                "text": "Vi mạch SSI, MSI"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-22",
+            "clusterId": null
+          },
+          {
+            "startLine": 138,
+            "text": "Máy tính thế hệ thứ ba dùng linh kiện chính nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đèn điện tử chân không"
+              },
+              {
+                "key": "B",
+                "text": "Transistor bán dẫn"
+              },
+              {
+                "key": "C",
+                "text": "Vi mạch VLSI, ULSI"
+              },
+              {
+                "key": "D",
+                "text": "Vi mạch SSI, MSI và LSI"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-23",
+            "clusterId": null
+          },
+          {
+            "startLine": 144,
+            "text": "Máy tính thế hệ thứ tư dùng linh kiện chính nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đèn điện tử chân không"
+              },
+              {
+                "key": "B",
+                "text": "Transistor bán dẫn rời"
+              },
+              {
+                "key": "C",
+                "text": "Vi mạch VLSI mật độ cao"
+              },
+              {
+                "key": "D",
+                "text": "Vi mạch SSI mật độ thấp"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-24",
+            "clusterId": null
+          },
+          {
+            "startLine": 150,
+            "text": "Máy tính điện tử đầu tiên dùng đèn điện tử là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "ENIAC"
+              },
+              {
+                "key": "B",
+                "text": "IAS"
+              },
+              {
+                "key": "C",
+                "text": "UNIVAC II"
+              },
+              {
+                "key": "D",
+                "text": "PDP-1"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-25",
+            "clusterId": null
+          },
+          {
+            "startLine": 156,
+            "text": "ENIAC là viết tắt của:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Electronic National Integrated Analog Computer"
+              },
+              {
+                "key": "B",
+                "text": "Electric Numerical Input And Control Computer"
+              },
+              {
+                "key": "C",
+                "text": "Electronic Network Interface And Computing"
+              },
+              {
+                "key": "D",
+                "text": "Electronic Numerical Integrator And Computer"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-26",
+            "clusterId": null
+          },
+          {
+            "startLine": 162,
+            "text": "ENIAC được hoàn thành vào năm nào và nặng khoảng bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1936, nặng khoảng 3 tấn"
+              },
+              {
+                "key": "B",
+                "text": "1956, nặng khoảng 300 kg"
+              },
+              {
+                "key": "C",
+                "text": "1946, nặng khoảng 30 tấn"
+              },
+              {
+                "key": "D",
+                "text": "1966, nặng khoảng 100 tấn"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-27",
+            "clusterId": null
+          },
+          {
+            "startLine": 168,
+            "text": "ENIAC xử lý số theo hệ nào và lập trình như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Hệ nhị phân; lập trình bằng ngôn ngữ bậc cao như C"
+              },
+              {
+                "key": "B",
+                "text": "Hệ thập phân; lập trình bằng chuyển mạch và cắm cáp nối"
+              },
+              {
+                "key": "C",
+                "text": "Hệ thập phân; lập trình bằng ngôn ngữ hợp ngữ"
+              },
+              {
+                "key": "D",
+                "text": "Hệ nhị phân; lập trình bằng bàn phím và màn hình"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-28",
+            "clusterId": null
+          },
+          {
+            "startLine": 174,
+            "text": "Máy tính IAS được bắt đầu xây dựng từ năm nào và hoàn thành khi nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bắt đầu 1937, hoàn thành 1942"
+              },
+              {
+                "key": "B",
+                "text": "Bắt đầu 1947, hoàn thành 1952"
+              },
+              {
+                "key": "C",
+                "text": "Bắt đầu 1957, hoàn thành 1960"
+              },
+              {
+                "key": "D",
+                "text": "Bắt đầu 1927, hoàn thành 1935"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-29",
+            "clusterId": null
+          },
+          {
+            "startLine": 180,
+            "text": "Máy tính IAS được thiết kế tại:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Viện Nghiên cứu Cao cấp Princeton"
+              },
+              {
+                "key": "B",
+                "text": "Đại học Pennsylvania ở Philadelphia"
+              },
+              {
+                "key": "C",
+                "text": "Phòng thí nghiệm của hãng IBM"
+              },
+              {
+                "key": "D",
+                "text": "Đại học Harvard ở Massachusetts"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-30",
+            "clusterId": null
+          },
+          {
+            "startLine": 186,
+            "text": "Đặc điểm nào sau đây KHÔNG thuộc máy tính IAS?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ chỉ lưu dữ liệu, còn chương trình được lập bằng cắm cáp nối"
+              },
+              {
+                "key": "B",
+                "text": "Bộ nhớ chính chứa cả chương trình lẫn dữ liệu cần xử lý"
+              },
+              {
+                "key": "C",
+                "text": "Bộ nhớ chính được đánh địa chỉ theo từng ngăn nhớ riêng"
+              },
+              {
+                "key": "D",
+                "text": "Đơn vị điều khiển lấy lệnh từ bộ nhớ, giải mã rồi thực hiện"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Đặc điểm đó thuộc ENIAC, không phải IAS.",
+            "multi": false,
+            "id": "mcq-31",
+            "clusterId": null
+          },
+          {
+            "startLine": 193,
+            "text": "Trong máy tính IAS, ALU thực hiện các phép toán với:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Số thập phân"
+              },
+              {
+                "key": "B",
+                "text": "Số La Mã"
+              },
+              {
+                "key": "C",
+                "text": "Số nhị phân"
+              },
+              {
+                "key": "D",
+                "text": "Số Hexa dạng ký tự"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-32",
+            "clusterId": null
+          },
+          {
+            "startLine": 199,
+            "text": "Máy tính thương mại UNIVAC I (Universal Automatic Computer) ra đời gắn với công ty nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "IBM Corporation (thành lập năm 1911)"
+              },
+              {
+                "key": "B",
+                "text": "Eckert-Mauchly Computer Corporation (1947)"
+              },
+              {
+                "key": "C",
+                "text": "Intel Corporation (thành lập năm 1968)"
+              },
+              {
+                "key": "D",
+                "text": "Apple Computer Inc. (thành lập năm 1976)"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-33",
+            "clusterId": null
+          },
+          {
+            "startLine": 205,
+            "text": "Máy tính IBM 701 (1953) có ý nghĩa gì?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Là máy tính cá nhân đầu tiên bán cho hộ gia đình"
+              },
+              {
+                "key": "B",
+                "text": "Là máy tính đầu tiên dùng bộ vi xử lý một chip"
+              },
+              {
+                "key": "C",
+                "text": "Là máy lưu trữ chương trình đầu tiên của IBM, dùng tính toán khoa học"
+              },
+              {
+                "key": "D",
+                "text": "Là siêu máy tính đầu tiên phục vụ tính toán thời tiết"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-34",
+            "clusterId": null
+          },
+          {
+            "startLine": 211,
+            "text": "Máy tính mini đầu tiên là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "IBM PC của hãng IBM (ra đời năm 1981)"
+              },
+              {
+                "key": "B",
+                "text": "ENIAC của Đại học Pennsylvania (năm 1946)"
+              },
+              {
+                "key": "C",
+                "text": "PDP-1 của DEC (Digital Equipment Corporation)"
+              },
+              {
+                "key": "D",
+                "text": "UNIVAC I của Eckert-Mauchly (ra đời năm 1951)"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-35",
+            "clusterId": null
+          },
+          {
+            "startLine": 217,
+            "text": "Máy tính dùng transistor có đặc điểm nào sau đây?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Thực hiện vài chục phép tính trong một giây; chưa có ngôn ngữ lập trình"
+              },
+              {
+                "key": "B",
+                "text": "Thực hiện hàng trăm nghìn phép cộng một giây; xuất hiện ngôn ngữ bậc cao"
+              },
+              {
+                "key": "C",
+                "text": "Thực hiện hàng tỷ phép tính một giây; xuất hiện bộ vi xử lý"
+              },
+              {
+                "key": "D",
+                "text": "Nặng khoảng 30 tấn, dùng đèn chân không và cắm cáp nối"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-36",
+            "clusterId": null
+          },
+          {
+            "startLine": 223,
+            "text": "SSI, MSI và LSI phân biệt với nhau theo tiêu chí nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Màu sắc và kích thước vỏ chip"
+              },
+              {
+                "key": "B",
+                "text": "Hãng sản xuất ra từng loại chip"
+              },
+              {
+                "key": "C",
+                "text": "Quy mô tích hợp (số transistor trên chip)"
+              },
+              {
+                "key": "D",
+                "text": "Loại hệ điều hành chạy trên chip"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": "SSI = Small, MSI = Medium, LSI = Large Scale Integration.",
+            "multi": false,
+            "id": "mcq-37",
+            "clusterId": null
+          },
+          {
+            "startLine": 230,
+            "text": "Bộ vi xử lý đầu tiên là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Intel 8008"
+              },
+              {
+                "key": "B",
+                "text": "Intel 8086"
+              },
+              {
+                "key": "C",
+                "text": "Intel Pentium"
+              },
+              {
+                "key": "D",
+                "text": "Intel 4004"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-38",
+            "clusterId": null
+          },
+          {
+            "startLine": 236,
+            "text": "Phát biểu nào đúng về Luật Moore?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Số transistor trên một chip tăng gấp đôi sau khoảng 18 tháng"
+              },
+              {
+                "key": "B",
+                "text": "Tốc độ xung nhịp CPU tăng gấp đôi sau mỗi tháng"
+              },
+              {
+                "key": "C",
+                "text": "Giá thành chip tăng gấp đôi sau mỗi năm sản xuất"
+              },
+              {
+                "key": "D",
+                "text": "Dung lượng RAM giảm một nửa sau khoảng 18 tháng"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Gordon Moore là người đồng sáng lập Intel.",
+            "multi": false,
+            "id": "mcq-39",
+            "clusterId": null
+          },
+          {
+            "startLine": 243,
+            "text": "Hệ quả nào sau đây KHÔNG phải là hệ quả của việc tăng mật độ chip theo Luật Moore?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đường dẫn ngắn hơn nên tốc độ xử lý cao hơn"
+              },
+              {
+                "key": "B",
+                "text": "Kích thước nhỏ hơn, điện năng tiêu thụ ít hơn"
+              },
+              {
+                "key": "C",
+                "text": "Ít chip liên kết với nhau nên tăng độ tin cậy"
+              },
+              {
+                "key": "D",
+                "text": "Giá thành mỗi chip tăng lên rất mạnh"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "Giá thành chip hầu như không thay đổi.",
+            "multi": false,
+            "id": "mcq-40",
+            "clusterId": null
+          },
+          {
+            "startLine": 250,
+            "text": "VLSI/ULSI cho ra các sản phẩm chính nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Đèn điện tử chân không, rơ-le, cáp nối, chuyển mạch"
+              },
+              {
+                "key": "B",
+                "text": "Ổ đĩa mềm, băng từ, thẻ đục lỗ, màn hình CRT"
+              },
+              {
+                "key": "C",
+                "text": "Bộ vi xử lý, chipset, bộ nhớ bán dẫn, vi điều khiển"
+              },
+              {
+                "key": "D",
+                "text": "Bộ vi xử lý, ổ đĩa cứng, bàn phím, màn hình"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-41",
+            "clusterId": null
+          },
+          {
+            "startLine": 256,
+            "text": "Bộ vi điều khiển (Microcontroller) là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ nhớ bán dẫn dung lượng lớn trên một chip"
+              },
+              {
+                "key": "B",
+                "text": "Máy tính chuyên dụng được chế tạo trên một chip"
+              },
+              {
+                "key": "C",
+                "text": "Vi mạch điều khiển tổng hợp tín hiệu cho bo mạch"
+              },
+              {
+                "key": "D",
+                "text": "Bộ vi xử lý 4 bit dùng cho máy tính cá nhân"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-42",
+            "clusterId": null
+          },
+          {
+            "startLine": 262,
+            "text": "Từ năm 2006 trở đi, xu hướng phát triển của bộ vi xử lý là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Bộ xử lý 4 bit một lõi"
+              },
+              {
+                "key": "B",
+                "text": "Bộ xử lý 8 bit một lõi"
+              },
+              {
+                "key": "C",
+                "text": "Bộ xử lý đa lõi (multicores)"
+              },
+              {
+                "key": "D",
+                "text": "Bộ xử lý dùng transistor rời"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-43",
+            "clusterId": null
+          },
+          {
+            "startLine": 268,
+            "text": "Intel 8080 (1974) có tốc độ và số transistor là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "200 KHz với 3 500 bóng bán dẫn"
+              },
+              {
+                "key": "B",
+                "text": "4,77 MHz với 29 000 bóng bán dẫn"
+              },
+              {
+                "key": "C",
+                "text": "60 MHz với 3,1 triệu bóng bán dẫn"
+              },
+              {
+                "key": "D",
+                "text": "2 MHz với 6 000 bóng bán dẫn"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-44",
+            "clusterId": null
+          },
+          {
+            "startLine": 274,
+            "text": "Bộ xử lý Intel 8080 trở thành bộ não của máy tính cá nhân đầu tiên nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "IBM PC 5150"
+              },
+              {
+                "key": "B",
+                "text": "Macintosh 128K"
+              },
+              {
+                "key": "C",
+                "text": "Altair 8800"
+              },
+              {
+                "key": "D",
+                "text": "Apple II"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-45",
+            "clusterId": null
+          },
+          {
+            "startLine": 280,
+            "text": "Intel 8088 (1979) có đặc điểm kiến trúc nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kiến trúc trong 8 bit và bus ngoài 16 bit"
+              },
+              {
+                "key": "B",
+                "text": "Kiến trúc trong 32 bit và bus ngoài 32 bit"
+              },
+              {
+                "key": "C",
+                "text": "Kiến trúc trong 4 bit và bus ngoài 4 bit"
+              },
+              {
+                "key": "D",
+                "text": "Kiến trúc bên trong 16 bit và bus ngoài 8 bit"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-46",
+            "clusterId": null
+          },
+          {
+            "startLine": 286,
+            "text": "Hãng IBM chọn công ty nào cung cấp hệ điều hành cho máy IBM-PC (1980)?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Apple"
+              },
+              {
+                "key": "B",
+                "text": "Microsoft"
+              },
+              {
+                "key": "C",
+                "text": "Intel"
+              },
+              {
+                "key": "D",
+                "text": "Adobe"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-47",
+            "clusterId": null
+          },
+          {
+            "startLine": 292,
+            "text": "Microsoft đã mua chương trình Q-DOS của hãng nào để sửa đổi thành hệ điều hành cho IBM-PC?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Seattle Computer Products"
+              },
+              {
+                "key": "B",
+                "text": "Apple Computer Inc."
+              },
+              {
+                "key": "C",
+                "text": "Motorola Semiconductor"
+              },
+              {
+                "key": "D",
+                "text": "Digital Research Inc."
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "Q-DOS: Quick and Disk Operating System.",
+            "multi": false,
+            "id": "mcq-48",
+            "clusterId": null
+          },
+          {
+            "startLine": 299,
+            "text": "IBM-PC (1981) sử dụng CPU nào, tốc độ bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Intel 8086, 8 MHz"
+              },
+              {
+                "key": "B",
+                "text": "Intel 8088, 4,77 MHz"
+              },
+              {
+                "key": "C",
+                "text": "Intel 80286, 6 MHz"
+              },
+              {
+                "key": "D",
+                "text": "Motorola 68000, 4 MHz"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-49",
+            "clusterId": null
+          },
+          {
+            "startLine": 305,
+            "text": "Bộ vi xử lý Pentium (1993) có tốc độ và số transistor ban đầu là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "60 MHz và 66 MHz với 3,1 triệu bóng bán dẫn"
+              },
+              {
+                "key": "B",
+                "text": "1,3 GHz và 1,5 GHz với 42 triệu bóng bán dẫn"
+              },
+              {
+                "key": "C",
+                "text": "4,77 MHz và 8 MHz với 29 000 bóng bán dẫn"
+              },
+              {
+                "key": "D",
+                "text": "3,2 GHz và 3,4 GHz với 2 triệu bóng bán dẫn"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-50",
+            "clusterId": null
+          },
+          {
+            "startLine": 311,
+            "text": "Chip lõi kép (Pentium D) ra đời vào năm nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1993"
+              },
+              {
+                "key": "B",
+                "text": "2000"
+              },
+              {
+                "key": "C",
+                "text": "2005"
+              },
+              {
+                "key": "D",
+                "text": "2012"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-51",
+            "clusterId": null
+          },
+          {
+            "startLine": 317,
+            "text": "Thành phần nào trong PC có nhiệm vụ duy trì cấu hình cơ bản và đồng hồ của máy?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Chipset (cầu bắc, cầu nam)"
+              },
+              {
+                "key": "B",
+                "text": "BIOS (Basic Input/Output System)"
+              },
+              {
+                "key": "C",
+                "text": "Socket gắn CPU"
+              },
+              {
+                "key": "D",
+                "text": "Chip tạo xung nhịp (clock chip)"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-52",
+            "clusterId": null
+          },
+          {
+            "startLine": 323,
+            "text": "BIOS (Basic Input/Output System) có chức năng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Lưu trữ dữ liệu người dùng lâu dài"
+              },
+              {
+                "key": "B",
+                "text": "Thực hiện quá trình khởi động máy tính"
+              },
+              {
+                "key": "C",
+                "text": "Điều khiển tốc độ quạt làm mát"
+              },
+              {
+                "key": "D",
+                "text": "Kết nối máy tính với mạng LAN"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-53",
+            "clusterId": null
+          },
+          {
+            "startLine": 329,
+            "text": "Chipset trên bo mạch chủ gồm hai cầu nối (North Bridge và South Bridge) để:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Cấp nguồn điện ổn định cho CPU"
+              },
+              {
+                "key": "B",
+                "text": "Lưu trữ chương trình BIOS và cấu hình"
+              },
+              {
+                "key": "C",
+                "text": "Kết nối CPU với các thành phần khác"
+              },
+              {
+                "key": "D",
+                "text": "Tạo xung nhịp cho toàn bộ hệ thống"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-54",
+            "clusterId": null
+          },
+          {
+            "startLine": 335,
+            "text": "Khe cắm PCI (Peripheral Component Interconnect) dùng để:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Kết nối card màn hình, âm thanh hay mạng"
+              },
+              {
+                "key": "B",
+                "text": "Gắn bộ vi xử lý CPU lên bo mạch"
+              },
+              {
+                "key": "C",
+                "text": "Gắn ổ đĩa cứng IDE vào bo mạch"
+              },
+              {
+                "key": "D",
+                "text": "Cấp nguồn điện cho bo mạch chủ"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-55",
+            "clusterId": null
+          },
+          {
+            "startLine": 341,
+            "text": "Hiệu năng P của máy tính liên hệ với thời gian thực hiện t theo công thức:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "P = t"
+              },
+              {
+                "key": "B",
+                "text": "P = t<sup>2</sup>"
+              },
+              {
+                "key": "C",
+                "text": "P = 1/t"
+              },
+              {
+                "key": "D",
+                "text": "P = 1 − t"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-56",
+            "clusterId": null
+          },
+          {
+            "startLine": 347,
+            "text": "Máy A chạy một chương trình hết 10 s, máy B hết 15 s. Máy A nhanh hơn máy B bao nhiêu lần?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0,67 lần"
+              },
+              {
+                "key": "B",
+                "text": "5 lần"
+              },
+              {
+                "key": "C",
+                "text": "2,5 lần"
+              },
+              {
+                "key": "D",
+                "text": "1,5 lần"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "t<sub>B</sub>/t<sub>A</sub> = 15/10 = 1,5.",
+            "multi": false,
+            "id": "mcq-57",
+            "clusterId": null
+          },
+          {
+            "startLine": 354,
+            "text": "Chu kỳ xung nhịp T<sub>0</sub> và tần số xung nhịp f<sub>0</sub> liên hệ với nhau theo công thức:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "f<sub>0</sub> = T<sub>0</sub>"
+              },
+              {
+                "key": "B",
+                "text": "f<sub>0</sub> = T<sub>0</sub><sup>2</sup>"
+              },
+              {
+                "key": "C",
+                "text": "f<sub>0</sub> = 1/T<sub>0</sub>"
+              },
+              {
+                "key": "D",
+                "text": "f<sub>0</sub> = 2T<sub>0</sub>"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-58",
+            "clusterId": null
+          },
+          {
+            "startLine": 360,
+            "text": "Bộ xử lý có tần số 4 GHz thì chu kỳ xung nhịp là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "4 ns"
+              },
+              {
+                "key": "B",
+                "text": "0,25 ns"
+              },
+              {
+                "key": "C",
+                "text": "2,5 ns"
+              },
+              {
+                "key": "D",
+                "text": "0,4 ns"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "T<sub>0</sub> = 1/(4×10<sup>9</sup>) = 0,25×10<sup>−9</sup> s.",
+            "multi": false,
+            "id": "mcq-59",
+            "clusterId": null
+          },
+          {
+            "startLine": 367,
+            "text": "Thời gian CPU (t<sub>CPU</sub>) được tính bằng công thức nào, với n là số chu kỳ xung nhịp?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "t<sub>CPU</sub> = n × f<sub>0</sub>"
+              },
+              {
+                "key": "B",
+                "text": "t<sub>CPU</sub> = n × T<sub>0</sub> = n / f<sub>0</sub>"
+              },
+              {
+                "key": "C",
+                "text": "t<sub>CPU</sub> = n / T<sub>0</sub> = f<sub>0</sub> / n"
+              },
+              {
+                "key": "D",
+                "text": "t<sub>CPU</sub> = n + T<sub>0</sub> = n + f<sub>0</sub>"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-60",
+            "clusterId": null
+          },
+          {
+            "startLine": 373,
+            "text": "Cách nào sau đây làm tăng hiệu năng CPU?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Tăng số chu kỳ n đồng thời giảm tần số f<sub>0</sub>"
+              },
+              {
+                "key": "B",
+                "text": "Tăng chu kỳ xung nhịp T<sub>0</sub> của bộ xử lý"
+              },
+              {
+                "key": "C",
+                "text": "Giảm số chu kỳ n hoặc tăng tần số f<sub>0</sub>"
+              },
+              {
+                "key": "D",
+                "text": "Giảm số lệnh IC nhưng tăng CPI lên gấp đôi"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-61",
+            "clusterId": null
+          },
+          {
+            "startLine": 379,
+            "text": "Máy A: f = 2 GHz, thời gian CPU 10 s. Máy B: thời gian CPU 6 s, số chu kỳ gấp 1,2 lần máy A. Tần số xung nhịp của máy B là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "2,4 GHz"
+              },
+              {
+                "key": "B",
+                "text": "3 GHz"
+              },
+              {
+                "key": "C",
+                "text": "5 GHz"
+              },
+              {
+                "key": "D",
+                "text": "4 GHz"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "n<sub>A</sub> = 10 × 2×10<sup>9</sup> = 20×10<sup>9</sup>; n<sub>B</sub> = 24×10<sup>9</sup>; f<sub>B</sub> = 24×10<sup>9</sup>/6 = 4 GHz.",
+            "multi": false,
+            "id": "mcq-62",
+            "clusterId": null
+          },
+          {
+            "startLine": 386,
+            "text": "Số chu kỳ xung nhịp n của một chương trình được tính theo IC và CPI như thế nào?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "n = IC × CPI"
+              },
+              {
+                "key": "B",
+                "text": "n = IC / CPI"
+              },
+              {
+                "key": "C",
+                "text": "n = IC + CPI"
+              },
+              {
+                "key": "D",
+                "text": "n = CPI / IC"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "IC: số lệnh; CPI: số chu kỳ trên một lệnh.",
+            "multi": false,
+            "id": "mcq-63",
+            "clusterId": null
+          },
+          {
+            "startLine": 393,
+            "text": "Công thức tính thời gian CPU theo IC, CPI và f<sub>0</sub> là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "t<sub>CPU</sub> = IC × f<sub>0</sub> / CPI"
+              },
+              {
+                "key": "B",
+                "text": "t<sub>CPU</sub> = CPI × f<sub>0</sub> / IC"
+              },
+              {
+                "key": "C",
+                "text": "t<sub>CPU</sub> = IC / (CPI × f<sub>0</sub>)"
+              },
+              {
+                "key": "D",
+                "text": "t<sub>CPU</sub> = IC × CPI / f<sub>0</sub>"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-64",
+            "clusterId": null
+          },
+          {
+            "startLine": 399,
+            "text": "Chương trình có IC = 10<sup>9</sup> lệnh, CPI = 1,5, f<sub>0</sub> = 3 GHz. Thời gian CPU là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0,5 s"
+              },
+              {
+                "key": "B",
+                "text": "2 s"
+              },
+              {
+                "key": "C",
+                "text": "4,5 s"
+              },
+              {
+                "key": "D",
+                "text": "1,5 s"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "t = 10<sup>9</sup> × 1,5 / (3×10<sup>9</sup>) = 0,5 s.",
+            "multi": false,
+            "id": "mcq-65",
+            "clusterId": null
+          },
+          {
+            "startLine": 406,
+            "text": "Máy A: T<sub>A</sub> = 250 ps, CPI<sub>A</sub> = 2,0. Máy B: T<sub>B</sub> = 500 ps, CPI<sub>B</sub> = 1,2. Cùng ISA, máy nào nhanh hơn và nhanh hơn bao nhiêu?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Máy B nhanh hơn máy A 1,2 lần"
+              },
+              {
+                "key": "B",
+                "text": "Máy A nhanh hơn máy B 1,2 lần"
+              },
+              {
+                "key": "C",
+                "text": "Máy A nhanh hơn máy B 1,5 lần"
+              },
+              {
+                "key": "D",
+                "text": "Hai máy có hiệu năng bằng nhau"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": "t<sub>A</sub> = IC×500 ps; t<sub>B</sub> = IC×600 ps; t<sub>B</sub>/t<sub>A</sub> = 1,2.",
+            "multi": false,
+            "id": "mcq-66",
+            "clusterId": null
+          },
+          {
+            "startLine": 413,
+            "text": "Khi các loại lệnh có số chu kỳ khác nhau, tổng số chu kỳ được tính bởi:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "n = Σ CPI<sub>i</sub> + Σ IC<sub>i</sub>"
+              },
+              {
+                "key": "B",
+                "text": "n = IC / Σ CPI<sub>i</sub>"
+              },
+              {
+                "key": "C",
+                "text": "n = Σ (CPI<sub>i</sub> × IC<sub>i</sub>)"
+              },
+              {
+                "key": "D",
+                "text": "n = CPI<sub>TB</sub> / IC"
+              }
+            ],
+            "correct": [
+              "C"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-67",
+            "clusterId": null
+          },
+          {
+            "startLine": 419,
+            "text": "Dãy lệnh có IC = 5 gồm: loại A (CPI 1) 2 lệnh, loại B (CPI 2) 1 lệnh, loại C (CPI 3) 2 lệnh. CPI trung bình là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "1,5"
+              },
+              {
+                "key": "B",
+                "text": "2,5"
+              },
+              {
+                "key": "C",
+                "text": "3,0"
+              },
+              {
+                "key": "D",
+                "text": "2,0"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "n = 2×1 + 1×2 + 2×3 = 10; CPI = 10/5 = 2,0.",
+            "multi": false,
+            "id": "mcq-68",
+            "clusterId": null
+          },
+          {
+            "startLine": 426,
+            "text": "Dãy lệnh có IC = 6 gồm: loại A (CPI 1) 4 lệnh, loại B (CPI 2) 1 lệnh, loại C (CPI 3) 1 lệnh. CPI trung bình là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "2,0"
+              },
+              {
+                "key": "B",
+                "text": "1,0"
+              },
+              {
+                "key": "C",
+                "text": "3,0"
+              },
+              {
+                "key": "D",
+                "text": "1,5"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "n = 4×1 + 1×2 + 1×3 = 9; CPI = 9/6 = 1,5.",
+            "multi": false,
+            "id": "mcq-69",
+            "clusterId": null
+          },
+          {
+            "startLine": 433,
+            "text": "Hiệu năng của máy tính phụ thuộc vào yếu tố nào sau đây?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Màu sắc và kiểu dáng của vỏ máy"
+              },
+              {
+                "key": "B",
+                "text": "Dung lượng đĩa cứng và độ phân giải màn hình"
+              },
+              {
+                "key": "C",
+                "text": "Hệ điều hành và giao diện đồ hoạ người dùng"
+              },
+              {
+                "key": "D",
+                "text": "Thuật toán, ngôn ngữ lập trình, chương trình dịch và ISA"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-70",
+            "clusterId": null
+          },
+          {
+            "startLine": 439,
+            "text": "MIPS là viết tắt của:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Millions of Instructions Per Second"
+              },
+              {
+                "key": "B",
+                "text": "Million Input Processes Per Second"
+              },
+              {
+                "key": "C",
+                "text": "Machine Instruction Program System"
+              },
+              {
+                "key": "D",
+                "text": "Multiple Instruction Processing Standard"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-71",
+            "clusterId": null
+          },
+          {
+            "startLine": 445,
+            "text": "Công thức tính MIPS theo tần số xung nhịp f<sub>0</sub> và CPI là:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "MIPS = CPI × f<sub>0</sub> × 10<sup>6</sup>"
+              },
+              {
+                "key": "B",
+                "text": "MIPS = f<sub>0</sub> / (CPI × 10<sup>6</sup>)"
+              },
+              {
+                "key": "C",
+                "text": "MIPS = CPI / (f<sub>0</sub> × 10<sup>6</sup>)"
+              },
+              {
+                "key": "D",
+                "text": "MIPS = f<sub>0</sub> × CPI / 10<sup>6</sup>"
+              }
+            ],
+            "correct": [
+              "B"
+            ],
+            "explanationHtml": null,
+            "multi": false,
+            "id": "mcq-72",
+            "clusterId": null
+          },
+          {
+            "startLine": 451,
+            "text": "Bộ xử lý có clock rate 2 GHz và CPI = 4 đạt hiệu năng bao nhiêu MIPS?",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "500 MIPS"
+              },
+              {
+                "key": "B",
+                "text": "50 MIPS"
+              },
+              {
+                "key": "C",
+                "text": "2000 MIPS"
+              },
+              {
+                "key": "D",
+                "text": "8000 MIPS"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "2×10<sup>9</sup> / (4×10<sup>6</sup>) = 500.",
+            "multi": false,
+            "id": "mcq-73",
+            "clusterId": null
+          },
+          {
+            "startLine": 458,
+            "text": "Bộ xử lý có clock rate 1 GHz và 400 MIPS thì CPI bằng:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "0,4"
+              },
+              {
+                "key": "B",
+                "text": "4"
+              },
+              {
+                "key": "C",
+                "text": "25"
+              },
+              {
+                "key": "D",
+                "text": "2,5"
+              }
+            ],
+            "correct": [
+              "D"
+            ],
+            "explanationHtml": "CPI = f<sub>0</sub>/(MIPS×10<sup>6</sup>) = 10<sup>9</sup>/(4×10<sup>8</sup>) = 2,5.",
+            "multi": false,
+            "id": "mcq-74",
+            "clusterId": null
+          },
+          {
+            "startLine": 465,
+            "text": "MFLOPS dùng để đo:",
+            "image": null,
+            "options": [
+              {
+                "key": "A",
+                "text": "Số triệu phép toán dấu phẩy động trên một giây"
+              },
+              {
+                "key": "B",
+                "text": "Số triệu lệnh bất kỳ thực hiện trên một giây"
+              },
+              {
+                "key": "C",
+                "text": "Số triệu byte truyền qua bus trên một giây"
+              },
+              {
+                "key": "D",
+                "text": "Số triệu bit nhớ có trong bộ nhớ chính"
+              }
+            ],
+            "correct": [
+              "A"
+            ],
+            "explanationHtml": "GFLOPS = 10<sup>9</sup>, TFLOPS = 10<sup>12</sup>.",
+            "multi": false,
+            "id": "mcq-75",
+            "clusterId": null
+          }
+        ]
+      }
+    }
+  },
+  "result": {
+    "score": 8.27,
+    "maxScore": 10,
+    "earnedPoints": 8.2646,
+    "totalPoints": 9.9975,
+    "correctCount": 62,
+    "totalCount": 75,
+    "parts": {
+      "mcq": {
+        "correct": 62,
+        "total": 75,
+        "earned": 8.2646,
+        "points": 9.9975
+      }
+    },
+    "tfQuestions": [],
+    "items": [
+      {
+        "id": "mcq-1",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-2",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-3",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-4",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-5",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-6",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-7",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-8",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-9",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-10",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-11",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-12",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-13",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-14",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-15",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-16",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-17",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-18",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-19",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-20",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-21",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-22",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-23",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-24",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-25",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-26",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-27",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-28",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-29",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-30",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-31",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-32",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-33",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-34",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-35",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-36",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-37",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-38",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-39",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-40",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-41",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-42",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-43",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-44",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-45",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-46",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-47",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-48",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-49",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-50",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-51",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-52",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-53",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-54",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-55",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-56",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-57",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-58",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-59",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-60",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-61",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-62",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-63",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-64",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-65",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-66",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-67",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "C"
+        ],
+        "correctAnswer": [
+          "C"
+        ]
+      },
+      {
+        "id": "mcq-68",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-69",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-70",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-71",
+        "part": "mcq",
+        "correct": false,
+        "earned": 0,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-72",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "B"
+        ],
+        "correctAnswer": [
+          "B"
+        ]
+      },
+      {
+        "id": "mcq-73",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      },
+      {
+        "id": "mcq-74",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "D"
+        ],
+        "correctAnswer": [
+          "D"
+        ]
+      },
+      {
+        "id": "mcq-75",
+        "part": "mcq",
+        "correct": true,
+        "earned": 0.1333,
+        "points": 0.1333,
+        "studentAnswer": [
+          "A"
+        ],
+        "correctAnswer": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "gradedAt": "2026-11-30T11:40:10.684Z",
+  "gradedBy": "auto",
+  "teacherComment": null,
+  "teacherCommentHistory": [],
+  "aiAnalyses": []
+}
