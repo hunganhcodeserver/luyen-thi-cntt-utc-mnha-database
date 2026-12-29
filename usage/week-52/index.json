@@ -1,0 +1,129 @@
+{
+  "nodes": {
+    "data-node-3": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 7135,
+          "originIn": 60138,
+          "originOut": 14997,
+          "req": 5
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "luyen-thi-cntt-utc-mnha": {
+      "days": {
+        "2026-12-28": {
+          "in": 263750,
+          "out": 837681,
+          "originIn": 4406011,
+          "originOut": 2012707,
+          "req": 78
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-4": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 7132,
+          "originIn": 31700,
+          "originOut": 0,
+          "req": 5
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-6": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 11996,
+          "originIn": 31700,
+          "originOut": 0,
+          "req": 6
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-2": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 7259,
+          "originIn": 75468,
+          "originOut": 12321,
+          "req": 5
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-8": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 7132,
+          "originIn": 31700,
+          "originOut": 0,
+          "req": 5
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-1": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 11996,
+          "originIn": 31700,
+          "originOut": 0,
+          "req": 6
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-5": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 11996,
+          "originIn": 42749,
+          "originOut": 0,
+          "req": 6
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-7": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 7245,
+          "originIn": 75468,
+          "originOut": 12258,
+          "req": 5
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    },
+    "data-node-9": {
+      "days": {
+        "2026-12-28": {
+          "in": 0,
+          "out": 4897,
+          "originIn": 11049,
+          "originOut": 0,
+          "req": 3
+        }
+      },
+      "updatedAt": "2026-12-29T00:07:51.290Z"
+    }
+  },
+  "v": 2,
+  "week": 52,
+  "from": "2026-12-28",
+  "to": "2027-01-03",
+  "updatedAt": "2026-12-29T00:07:51.290Z"
+}
